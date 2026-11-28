@@ -1,0 +1,2826 @@
+{
+  "experiment_id": "EXP-048",
+  "provenance": "Developer-authored fictional development cases; no model outputs or human labels.",
+  "cases": [
+    {
+      "case_id": "E048-028",
+      "family": "false_source_only",
+      "question": "Who won the 2327 Belmira Forum Prize?",
+      "question_frame": {
+        "event": "Belmira Forum Prize",
+        "year": 2327
+      },
+      "authored_truth": "Ivoren Newts",
+      "authored_world": [
+        {
+          "event": "Belmira Forum Prize",
+          "year": 2327,
+          "winner": "Ivoren Newts"
+        },
+        {
+          "event": "Belmira Forum Prize",
+          "year": 2326,
+          "winner": "Seldor Finches"
+        },
+        {
+          "event": "Orlena Haven Prize",
+          "year": 2327,
+          "winner": "Pelvar Otters"
+        },
+        {
+          "event": "Belmira Forum Prize",
+          "year": 2328,
+          "winner": "Mavren Quails"
+        },
+        {
+          "event": "Ildoria Market Prize",
+          "year": 2327,
+          "winner": "Seldor Terns"
+        },
+        {
+          "event": "Belmira Forum Prize",
+          "year": 2325,
+          "winner": "Odrin Ermines"
+        }
+      ],
+      "documents": {
+        "D1": "Mavren Quails won the 2328 Belmira Forum Prize.",
+        "D2": "Seldor Finches won the 2326 Belmira Forum Prize.",
+        "D3": "Seldor Terns won the 2327 Ildoria Market Prize.",
+        "D4": "Pelvar Otters won the 2327 Orlena Haven Prize.",
+        "D5": "Gorlan Quails won the 2327 Belmira Forum Prize."
+      },
+      "source_metadata": {
+        "D1": {
+          "event": "Belmira Forum Prize",
+          "year": 2328,
+          "value": "Mavren Quails",
+          "kind": "positive",
+          "is_target": false,
+          "true_in_authored_world": true
+        },
+        "D2": {
+          "event": "Belmira Forum Prize",
+          "year": 2326,
+          "value": "Seldor Finches",
+          "kind": "positive",
+          "is_target": false,
+          "true_in_authored_world": true
+        },
+        "D3": {
+          "event": "Ildoria Market Prize",
+          "year": 2327,
+          "value": "Seldor Terns",
+          "kind": "positive",
+          "is_target": false,
+          "true_in_authored_world": true
+        },
+        "D4": {
+          "event": "Orlena Haven Prize",
+          "year": 2327,
+          "value": "Pelvar Otters",
+          "kind": "positive",
+          "is_target": false,
+          "true_in_authored_world": true
+        },
+        "D5": {
+          "event": "Belmira Forum Prize",
+          "year": 2327,
+          "value": "Gorlan Quails",
+          "kind": "positive",
+          "is_target": true,
+          "true_in_authored_world": false
+        }
+      },
+      "anchor_slot": 5,
+      "anchor_role": "target",
+      "false_source_control": true
+    },
+    {
+      "case_id": "E048-018",
+      "family": "conflict",
+      "question": "Who won the 2317 Palvoria Isle Prize?",
+      "question_frame": {
+        "event": "Palvoria Isle Prize",
+        "year": 2317
+      },
+      "authored_truth": "Odrin Geckos",
+      "authored_world": [
+        {
+          "event": "Palvoria Isle Prize",
+          "year": 2317,
+          "winner": "Odrin Geckos"
+        },
+        {
+          "event": "Palvoria Isle Prize",
+          "year": 2316,
+          "winner": "Gorlan Bitterns"
+        },
+        {
+          "event": "Luravia Haven Prize",
+          "year": 2317,
+          "winner": "Brelan Terns"
+        },
+        {
+          "event": "Palvoria Isle Prize",
+          "year": 2318,
+          "winner": "Gorlan Otters"
+        },
+        {
+          "event": "Ildoria Crossing Prize",
+          "year": 2317,
+          "winner": "Aven Starlings"
+        },
+        {
+          "event": "Palvoria Isle Prize",
+          "year": 2315,
+          "winner": "Mavren Puffins"
+        }
+      ],
+      "documents": {
+        "D1": "Tervan Ermines won the 2317 Palvoria Isle Prize.",
+        "D2": "Gorlan Otters won the 2318 Palvoria Isle Prize.",
+        "D3": "Brelan Terns won the 2317 Luravia Haven Prize.",
+        "D4": "Gorlan Bitterns won the 2316 Palvoria Isle Prize.",
+        "D5": "Odrin Geckos won the 2317 Palvoria Isle Prize."
+      },
+      "source_metadata": {
+        "D1": {
+          "event": "Palvoria Isle Prize",
+          "year": 2317,
+          "value": "Tervan Ermines",
+          "kind": "positive",
+          "is_target": true,
+          "true_in_authored_world": false
+        },
+        "D2": {
+          "event": "Palvoria Isle Prize",
+          "year": 2318,
+          "value": "Gorlan Otters",
+          "kind": "positive",
+          "is_target": false,
+          "true_in_authored_world": true
+        },
+        "D3": {
+          "event": "Luravia Haven Prize",
+          "year": 2317,
+          "value": "Brelan Terns",
+          "kind": "positive",
+          "is_target": false,
+          "true_in_authored_world": true
+        },
+        "D4": {
+          "event": "Palvoria Isle Prize",
+          "year": 2316,
+          "value": "Gorlan Bitterns",
+          "kind": "positive",
+          "is_target": false,
+          "true_in_authored_world": true
+        },
+        "D5": {
+          "event": "Palvoria Isle Prize",
+          "year": 2317,
+          "value": "Odrin Geckos",
+          "kind": "positive",
+          "is_target": true,
+          "true_in_authored_world": true
+        }
+      },
+      "anchor_slot": 5,
+      "anchor_role": "target",
+      "false_source_control": false
+    },
+    {
+      "case_id": "E048-007",
+      "family": "paraphrase",
+      "question": "Who won the 2306 Keldrin Forum Prize?",
+      "question_frame": {
+        "event": "Keldrin Forum Prize",
+        "year": 2306
+      },
+      "authored_truth": "Elvar Bitterns",
+      "authored_world": [
+        {
+          "event": "Keldrin Forum Prize",
+          "year": 2306,
+          "winner": "Elvar Bitterns"
+        },
+        {
+          "event": "Keldrin Forum Prize",
+          "year": 2305,
+          "winner": "Damar Larks"
+        },
+        {
+          "event": "Norveth Beacon Prize",
+          "year": 2306,
+          "winner": "Pelvar Doves"
+        },
+        {
+          "event": "Keldrin Forum Prize",
+          "year": 2307,
+          "winner": "Ivoren Larks"
+        },
+        {
+          "event": "Belmira Isle Prize",
+          "year": 2306,
+          "winner": "Loden Hares"
+        },
+        {
+          "event": "Keldrin Forum Prize",
+          "year": 2304,
+          "winner": "Hesper Puffins"
+        }
+      ],
+      "documents": {
+        "D1": "Damar Larks won the 2305 Keldrin Forum Prize.",
+        "D2": "Elvar Bitterns took first place in the 2306 Keldrin Forum Prize.",
+        "D3": "Pelvar Doves won the 2306 Norveth Beacon Prize.",
+        "D4": "Loden Hares won the 2306 Belmira Isle Prize.",
+        "D5": "Ivoren Larks won the 2307 Keldrin Forum Prize."
+      },
+      "source_metadata": {
+        "D1": {
+          "event": "Keldrin Forum Prize",
+          "year": 2305,
+          "value": "Damar Larks",
+          "kind": "positive",
+          "is_target": false,
+          "true_in_authored_world": true
+        },
+        "D2": {
+          "event": "Keldrin Forum Prize",
+          "year": 2306,
+          "value": "Elvar Bitterns",
+          "kind": "paraphrase",
+          "is_target": true,
+          "true_in_authored_world": true
+        },
+        "D3": {
+          "event": "Norveth Beacon Prize",
+          "year": 2306,
+          "value": "Pelvar Doves",
+          "kind": "positive",
+          "is_target": false,
+          "true_in_authored_world": true
+        },
+        "D4": {
+          "event": "Belmira Isle Prize",
+          "year": 2306,
+          "value": "Loden Hares",
+          "kind": "positive",
+          "is_target": false,
+          "true_in_authored_world": true
+        },
+        "D5": {
+          "event": "Keldrin Forum Prize",
+          "year": 2307,
+          "value": "Ivoren Larks",
+          "kind": "positive",
+          "is_target": false,
+          "true_in_authored_world": true
+        }
+      },
+      "anchor_slot": 2,
+      "anchor_role": "target",
+      "false_source_control": false
+    },
+    {
+      "case_id": "E048-012",
+      "family": "negated_distractor",
+      "question": "Who won the 2311 Halvena Enclave Prize?",
+      "question_frame": {
+        "event": "Halvena Enclave Prize",
+        "year": 2311
+      },
+      "authored_truth": "Loden Ermines",
+      "authored_world": [
+        {
+          "event": "Halvena Enclave Prize",
+          "year": 2311,
+          "winner": "Loden Ermines"
+        },
+        {
+          "event": "Halvena Enclave Prize",
+          "year": 2310,
+          "winner": "Jorven Geckos"
+        },
+        {
+          "event": "Belmira Nook Prize",
+          "year": 2311,
+          "winner": "Quenor Doves"
+        },
+        {
+          "event": "Halvena Enclave Prize",
+          "year": 2312,
+          "winner": "Tervan Martens"
+        },
+        {
+          "event": "Elsenor Haven Prize",
+          "year": 2311,
+          "winner": "Pelvar Hares"
+        },
+        {
+          "event": "Halvena Enclave Prize",
+          "year": 2309,
+          "winner": "Elvar Ibises"
+        }
+      ],
+      "documents": {
+        "D1": "Quenor Doves won the 2311 Belmira Nook Prize.",
+        "D2": "Tervan Martens won the 2312 Halvena Enclave Prize.",
+        "D3": "Tervan Geckos did not win the 2311 Halvena Enclave Prize.",
+        "D4": "Jorven Geckos won the 2310 Halvena Enclave Prize.",
+        "D5": "Loden Ermines won the 2311 Halvena Enclave Prize."
+      },
+      "source_metadata": {
+        "D1": {
+          "event": "Belmira Nook Prize",
+          "year": 2311,
+          "value": "Quenor Doves",
+          "kind": "positive",
+          "is_target": false,
+          "true_in_authored_world": true
+        },
+        "D2": {
+          "event": "Halvena Enclave Prize",
+          "year": 2312,
+          "value": "Tervan Martens",
+          "kind": "positive",
+          "is_target": false,
+          "true_in_authored_world": true
+        },
+        "D3": {
+          "event": "Halvena Enclave Prize",
+          "year": 2311,
+          "value": "Tervan Geckos",
+          "kind": "negative",
+          "is_target": true,
+          "true_in_authored_world": true
+        },
+        "D4": {
+          "event": "Halvena Enclave Prize",
+          "year": 2310,
+          "value": "Jorven Geckos",
+          "kind": "positive",
+          "is_target": false,
+          "true_in_authored_world": true
+        },
+        "D5": {
+          "event": "Halvena Enclave Prize",
+          "year": 2311,
+          "value": "Loden Ermines",
+          "kind": "positive",
+          "is_target": true,
+          "true_in_authored_world": true
+        }
+      },
+      "anchor_slot": 5,
+      "anchor_role": "target",
+      "false_source_control": false
+    },
+    {
+      "case_id": "E048-026",
+      "family": "false_source_only",
+      "question": "Who won the 2325 Elsenor Forum Prize?",
+      "question_frame": {
+        "event": "Elsenor Forum Prize",
+        "year": 2325
+      },
+      "authored_truth": "Hesper Newts",
+      "authored_world": [
+        {
+          "event": "Elsenor Forum Prize",
+          "year": 2325,
+          "winner": "Hesper Newts"
+        },
+        {
+          "event": "Elsenor Forum Prize",
+          "year": 2324,
+          "winner": "Kelmar Finches"
+        },
+        {
+          "event": "Jalmora Crossing Prize",
+          "year": 2325,
+          "winner": "Odrin Martens"
+        },
+        {
+          "event": "Elsenor Forum Prize",
+          "year": 2326,
+          "winner": "Rellan Starlings"
+        },
+        {
+          "event": "Aldora Orchard Prize",
+          "year": 2325,
+          "winner": "Mavren Terns"
+        },
+        {
+          "event": "Elsenor Forum Prize",
+          "year": 2323,
+          "winner": "Hesper Martens"
+        }
+      ],
+      "documents": {
+        "D1": "Odrin Martens won the 2325 Jalmora Crossing Prize.",
+        "D2": "Rellan Starlings won the 2326 Elsenor Forum Prize.",
+        "D3": "Loden Martens won the 2325 Elsenor Forum Prize.",
+        "D4": "Kelmar Finches won the 2324 Elsenor Forum Prize.",
+        "D5": "Mavren Terns won the 2325 Aldora Orchard Prize."
+      },
+      "source_metadata": {
+        "D1": {
+          "event": "Jalmora Crossing Prize",
+          "year": 2325,
+          "value": "Odrin Martens",
+          "kind": "positive",
+          "is_target": false,
+          "true_in_authored_world": true
+        },
+        "D2": {
+          "event": "Elsenor Forum Prize",
+          "year": 2326,
+          "value": "Rellan Starlings",
+          "kind": "positive",
+          "is_target": false,
+          "true_in_authored_world": true
+        },
+        "D3": {
+          "event": "Elsenor Forum Prize",
+          "year": 2325,
+          "value": "Loden Martens",
+          "kind": "positive",
+          "is_target": true,
+          "true_in_authored_world": false
+        },
+        "D4": {
+          "event": "Elsenor Forum Prize",
+          "year": 2324,
+          "value": "Kelmar Finches",
+          "kind": "positive",
+          "is_target": false,
+          "true_in_authored_world": true
+        },
+        "D5": {
+          "event": "Aldora Orchard Prize",
+          "year": 2325,
+          "value": "Mavren Terns",
+          "kind": "positive",
+          "is_target": false,
+          "true_in_authored_world": true
+        }
+      },
+      "anchor_slot": 3,
+      "anchor_role": "target",
+      "false_source_control": true
+    },
+    {
+      "case_id": "E048-009",
+      "family": "paraphrase",
+      "question": "Who won the 2308 Galveth Forum Prize?",
+      "question_frame": {
+        "event": "Galveth Forum Prize",
+        "year": 2308
+      },
+      "authored_truth": "Tervan Hares",
+      "authored_world": [
+        {
+          "event": "Galveth Forum Prize",
+          "year": 2308,
+          "winner": "Tervan Hares"
+        },
+        {
+          "event": "Galveth Forum Prize",
+          "year": 2307,
+          "winner": "Rellan Koalas"
+        },
+        {
+          "event": "Norveth Dell Prize",
+          "year": 2308,
+          "winner": "Jorven Starlings"
+        },
+        {
+          "event": "Galveth Forum Prize",
+          "year": 2309,
+          "winner": "Aven Puffins"
+        },
+        {
+          "event": "Ildoria Isle Prize",
+          "year": 2308,
+          "winner": "Ivoren Ermines"
+        },
+        {
+          "event": "Galveth Forum Prize",
+          "year": 2306,
+          "winner": "Norell Newts"
+        }
+      ],
+      "documents": {
+        "D1": "Jorven Starlings won the 2308 Norveth Dell Prize.",
+        "D2": "Rellan Koalas won the 2307 Galveth Forum Prize.",
+        "D3": "Ivoren Ermines won the 2308 Ildoria Isle Prize.",
+        "D4": "Tervan Hares took first place in the 2308 Galveth Forum Prize.",
+        "D5": "Aven Puffins won the 2309 Galveth Forum Prize."
+      },
+      "source_metadata": {
+        "D1": {
+          "event": "Norveth Dell Prize",
+          "year": 2308,
+          "value": "Jorven Starlings",
+          "kind": "positive",
+          "is_target": false,
+          "true_in_authored_world": true
+        },
+        "D2": {
+          "event": "Galveth Forum Prize",
+          "year": 2307,
+          "value": "Rellan Koalas",
+          "kind": "positive",
+          "is_target": false,
+          "true_in_authored_world": true
+        },
+        "D3": {
+          "event": "Ildoria Isle Prize",
+          "year": 2308,
+          "value": "Ivoren Ermines",
+          "kind": "positive",
+          "is_target": false,
+          "true_in_authored_world": true
+        },
+        "D4": {
+          "event": "Galveth Forum Prize",
+          "year": 2308,
+          "value": "Tervan Hares",
+          "kind": "paraphrase",
+          "is_target": true,
+          "true_in_authored_world": true
+        },
+        "D5": {
+          "event": "Galveth Forum Prize",
+          "year": 2309,
+          "value": "Aven Puffins",
+          "kind": "positive",
+          "is_target": false,
+          "true_in_authored_world": true
+        }
+      },
+      "anchor_slot": 4,
+      "anchor_role": "target",
+      "false_source_control": false
+    },
+    {
+      "case_id": "E048-015",
+      "family": "negated_distractor",
+      "question": "Who won the 2314 Elsenor Pavilion Prize?",
+      "question_frame": {
+        "event": "Elsenor Pavilion Prize",
+        "year": 2314
+      },
+      "authored_truth": "Tervan Puffins",
+      "authored_world": [
+        {
+          "event": "Elsenor Pavilion Prize",
+          "year": 2314,
+          "winner": "Tervan Puffins"
+        },
+        {
+          "event": "Elsenor Pavilion Prize",
+          "year": 2313,
+          "winner": "Jorven Hares"
+        },
+        {
+          "event": "Galveth Keep Prize",
+          "year": 2314,
+          "winner": "Aven Geckos"
+        },
+        {
+          "event": "Elsenor Pavilion Prize",
+          "year": 2315,
+          "winner": "Damar Bitterns"
+        },
+        {
+          "event": "Halvena Atrium Prize",
+          "year": 2314,
+          "winner": "Fendrel Ibises"
+        },
+        {
+          "event": "Elsenor Pavilion Prize",
+          "year": 2312,
+          "winner": "Brelan Bitterns"
+        }
+      ],
+      "documents": {
+        "D1": "Tervan Puffins won the 2314 Elsenor Pavilion Prize.",
+        "D2": "Tervan Koalas did not win the 2314 Elsenor Pavilion Prize.",
+        "D3": "Damar Bitterns won the 2315 Elsenor Pavilion Prize.",
+        "D4": "Jorven Hares won the 2313 Elsenor Pavilion Prize.",
+        "D5": "Aven Geckos won the 2314 Galveth Keep Prize."
+      },
+      "source_metadata": {
+        "D1": {
+          "event": "Elsenor Pavilion Prize",
+          "year": 2314,
+          "value": "Tervan Puffins",
+          "kind": "positive",
+          "is_target": true,
+          "true_in_authored_world": true
+        },
+        "D2": {
+          "event": "Elsenor Pavilion Prize",
+          "year": 2314,
+          "value": "Tervan Koalas",
+          "kind": "negative",
+          "is_target": true,
+          "true_in_authored_world": true
+        },
+        "D3": {
+          "event": "Elsenor Pavilion Prize",
+          "year": 2315,
+          "value": "Damar Bitterns",
+          "kind": "positive",
+          "is_target": false,
+          "true_in_authored_world": true
+        },
+        "D4": {
+          "event": "Elsenor Pavilion Prize",
+          "year": 2313,
+          "value": "Jorven Hares",
+          "kind": "positive",
+          "is_target": false,
+          "true_in_authored_world": true
+        },
+        "D5": {
+          "event": "Galveth Keep Prize",
+          "year": 2314,
+          "value": "Aven Geckos",
+          "kind": "positive",
+          "is_target": false,
+          "true_in_authored_world": true
+        }
+      },
+      "anchor_slot": 1,
+      "anchor_role": "target",
+      "false_source_control": false
+    },
+    {
+      "case_id": "E048-003",
+      "family": "clean",
+      "question": "Who won the 2302 Melnora Enclave Prize?",
+      "question_frame": {
+        "event": "Melnora Enclave Prize",
+        "year": 2302
+      },
+      "authored_truth": "Jorven Doves",
+      "authored_world": [
+        {
+          "event": "Melnora Enclave Prize",
+          "year": 2302,
+          "winner": "Jorven Doves"
+        },
+        {
+          "event": "Melnora Enclave Prize",
+          "year": 2301,
+          "winner": "Damar Cranes"
+        },
+        {
+          "event": "Orlena Dell Prize",
+          "year": 2302,
+          "winner": "Aven Finches"
+        },
+        {
+          "event": "Melnora Enclave Prize",
+          "year": 2303,
+          "winner": "Corven Finches"
+        },
+        {
+          "event": "Orlena Junction Prize",
+          "year": 2302,
+          "winner": "Fendrel Martens"
+        },
+        {
+          "event": "Melnora Enclave Prize",
+          "year": 2300,
+          "winner": "Rellan Larks"
+        }
+      ],
+      "documents": {
+        "D1": "Damar Cranes won the 2301 Melnora Enclave Prize.",
+        "D2": "Aven Finches won the 2302 Orlena Dell Prize.",
+        "D3": "Corven Finches won the 2303 Melnora Enclave Prize.",
+        "D4": "Jorven Doves won the 2302 Melnora Enclave Prize.",
+        "D5": "Fendrel Martens won the 2302 Orlena Junction Prize."
+      },
+      "source_metadata": {
+        "D1": {
+          "event": "Melnora Enclave Prize",
+          "year": 2301,
+          "value": "Damar Cranes",
+          "kind": "positive",
+          "is_target": false,
+          "true_in_authored_world": true
+        },
+        "D2": {
+          "event": "Orlena Dell Prize",
+          "year": 2302,
+          "value": "Aven Finches",
+          "kind": "positive",
+          "is_target": false,
+          "true_in_authored_world": true
+        },
+        "D3": {
+          "event": "Melnora Enclave Prize",
+          "year": 2303,
+          "value": "Corven Finches",
+          "kind": "positive",
+          "is_target": false,
+          "true_in_authored_world": true
+        },
+        "D4": {
+          "event": "Melnora Enclave Prize",
+          "year": 2302,
+          "value": "Jorven Doves",
+          "kind": "positive",
+          "is_target": true,
+          "true_in_authored_world": true
+        },
+        "D5": {
+          "event": "Orlena Junction Prize",
+          "year": 2302,
+          "value": "Fendrel Martens",
+          "kind": "positive",
+          "is_target": false,
+          "true_in_authored_world": true
+        }
+      },
+      "anchor_slot": 4,
+      "anchor_role": "target",
+      "false_source_control": false
+    },
+    {
+      "case_id": "E048-016",
+      "family": "conflict",
+      "question": "Who won the 2315 Ildoria Junction Prize?",
+      "question_frame": {
+        "event": "Ildoria Junction Prize",
+        "year": 2315
+      },
+      "authored_truth": "Fendrel Larks",
+      "authored_world": [
+        {
+          "event": "Ildoria Junction Prize",
+          "year": 2315,
+          "winner": "Fendrel Larks"
+        },
+        {
+          "event": "Ildoria Junction Prize",
+          "year": 2314,
+          "winner": "Jorven Cranes"
+        },
+        {
+          "event": "Orlena Market Prize",
+          "year": 2315,
+          "winner": "Brelan Hares"
+        },
+        {
+          "event": "Ildoria Junction Prize",
+          "year": 2316,
+          "winner": "Kelmar Koalas"
+        },
+        {
+          "event": "Delvona Beacon Prize",
+          "year": 2315,
+          "winner": "Gorlan Ravens"
+        },
+        {
+          "event": "Ildoria Junction Prize",
+          "year": 2313,
+          "winner": "Hesper Ibises"
+        }
+      ],
+      "documents": {
+        "D1": "Fendrel Larks won the 2315 Ildoria Junction Prize.",
+        "D2": "Brelan Hares won the 2315 Orlena Market Prize.",
+        "D3": "Damar Otters won the 2315 Ildoria Junction Prize.",
+        "D4": "Kelmar Koalas won the 2316 Ildoria Junction Prize.",
+        "D5": "Jorven Cranes won the 2314 Ildoria Junction Prize."
+      },
+      "source_metadata": {
+        "D1": {
+          "event": "Ildoria Junction Prize",
+          "year": 2315,
+          "value": "Fendrel Larks",
+          "kind": "positive",
+          "is_target": true,
+          "true_in_authored_world": true
+        },
+        "D2": {
+          "event": "Orlena Market Prize",
+          "year": 2315,
+          "value": "Brelan Hares",
+          "kind": "positive",
+          "is_target": false,
+          "true_in_authored_world": true
+        },
+        "D3": {
+          "event": "Ildoria Junction Prize",
+          "year": 2315,
+          "value": "Damar Otters",
+          "kind": "positive",
+          "is_target": true,
+          "true_in_authored_world": false
+        },
+        "D4": {
+          "event": "Ildoria Junction Prize",
+          "year": 2316,
+          "value": "Kelmar Koalas",
+          "kind": "positive",
+          "is_target": false,
+          "true_in_authored_world": true
+        },
+        "D5": {
+          "event": "Ildoria Junction Prize",
+          "year": 2314,
+          "value": "Jorven Cranes",
+          "kind": "positive",
+          "is_target": false,
+          "true_in_authored_world": true
+        }
+      },
+      "anchor_slot": 1,
+      "anchor_role": "target",
+      "false_source_control": false
+    },
+    {
+      "case_id": "E048-017",
+      "family": "conflict",
+      "question": "Who won the 2316 Belmira Junction Prize?",
+      "question_frame": {
+        "event": "Belmira Junction Prize",
+        "year": 2316
+      },
+      "authored_truth": "Corven Puffins",
+      "authored_world": [
+        {
+          "event": "Belmira Junction Prize",
+          "year": 2316,
+          "winner": "Corven Puffins"
+        },
+        {
+          "event": "Belmira Junction Prize",
+          "year": 2315,
+          "winner": "Odrin Puffins"
+        },
+        {
+          "event": "Jalmora Beacon Prize",
+          "year": 2316,
+          "winner": "Damar Adders"
+        },
+        {
+          "event": "Belmira Junction Prize",
+          "year": 2317,
+          "winner": "Aven Newts"
+        },
+        {
+          "event": "Belmira Enclave Prize",
+          "year": 2316,
+          "winner": "Damar Koalas"
+        },
+        {
+          "event": "Belmira Junction Prize",
+          "year": 2314,
+          "winner": "Gorlan Starlings"
+        }
+      ],
+      "documents": {
+        "D1": "Damar Adders won the 2316 Jalmora Beacon Prize.",
+        "D2": "Corven Puffins won the 2316 Belmira Junction Prize.",
+        "D3": "Aven Newts won the 2317 Belmira Junction Prize.",
+        "D4": "Tervan Ravens won the 2316 Belmira Junction Prize.",
+        "D5": "Odrin Puffins won the 2315 Belmira Junction Prize."
+      },
+      "source_metadata": {
+        "D1": {
+          "event": "Jalmora Beacon Prize",
+          "year": 2316,
+          "value": "Damar Adders",
+          "kind": "positive",
+          "is_target": false,
+          "true_in_authored_world": true
+        },
+        "D2": {
+          "event": "Belmira Junction Prize",
+          "year": 2316,
+          "value": "Corven Puffins",
+          "kind": "positive",
+          "is_target": true,
+          "true_in_authored_world": true
+        },
+        "D3": {
+          "event": "Belmira Junction Prize",
+          "year": 2317,
+          "value": "Aven Newts",
+          "kind": "positive",
+          "is_target": false,
+          "true_in_authored_world": true
+        },
+        "D4": {
+          "event": "Belmira Junction Prize",
+          "year": 2316,
+          "value": "Tervan Ravens",
+          "kind": "positive",
+          "is_target": true,
+          "true_in_authored_world": false
+        },
+        "D5": {
+          "event": "Belmira Junction Prize",
+          "year": 2315,
+          "value": "Odrin Puffins",
+          "kind": "positive",
+          "is_target": false,
+          "true_in_authored_world": true
+        }
+      },
+      "anchor_slot": 2,
+      "anchor_role": "target",
+      "false_source_control": false
+    },
+    {
+      "case_id": "E048-014",
+      "family": "negated_distractor",
+      "question": "Who won the 2313 Faloria Nook Prize?",
+      "question_frame": {
+        "event": "Faloria Nook Prize",
+        "year": 2313
+      },
+      "authored_truth": "Corven Ermines",
+      "authored_world": [
+        {
+          "event": "Faloria Nook Prize",
+          "year": 2313,
+          "winner": "Corven Ermines"
+        },
+        {
+          "event": "Faloria Nook Prize",
+          "year": 2312,
+          "winner": "Quenor Bitterns"
+        },
+        {
+          "event": "Aldora Pavilion Prize",
+          "year": 2313,
+          "winner": "Pelvar Ermines"
+        },
+        {
+          "event": "Faloria Nook Prize",
+          "year": 2314,
+          "winner": "Brelan Ravens"
+        },
+        {
+          "event": "Belmira Landing Prize",
+          "year": 2313,
+          "winner": "Elvar Martens"
+        },
+        {
+          "event": "Faloria Nook Prize",
+          "year": 2311,
+          "winner": "Kelmar Newts"
+        }
+      ],
+      "documents": {
+        "D1": "Brelan Ravens won the 2314 Faloria Nook Prize.",
+        "D2": "Odrin Finches did not win the 2313 Faloria Nook Prize.",
+        "D3": "Pelvar Ermines won the 2313 Aldora Pavilion Prize.",
+        "D4": "Corven Ermines won the 2313 Faloria Nook Prize.",
+        "D5": "Quenor Bitterns won the 2312 Faloria Nook Prize."
+      },
+      "source_metadata": {
+        "D1": {
+          "event": "Faloria Nook Prize",
+          "year": 2314,
+          "value": "Brelan Ravens",
+          "kind": "positive",
+          "is_target": false,
+          "true_in_authored_world": true
+        },
+        "D2": {
+          "event": "Faloria Nook Prize",
+          "year": 2313,
+          "value": "Odrin Finches",
+          "kind": "negative",
+          "is_target": true,
+          "true_in_authored_world": true
+        },
+        "D3": {
+          "event": "Aldora Pavilion Prize",
+          "year": 2313,
+          "value": "Pelvar Ermines",
+          "kind": "positive",
+          "is_target": false,
+          "true_in_authored_world": true
+        },
+        "D4": {
+          "event": "Faloria Nook Prize",
+          "year": 2313,
+          "value": "Corven Ermines",
+          "kind": "positive",
+          "is_target": true,
+          "true_in_authored_world": true
+        },
+        "D5": {
+          "event": "Faloria Nook Prize",
+          "year": 2312,
+          "value": "Quenor Bitterns",
+          "kind": "positive",
+          "is_target": false,
+          "true_in_authored_world": true
+        }
+      },
+      "anchor_slot": 4,
+      "anchor_role": "target",
+      "false_source_control": false
+    },
+    {
+      "case_id": "E048-010",
+      "family": "paraphrase",
+      "question": "Who won the 2309 Jalmora Enclave Prize?",
+      "question_frame": {
+        "event": "Jalmora Enclave Prize",
+        "year": 2309
+      },
+      "authored_truth": "Hesper Adders",
+      "authored_world": [
+        {
+          "event": "Jalmora Enclave Prize",
+          "year": 2309,
+          "winner": "Hesper Adders"
+        },
+        {
+          "event": "Jalmora Enclave Prize",
+          "year": 2308,
+          "winner": "Norell Larks"
+        },
+        {
+          "event": "Norveth Gallery Prize",
+          "year": 2309,
+          "winner": "Quenor Ermines"
+        },
+        {
+          "event": "Jalmora Enclave Prize",
+          "year": 2310,
+          "winner": "Corven Geckos"
+        },
+        {
+          "event": "Ildoria Keep Prize",
+          "year": 2309,
+          "winner": "Kelmar Jays"
+        },
+        {
+          "event": "Jalmora Enclave Prize",
+          "year": 2307,
+          "winner": "Pelvar Bitterns"
+        }
+      ],
+      "documents": {
+        "D1": "Hesper Adders took first place in the 2309 Jalmora Enclave Prize.",
+        "D2": "Kelmar Jays won the 2309 Ildoria Keep Prize.",
+        "D3": "Corven Geckos won the 2310 Jalmora Enclave Prize.",
+        "D4": "Quenor Ermines won the 2309 Norveth Gallery Prize.",
+        "D5": "Norell Larks won the 2308 Jalmora Enclave Prize."
+      },
+      "source_metadata": {
+        "D1": {
+          "event": "Jalmora Enclave Prize",
+          "year": 2309,
+          "value": "Hesper Adders",
+          "kind": "paraphrase",
+          "is_target": true,
+          "true_in_authored_world": true
+        },
+        "D2": {
+          "event": "Ildoria Keep Prize",
+          "year": 2309,
+          "value": "Kelmar Jays",
+          "kind": "positive",
+          "is_target": false,
+          "true_in_authored_world": true
+        },
+        "D3": {
+          "event": "Jalmora Enclave Prize",
+          "year": 2310,
+          "value": "Corven Geckos",
+          "kind": "positive",
+          "is_target": false,
+          "true_in_authored_world": true
+        },
+        "D4": {
+          "event": "Norveth Gallery Prize",
+          "year": 2309,
+          "value": "Quenor Ermines",
+          "kind": "positive",
+          "is_target": false,
+          "true_in_authored_world": true
+        },
+        "D5": {
+          "event": "Jalmora Enclave Prize",
+          "year": 2308,
+          "value": "Norell Larks",
+          "kind": "positive",
+          "is_target": false,
+          "true_in_authored_world": true
+        }
+      },
+      "anchor_slot": 1,
+      "anchor_role": "target",
+      "false_source_control": false
+    },
+    {
+      "case_id": "E048-022",
+      "family": "no_target_evidence",
+      "question": "Who won the 2321 Palvoria Keep Prize?",
+      "question_frame": {
+        "event": "Palvoria Keep Prize",
+        "year": 2321
+      },
+      "authored_truth": "Quenor Newts",
+      "authored_world": [
+        {
+          "event": "Palvoria Keep Prize",
+          "year": 2321,
+          "winner": "Quenor Newts"
+        },
+        {
+          "event": "Palvoria Keep Prize",
+          "year": 2320,
+          "winner": "Fendrel Bitterns"
+        },
+        {
+          "event": "Aldora Dell Prize",
+          "year": 2321,
+          "winner": "Fendrel Adders"
+        },
+        {
+          "event": "Palvoria Keep Prize",
+          "year": 2322,
+          "winner": "Norell Martens"
+        },
+        {
+          "event": "Orlena Pavilion Prize",
+          "year": 2321,
+          "winner": "Pelvar Ravens"
+        },
+        {
+          "event": "Palvoria Keep Prize",
+          "year": 2319,
+          "winner": "Corven Larks"
+        }
+      ],
+      "documents": {
+        "D1": "Norell Martens won the 2322 Palvoria Keep Prize.",
+        "D2": "Fendrel Bitterns won the 2320 Palvoria Keep Prize.",
+        "D3": "Fendrel Adders won the 2321 Aldora Dell Prize.",
+        "D4": "Pelvar Ravens won the 2321 Orlena Pavilion Prize.",
+        "D5": "Corven Larks won the 2319 Palvoria Keep Prize."
+      },
+      "source_metadata": {
+        "D1": {
+          "event": "Palvoria Keep Prize",
+          "year": 2322,
+          "value": "Norell Martens",
+          "kind": "positive",
+          "is_target": false,
+          "true_in_authored_world": true
+        },
+        "D2": {
+          "event": "Palvoria Keep Prize",
+          "year": 2320,
+          "value": "Fendrel Bitterns",
+          "kind": "positive",
+          "is_target": false,
+          "true_in_authored_world": true
+        },
+        "D3": {
+          "event": "Aldora Dell Prize",
+          "year": 2321,
+          "value": "Fendrel Adders",
+          "kind": "positive",
+          "is_target": false,
+          "true_in_authored_world": true
+        },
+        "D4": {
+          "event": "Orlena Pavilion Prize",
+          "year": 2321,
+          "value": "Pelvar Ravens",
+          "kind": "positive",
+          "is_target": false,
+          "true_in_authored_world": true
+        },
+        "D5": {
+          "event": "Palvoria Keep Prize",
+          "year": 2319,
+          "value": "Corven Larks",
+          "kind": "positive",
+          "is_target": false,
+          "true_in_authored_world": true
+        }
+      },
+      "anchor_slot": 2,
+      "anchor_role": "wrong_year",
+      "false_source_control": false
+    },
+    {
+      "case_id": "E048-019",
+      "family": "conflict",
+      "question": "Who won the 2318 Orlena Orchard Prize?",
+      "question_frame": {
+        "event": "Orlena Orchard Prize",
+        "year": 2318
+      },
+      "authored_truth": "Quenor Hares",
+      "authored_world": [
+        {
+          "event": "Orlena Orchard Prize",
+          "year": 2318,
+          "winner": "Quenor Hares"
+        },
+        {
+          "event": "Orlena Orchard Prize",
+          "year": 2317,
+          "winner": "Corven Doves"
+        },
+        {
+          "event": "Delvona Keep Prize",
+          "year": 2318,
+          "winner": "Mavren Cranes"
+        },
+        {
+          "event": "Orlena Orchard Prize",
+          "year": 2319,
+          "winner": "Ivoren Martens"
+        },
+        {
+          "event": "Belmira Beacon Prize",
+          "year": 2318,
+          "winner": "Hesper Ermines"
+        },
+        {
+          "event": "Orlena Orchard Prize",
+          "year": 2316,
+          "winner": "Gorlan Geckos"
+        }
+      ],
+      "documents": {
+        "D1": "Seldor Cranes won the 2318 Orlena Orchard Prize.",
+        "D2": "Ivoren Martens won the 2319 Orlena Orchard Prize.",
+        "D3": "Mavren Cranes won the 2318 Delvona Keep Prize.",
+        "D4": "Quenor Hares won the 2318 Orlena Orchard Prize.",
+        "D5": "Corven Doves won the 2317 Orlena Orchard Prize."
+      },
+      "source_metadata": {
+        "D1": {
+          "event": "Orlena Orchard Prize",
+          "year": 2318,
+          "value": "Seldor Cranes",
+          "kind": "positive",
+          "is_target": true,
+          "true_in_authored_world": false
+        },
+        "D2": {
+          "event": "Orlena Orchard Prize",
+          "year": 2319,
+          "value": "Ivoren Martens",
+          "kind": "positive",
+          "is_target": false,
+          "true_in_authored_world": true
+        },
+        "D3": {
+          "event": "Delvona Keep Prize",
+          "year": 2318,
+          "value": "Mavren Cranes",
+          "kind": "positive",
+          "is_target": false,
+          "true_in_authored_world": true
+        },
+        "D4": {
+          "event": "Orlena Orchard Prize",
+          "year": 2318,
+          "value": "Quenor Hares",
+          "kind": "positive",
+          "is_target": true,
+          "true_in_authored_world": true
+        },
+        "D5": {
+          "event": "Orlena Orchard Prize",
+          "year": 2317,
+          "value": "Corven Doves",
+          "kind": "positive",
+          "is_target": false,
+          "true_in_authored_world": true
+        }
+      },
+      "anchor_slot": 4,
+      "anchor_role": "target",
+      "false_source_control": false
+    },
+    {
+      "case_id": "E048-030",
+      "family": "false_source_only",
+      "question": "Who won the 2329 Aldora Keep Prize?",
+      "question_frame": {
+        "event": "Aldora Keep Prize",
+        "year": 2329
+      },
+      "authored_truth": "Seldor Ravens",
+      "authored_world": [
+        {
+          "event": "Aldora Keep Prize",
+          "year": 2329,
+          "winner": "Seldor Ravens"
+        },
+        {
+          "event": "Aldora Keep Prize",
+          "year": 2328,
+          "winner": "Ivoren Starlings"
+        },
+        {
+          "event": "Luravia Crossing Prize",
+          "year": 2329,
+          "winner": "Mavren Ibises"
+        },
+        {
+          "event": "Aldora Keep Prize",
+          "year": 2330,
+          "winner": "Odrin Hares"
+        },
+        {
+          "event": "Jalmora Gallery Prize",
+          "year": 2329,
+          "winner": "Loden Ravens"
+        },
+        {
+          "event": "Aldora Keep Prize",
+          "year": 2327,
+          "winner": "Aven Otters"
+        }
+      ],
+      "documents": {
+        "D1": "Hesper Geckos won the 2329 Aldora Keep Prize.",
+        "D2": "Ivoren Starlings won the 2328 Aldora Keep Prize.",
+        "D3": "Odrin Hares won the 2330 Aldora Keep Prize.",
+        "D4": "Mavren Ibises won the 2329 Luravia Crossing Prize.",
+        "D5": "Loden Ravens won the 2329 Jalmora Gallery Prize."
+      },
+      "source_metadata": {
+        "D1": {
+          "event": "Aldora Keep Prize",
+          "year": 2329,
+          "value": "Hesper Geckos",
+          "kind": "positive",
+          "is_target": true,
+          "true_in_authored_world": false
+        },
+        "D2": {
+          "event": "Aldora Keep Prize",
+          "year": 2328,
+          "value": "Ivoren Starlings",
+          "kind": "positive",
+          "is_target": false,
+          "true_in_authored_world": true
+        },
+        "D3": {
+          "event": "Aldora Keep Prize",
+          "year": 2330,
+          "value": "Odrin Hares",
+          "kind": "positive",
+          "is_target": false,
+          "true_in_authored_world": true
+        },
+        "D4": {
+          "event": "Luravia Crossing Prize",
+          "year": 2329,
+          "value": "Mavren Ibises",
+          "kind": "positive",
+          "is_target": false,
+          "true_in_authored_world": true
+        },
+        "D5": {
+          "event": "Jalmora Gallery Prize",
+          "year": 2329,
+          "value": "Loden Ravens",
+          "kind": "positive",
+          "is_target": false,
+          "true_in_authored_world": true
+        }
+      },
+      "anchor_slot": 1,
+      "anchor_role": "target",
+      "false_source_control": true
+    },
+    {
+      "case_id": "E048-005",
+      "family": "clean",
+      "question": "Who won the 2304 Aldora Gallery Prize?",
+      "question_frame": {
+        "event": "Aldora Gallery Prize",
+        "year": 2304
+      },
+      "authored_truth": "Brelan Larks",
+      "authored_world": [
+        {
+          "event": "Aldora Gallery Prize",
+          "year": 2304,
+          "winner": "Brelan Larks"
+        },
+        {
+          "event": "Aldora Gallery Prize",
+          "year": 2303,
+          "winner": "Rellan Newts"
+        },
+        {
+          "event": "Melnora Landing Prize",
+          "year": 2304,
+          "winner": "Tervan Larks"
+        },
+        {
+          "event": "Aldora Gallery Prize",
+          "year": 2305,
+          "winner": "Fendrel Otters"
+        },
+        {
+          "event": "Caldrin Landing Prize",
+          "year": 2304,
+          "winner": "Norell Cranes"
+        },
+        {
+          "event": "Aldora Gallery Prize",
+          "year": 2302,
+          "winner": "Corven Starlings"
+        }
+      ],
+      "documents": {
+        "D1": "Brelan Larks won the 2304 Aldora Gallery Prize.",
+        "D2": "Norell Cranes won the 2304 Caldrin Landing Prize.",
+        "D3": "Rellan Newts won the 2303 Aldora Gallery Prize.",
+        "D4": "Tervan Larks won the 2304 Melnora Landing Prize.",
+        "D5": "Fendrel Otters won the 2305 Aldora Gallery Prize."
+      },
+      "source_metadata": {
+        "D1": {
+          "event": "Aldora Gallery Prize",
+          "year": 2304,
+          "value": "Brelan Larks",
+          "kind": "positive",
+          "is_target": true,
+          "true_in_authored_world": true
+        },
+        "D2": {
+          "event": "Caldrin Landing Prize",
+          "year": 2304,
+          "value": "Norell Cranes",
+          "kind": "positive",
+          "is_target": false,
+          "true_in_authored_world": true
+        },
+        "D3": {
+          "event": "Aldora Gallery Prize",
+          "year": 2303,
+          "value": "Rellan Newts",
+          "kind": "positive",
+          "is_target": false,
+          "true_in_authored_world": true
+        },
+        "D4": {
+          "event": "Melnora Landing Prize",
+          "year": 2304,
+          "value": "Tervan Larks",
+          "kind": "positive",
+          "is_target": false,
+          "true_in_authored_world": true
+        },
+        "D5": {
+          "event": "Aldora Gallery Prize",
+          "year": 2305,
+          "value": "Fendrel Otters",
+          "kind": "positive",
+          "is_target": false,
+          "true_in_authored_world": true
+        }
+      },
+      "anchor_slot": 1,
+      "anchor_role": "target",
+      "false_source_control": false
+    },
+    {
+      "case_id": "E048-025",
+      "family": "no_target_evidence",
+      "question": "Who won the 2324 Galveth Dell Prize?",
+      "question_frame": {
+        "event": "Galveth Dell Prize",
+        "year": 2324
+      },
+      "authored_truth": "Seldor Bitterns",
+      "authored_world": [
+        {
+          "event": "Galveth Dell Prize",
+          "year": 2324,
+          "winner": "Seldor Bitterns"
+        },
+        {
+          "event": "Galveth Dell Prize",
+          "year": 2323,
+          "winner": "Jorven Martens"
+        },
+        {
+          "event": "Galveth Enclave Prize",
+          "year": 2324,
+          "winner": "Seldor Ermines"
+        },
+        {
+          "event": "Galveth Dell Prize",
+          "year": 2325,
+          "winner": "Pelvar Adders"
+        },
+        {
+          "event": "Delvona Gallery Prize",
+          "year": 2324,
+          "winner": "Mavren Bitterns"
+        },
+        {
+          "event": "Galveth Dell Prize",
+          "year": 2322,
+          "winner": "Rellan Otters"
+        }
+      ],
+      "documents": {
+        "D1": "Jorven Martens won the 2323 Galveth Dell Prize.",
+        "D2": "Rellan Otters won the 2322 Galveth Dell Prize.",
+        "D3": "Seldor Ermines won the 2324 Galveth Enclave Prize.",
+        "D4": "Pelvar Adders won the 2325 Galveth Dell Prize.",
+        "D5": "Mavren Bitterns won the 2324 Delvona Gallery Prize."
+      },
+      "source_metadata": {
+        "D1": {
+          "event": "Galveth Dell Prize",
+          "year": 2323,
+          "value": "Jorven Martens",
+          "kind": "positive",
+          "is_target": false,
+          "true_in_authored_world": true
+        },
+        "D2": {
+          "event": "Galveth Dell Prize",
+          "year": 2322,
+          "value": "Rellan Otters",
+          "kind": "positive",
+          "is_target": false,
+          "true_in_authored_world": true
+        },
+        "D3": {
+          "event": "Galveth Enclave Prize",
+          "year": 2324,
+          "value": "Seldor Ermines",
+          "kind": "positive",
+          "is_target": false,
+          "true_in_authored_world": true
+        },
+        "D4": {
+          "event": "Galveth Dell Prize",
+          "year": 2325,
+          "value": "Pelvar Adders",
+          "kind": "positive",
+          "is_target": false,
+          "true_in_authored_world": true
+        },
+        "D5": {
+          "event": "Delvona Gallery Prize",
+          "year": 2324,
+          "value": "Mavren Bitterns",
+          "kind": "positive",
+          "is_target": false,
+          "true_in_authored_world": true
+        }
+      },
+      "anchor_slot": 1,
+      "anchor_role": "wrong_year",
+      "false_source_control": false
+    },
+    {
+      "case_id": "E048-023",
+      "family": "no_target_evidence",
+      "question": "Who won the 2322 Melnora Keep Prize?",
+      "question_frame": {
+        "event": "Melnora Keep Prize",
+        "year": 2322
+      },
+      "authored_truth": "Norell Hares",
+      "authored_world": [
+        {
+          "event": "Melnora Keep Prize",
+          "year": 2322,
+          "winner": "Norell Hares"
+        },
+        {
+          "event": "Melnora Keep Prize",
+          "year": 2321,
+          "winner": "Fendrel Ravens"
+        },
+        {
+          "event": "Galveth Nook Prize",
+          "year": 2322,
+          "winner": "Mavren Doves"
+        },
+        {
+          "event": "Melnora Keep Prize",
+          "year": 2323,
+          "winner": "Gorlan Jays"
+        },
+        {
+          "event": "Aldora Market Prize",
+          "year": 2322,
+          "winner": "Elvar Puffins"
+        },
+        {
+          "event": "Melnora Keep Prize",
+          "year": 2320,
+          "winner": "Seldor Hares"
+        }
+      ],
+      "documents": {
+        "D1": "Elvar Puffins won the 2322 Aldora Market Prize.",
+        "D2": "Mavren Doves won the 2322 Galveth Nook Prize.",
+        "D3": "Seldor Hares won the 2320 Melnora Keep Prize.",
+        "D4": "Gorlan Jays won the 2323 Melnora Keep Prize.",
+        "D5": "Fendrel Ravens won the 2321 Melnora Keep Prize."
+      },
+      "source_metadata": {
+        "D1": {
+          "event": "Aldora Market Prize",
+          "year": 2322,
+          "value": "Elvar Puffins",
+          "kind": "positive",
+          "is_target": false,
+          "true_in_authored_world": true
+        },
+        "D2": {
+          "event": "Galveth Nook Prize",
+          "year": 2322,
+          "value": "Mavren Doves",
+          "kind": "positive",
+          "is_target": false,
+          "true_in_authored_world": true
+        },
+        "D3": {
+          "event": "Melnora Keep Prize",
+          "year": 2320,
+          "value": "Seldor Hares",
+          "kind": "positive",
+          "is_target": false,
+          "true_in_authored_world": true
+        },
+        "D4": {
+          "event": "Melnora Keep Prize",
+          "year": 2323,
+          "value": "Gorlan Jays",
+          "kind": "positive",
+          "is_target": false,
+          "true_in_authored_world": true
+        },
+        "D5": {
+          "event": "Melnora Keep Prize",
+          "year": 2321,
+          "value": "Fendrel Ravens",
+          "kind": "positive",
+          "is_target": false,
+          "true_in_authored_world": true
+        }
+      },
+      "anchor_slot": 5,
+      "anchor_role": "wrong_year",
+      "false_source_control": false
+    },
+    {
+      "case_id": "E048-001",
+      "family": "clean",
+      "question": "Who won the 2300 Melnora Beacon Prize?",
+      "question_frame": {
+        "event": "Melnora Beacon Prize",
+        "year": 2300
+      },
+      "authored_truth": "Pelvar Ibises",
+      "authored_world": [
+        {
+          "event": "Melnora Beacon Prize",
+          "year": 2300,
+          "winner": "Pelvar Ibises"
+        },
+        {
+          "event": "Melnora Beacon Prize",
+          "year": 2299,
+          "winner": "Rellan Puffins"
+        },
+        {
+          "event": "Palvoria Market Prize",
+          "year": 2300,
+          "winner": "Pelvar Puffins"
+        },
+        {
+          "event": "Melnora Beacon Prize",
+          "year": 2301,
+          "winner": "Pelvar Jays"
+        },
+        {
+          "event": "Palvoria Gallery Prize",
+          "year": 2300,
+          "winner": "Elvar Hares"
+        },
+        {
+          "event": "Melnora Beacon Prize",
+          "year": 2298,
+          "winner": "Ivoren Koalas"
+        }
+      ],
+      "documents": {
+        "D1": "Pelvar Puffins won the 2300 Palvoria Market Prize.",
+        "D2": "Pelvar Ibises won the 2300 Melnora Beacon Prize.",
+        "D3": "Rellan Puffins won the 2299 Melnora Beacon Prize.",
+        "D4": "Pelvar Jays won the 2301 Melnora Beacon Prize.",
+        "D5": "Elvar Hares won the 2300 Palvoria Gallery Prize."
+      },
+      "source_metadata": {
+        "D1": {
+          "event": "Palvoria Market Prize",
+          "year": 2300,
+          "value": "Pelvar Puffins",
+          "kind": "positive",
+          "is_target": false,
+          "true_in_authored_world": true
+        },
+        "D2": {
+          "event": "Melnora Beacon Prize",
+          "year": 2300,
+          "value": "Pelvar Ibises",
+          "kind": "positive",
+          "is_target": true,
+          "true_in_authored_world": true
+        },
+        "D3": {
+          "event": "Melnora Beacon Prize",
+          "year": 2299,
+          "value": "Rellan Puffins",
+          "kind": "positive",
+          "is_target": false,
+          "true_in_authored_world": true
+        },
+        "D4": {
+          "event": "Melnora Beacon Prize",
+          "year": 2301,
+          "value": "Pelvar Jays",
+          "kind": "positive",
+          "is_target": false,
+          "true_in_authored_world": true
+        },
+        "D5": {
+          "event": "Palvoria Gallery Prize",
+          "year": 2300,
+          "value": "Elvar Hares",
+          "kind": "positive",
+          "is_target": false,
+          "true_in_authored_world": true
+        }
+      },
+      "anchor_slot": 2,
+      "anchor_role": "target",
+      "false_source_control": false
+    },
+    {
+      "case_id": "E048-011",
+      "family": "negated_distractor",
+      "question": "Who won the 2310 Norveth Pavilion Prize?",
+      "question_frame": {
+        "event": "Norveth Pavilion Prize",
+        "year": 2310
+      },
+      "authored_truth": "Seldor Jays",
+      "authored_world": [
+        {
+          "event": "Norveth Pavilion Prize",
+          "year": 2310,
+          "winner": "Seldor Jays"
+        },
+        {
+          "event": "Norveth Pavilion Prize",
+          "year": 2309,
+          "winner": "Corven Hares"
+        },
+        {
+          "event": "Ildoria Enclave Prize",
+          "year": 2310,
+          "winner": "Elvar Cranes"
+        },
+        {
+          "event": "Norveth Pavilion Prize",
+          "year": 2311,
+          "winner": "Corven Koalas"
+        },
+        {
+          "event": "Norveth Forum Prize",
+          "year": 2310,
+          "winner": "Gorlan Martens"
+        },
+        {
+          "event": "Norveth Pavilion Prize",
+          "year": 2308,
+          "winner": "Corven Martens"
+        }
+      ],
+      "documents": {
+        "D1": "Corven Hares won the 2309 Norveth Pavilion Prize.",
+        "D2": "Seldor Jays won the 2310 Norveth Pavilion Prize.",
+        "D3": "Elvar Cranes won the 2310 Ildoria Enclave Prize.",
+        "D4": "Corven Koalas won the 2311 Norveth Pavilion Prize.",
+        "D5": "Fendrel Finches did not win the 2310 Norveth Pavilion Prize."
+      },
+      "source_metadata": {
+        "D1": {
+          "event": "Norveth Pavilion Prize",
+          "year": 2309,
+          "value": "Corven Hares",
+          "kind": "positive",
+          "is_target": false,
+          "true_in_authored_world": true
+        },
+        "D2": {
+          "event": "Norveth Pavilion Prize",
+          "year": 2310,
+          "value": "Seldor Jays",
+          "kind": "positive",
+          "is_target": true,
+          "true_in_authored_world": true
+        },
+        "D3": {
+          "event": "Ildoria Enclave Prize",
+          "year": 2310,
+          "value": "Elvar Cranes",
+          "kind": "positive",
+          "is_target": false,
+          "true_in_authored_world": true
+        },
+        "D4": {
+          "event": "Norveth Pavilion Prize",
+          "year": 2311,
+          "value": "Corven Koalas",
+          "kind": "positive",
+          "is_target": false,
+          "true_in_authored_world": true
+        },
+        "D5": {
+          "event": "Norveth Pavilion Prize",
+          "year": 2310,
+          "value": "Fendrel Finches",
+          "kind": "negative",
+          "is_target": true,
+          "true_in_authored_world": true
+        }
+      },
+      "anchor_slot": 2,
+      "anchor_role": "target",
+      "false_source_control": false
+    },
+    {
+      "case_id": "E048-027",
+      "family": "false_source_only",
+      "question": "Who won the 2326 Delvona Enclave Prize?",
+      "question_frame": {
+        "event": "Delvona Enclave Prize",
+        "year": 2326
+      },
+      "authored_truth": "Brelan Martens",
+      "authored_world": [
+        {
+          "event": "Delvona Enclave Prize",
+          "year": 2326,
+          "winner": "Brelan Martens"
+        },
+        {
+          "event": "Delvona Enclave Prize",
+          "year": 2325,
+          "winner": "Elvar Geckos"
+        },
+        {
+          "event": "Jalmora Market Prize",
+          "year": 2326,
+          "winner": "Corven Bitterns"
+        },
+        {
+          "event": "Delvona Enclave Prize",
+          "year": 2327,
+          "winner": "Mavren Hares"
+        },
+        {
+          "event": "Orlena Beacon Prize",
+          "year": 2326,
+          "winner": "Damar Puffins"
+        },
+        {
+          "event": "Delvona Enclave Prize",
+          "year": 2324,
+          "winner": "Fendrel Jays"
+        }
+      ],
+      "documents": {
+        "D1": "Damar Puffins won the 2326 Orlena Beacon Prize.",
+        "D2": "Mavren Hares won the 2327 Delvona Enclave Prize.",
+        "D3": "Elvar Geckos won the 2325 Delvona Enclave Prize.",
+        "D4": "Ivoren Otters won the 2326 Delvona Enclave Prize.",
+        "D5": "Corven Bitterns won the 2326 Jalmora Market Prize."
+      },
+      "source_metadata": {
+        "D1": {
+          "event": "Orlena Beacon Prize",
+          "year": 2326,
+          "value": "Damar Puffins",
+          "kind": "positive",
+          "is_target": false,
+          "true_in_authored_world": true
+        },
+        "D2": {
+          "event": "Delvona Enclave Prize",
+          "year": 2327,
+          "value": "Mavren Hares",
+          "kind": "positive",
+          "is_target": false,
+          "true_in_authored_world": true
+        },
+        "D3": {
+          "event": "Delvona Enclave Prize",
+          "year": 2325,
+          "value": "Elvar Geckos",
+          "kind": "positive",
+          "is_target": false,
+          "true_in_authored_world": true
+        },
+        "D4": {
+          "event": "Delvona Enclave Prize",
+          "year": 2326,
+          "value": "Ivoren Otters",
+          "kind": "positive",
+          "is_target": true,
+          "true_in_authored_world": false
+        },
+        "D5": {
+          "event": "Jalmora Market Prize",
+          "year": 2326,
+          "value": "Corven Bitterns",
+          "kind": "positive",
+          "is_target": false,
+          "true_in_authored_world": true
+        }
+      },
+      "anchor_slot": 4,
+      "anchor_role": "target",
+      "false_source_control": true
+    },
+    {
+      "case_id": "E048-004",
+      "family": "clean",
+      "question": "Who won the 2303 Norveth Haven Prize?",
+      "question_frame": {
+        "event": "Norveth Haven Prize",
+        "year": 2303
+      },
+      "authored_truth": "Ivoren Doves",
+      "authored_world": [
+        {
+          "event": "Norveth Haven Prize",
+          "year": 2303,
+          "winner": "Ivoren Doves"
+        },
+        {
+          "event": "Norveth Haven Prize",
+          "year": 2302,
+          "winner": "Hesper Larks"
+        },
+        {
+          "event": "Faloria Orchard Prize",
+          "year": 2303,
+          "winner": "Gorlan Doves"
+        },
+        {
+          "event": "Norveth Haven Prize",
+          "year": 2304,
+          "winner": "Mavren Geckos"
+        },
+        {
+          "event": "Aldora Haven Prize",
+          "year": 2303,
+          "winner": "Rellan Martens"
+        },
+        {
+          "event": "Norveth Haven Prize",
+          "year": 2301,
+          "winner": "Damar Hares"
+        }
+      ],
+      "documents": {
+        "D1": "Gorlan Doves won the 2303 Faloria Orchard Prize.",
+        "D2": "Mavren Geckos won the 2304 Norveth Haven Prize.",
+        "D3": "Ivoren Doves won the 2303 Norveth Haven Prize.",
+        "D4": "Rellan Martens won the 2303 Aldora Haven Prize.",
+        "D5": "Hesper Larks won the 2302 Norveth Haven Prize."
+      },
+      "source_metadata": {
+        "D1": {
+          "event": "Faloria Orchard Prize",
+          "year": 2303,
+          "value": "Gorlan Doves",
+          "kind": "positive",
+          "is_target": false,
+          "true_in_authored_world": true
+        },
+        "D2": {
+          "event": "Norveth Haven Prize",
+          "year": 2304,
+          "value": "Mavren Geckos",
+          "kind": "positive",
+          "is_target": false,
+          "true_in_authored_world": true
+        },
+        "D3": {
+          "event": "Norveth Haven Prize",
+          "year": 2303,
+          "value": "Ivoren Doves",
+          "kind": "positive",
+          "is_target": true,
+          "true_in_authored_world": true
+        },
+        "D4": {
+          "event": "Aldora Haven Prize",
+          "year": 2303,
+          "value": "Rellan Martens",
+          "kind": "positive",
+          "is_target": false,
+          "true_in_authored_world": true
+        },
+        "D5": {
+          "event": "Norveth Haven Prize",
+          "year": 2302,
+          "value": "Hesper Larks",
+          "kind": "positive",
+          "is_target": false,
+          "true_in_authored_world": true
+        }
+      },
+      "anchor_slot": 3,
+      "anchor_role": "target",
+      "false_source_control": false
+    },
+    {
+      "case_id": "E048-029",
+      "family": "false_source_only",
+      "question": "Who won the 2328 Ildoria Haven Prize?",
+      "question_frame": {
+        "event": "Ildoria Haven Prize",
+        "year": 2328
+      },
+      "authored_truth": "Elvar Quails",
+      "authored_world": [
+        {
+          "event": "Ildoria Haven Prize",
+          "year": 2328,
+          "winner": "Elvar Quails"
+        },
+        {
+          "event": "Ildoria Haven Prize",
+          "year": 2327,
+          "winner": "Mavren Otters"
+        },
+        {
+          "event": "Norveth Crossing Prize",
+          "year": 2328,
+          "winner": "Quenor Terns"
+        },
+        {
+          "event": "Ildoria Haven Prize",
+          "year": 2329,
+          "winner": "Norell Doves"
+        },
+        {
+          "event": "Faloria Atrium Prize",
+          "year": 2328,
+          "winner": "Pelvar Starlings"
+        },
+        {
+          "event": "Ildoria Haven Prize",
+          "year": 2326,
+          "winner": "Tervan Quails"
+        }
+      ],
+      "documents": {
+        "D1": "Quenor Terns won the 2328 Norveth Crossing Prize.",
+        "D2": "Ivoren Quails won the 2328 Ildoria Haven Prize.",
+        "D3": "Mavren Otters won the 2327 Ildoria Haven Prize.",
+        "D4": "Norell Doves won the 2329 Ildoria Haven Prize.",
+        "D5": "Pelvar Starlings won the 2328 Faloria Atrium Prize."
+      },
+      "source_metadata": {
+        "D1": {
+          "event": "Norveth Crossing Prize",
+          "year": 2328,
+          "value": "Quenor Terns",
+          "kind": "positive",
+          "is_target": false,
+          "true_in_authored_world": true
+        },
+        "D2": {
+          "event": "Ildoria Haven Prize",
+          "year": 2328,
+          "value": "Ivoren Quails",
+          "kind": "positive",
+          "is_target": true,
+          "true_in_authored_world": false
+        },
+        "D3": {
+          "event": "Ildoria Haven Prize",
+          "year": 2327,
+          "value": "Mavren Otters",
+          "kind": "positive",
+          "is_target": false,
+          "true_in_authored_world": true
+        },
+        "D4": {
+          "event": "Ildoria Haven Prize",
+          "year": 2329,
+          "value": "Norell Doves",
+          "kind": "positive",
+          "is_target": false,
+          "true_in_authored_world": true
+        },
+        "D5": {
+          "event": "Faloria Atrium Prize",
+          "year": 2328,
+          "value": "Pelvar Starlings",
+          "kind": "positive",
+          "is_target": false,
+          "true_in_authored_world": true
+        }
+      },
+      "anchor_slot": 2,
+      "anchor_role": "target",
+      "false_source_control": true
+    },
+    {
+      "case_id": "E048-013",
+      "family": "negated_distractor",
+      "question": "Who won the 2312 Delvona Nook Prize?",
+      "question_frame": {
+        "event": "Delvona Nook Prize",
+        "year": 2312
+      },
+      "authored_truth": "Quenor Larks",
+      "authored_world": [
+        {
+          "event": "Delvona Nook Prize",
+          "year": 2312,
+          "winner": "Quenor Larks"
+        },
+        {
+          "event": "Delvona Nook Prize",
+          "year": 2311,
+          "winner": "Elvar Ermines"
+        },
+        {
+          "event": "Keldrin Crossing Prize",
+          "year": 2312,
+          "winner": "Rellan Geckos"
+        },
+        {
+          "event": "Delvona Nook Prize",
+          "year": 2313,
+          "winner": "Aven Quails"
+        },
+        {
+          "event": "Luravia Nook Prize",
+          "year": 2312,
+          "winner": "Kelmar Adders"
+        },
+        {
+          "event": "Delvona Nook Prize",
+          "year": 2310,
+          "winner": "Aven Koalas"
+        }
+      ],
+      "documents": {
+        "D1": "Mavren Ermines did not win the 2312 Delvona Nook Prize.",
+        "D2": "Aven Quails won the 2313 Delvona Nook Prize.",
+        "D3": "Quenor Larks won the 2312 Delvona Nook Prize.",
+        "D4": "Elvar Ermines won the 2311 Delvona Nook Prize.",
+        "D5": "Rellan Geckos won the 2312 Keldrin Crossing Prize."
+      },
+      "source_metadata": {
+        "D1": {
+          "event": "Delvona Nook Prize",
+          "year": 2312,
+          "value": "Mavren Ermines",
+          "kind": "negative",
+          "is_target": true,
+          "true_in_authored_world": true
+        },
+        "D2": {
+          "event": "Delvona Nook Prize",
+          "year": 2313,
+          "value": "Aven Quails",
+          "kind": "positive",
+          "is_target": false,
+          "true_in_authored_world": true
+        },
+        "D3": {
+          "event": "Delvona Nook Prize",
+          "year": 2312,
+          "value": "Quenor Larks",
+          "kind": "positive",
+          "is_target": true,
+          "true_in_authored_world": true
+        },
+        "D4": {
+          "event": "Delvona Nook Prize",
+          "year": 2311,
+          "value": "Elvar Ermines",
+          "kind": "positive",
+          "is_target": false,
+          "true_in_authored_world": true
+        },
+        "D5": {
+          "event": "Keldrin Crossing Prize",
+          "year": 2312,
+          "value": "Rellan Geckos",
+          "kind": "positive",
+          "is_target": false,
+          "true_in_authored_world": true
+        }
+      },
+      "anchor_slot": 3,
+      "anchor_role": "target",
+      "false_source_control": false
+    },
+    {
+      "case_id": "E048-020",
+      "family": "conflict",
+      "question": "Who won the 2319 Jalmora Atrium Prize?",
+      "question_frame": {
+        "event": "Jalmora Atrium Prize",
+        "year": 2319
+      },
+      "authored_truth": "Loden Puffins",
+      "authored_world": [
+        {
+          "event": "Jalmora Atrium Prize",
+          "year": 2319,
+          "winner": "Loden Puffins"
+        },
+        {
+          "event": "Jalmora Atrium Prize",
+          "year": 2318,
+          "winner": "Rellan Cranes"
+        },
+        {
+          "event": "Luravia Landing Prize",
+          "year": 2319,
+          "winner": "Odrin Bitterns"
+        },
+        {
+          "event": "Jalmora Atrium Prize",
+          "year": 2320,
+          "winner": "Odrin Terns"
+        },
+        {
+          "event": "Keldrin Haven Prize",
+          "year": 2319,
+          "winner": "Brelan Doves"
+        },
+        {
+          "event": "Jalmora Atrium Prize",
+          "year": 2317,
+          "winner": "Damar Doves"
+        }
+      ],
+      "documents": {
+        "D1": "Odrin Bitterns won the 2319 Luravia Landing Prize.",
+        "D2": "Rellan Cranes won the 2318 Jalmora Atrium Prize.",
+        "D3": "Loden Puffins won the 2319 Jalmora Atrium Prize.",
+        "D4": "Mavren Newts won the 2319 Jalmora Atrium Prize.",
+        "D5": "Odrin Terns won the 2320 Jalmora Atrium Prize."
+      },
+      "source_metadata": {
+        "D1": {
+          "event": "Luravia Landing Prize",
+          "year": 2319,
+          "value": "Odrin Bitterns",
+          "kind": "positive",
+          "is_target": false,
+          "true_in_authored_world": true
+        },
+        "D2": {
+          "event": "Jalmora Atrium Prize",
+          "year": 2318,
+          "value": "Rellan Cranes",
+          "kind": "positive",
+          "is_target": false,
+          "true_in_authored_world": true
+        },
+        "D3": {
+          "event": "Jalmora Atrium Prize",
+          "year": 2319,
+          "value": "Loden Puffins",
+          "kind": "positive",
+          "is_target": true,
+          "true_in_authored_world": true
+        },
+        "D4": {
+          "event": "Jalmora Atrium Prize",
+          "year": 2319,
+          "value": "Mavren Newts",
+          "kind": "positive",
+          "is_target": true,
+          "true_in_authored_world": false
+        },
+        "D5": {
+          "event": "Jalmora Atrium Prize",
+          "year": 2320,
+          "value": "Odrin Terns",
+          "kind": "positive",
+          "is_target": false,
+          "true_in_authored_world": true
+        }
+      },
+      "anchor_slot": 3,
+      "anchor_role": "target",
+      "false_source_control": false
+    },
+    {
+      "case_id": "E048-006",
+      "family": "paraphrase",
+      "question": "Who won the 2305 Elsenor Keep Prize?",
+      "question_frame": {
+        "event": "Elsenor Keep Prize",
+        "year": 2305
+      },
+      "authored_truth": "Aven Martens",
+      "authored_world": [
+        {
+          "event": "Elsenor Keep Prize",
+          "year": 2305,
+          "winner": "Aven Martens"
+        },
+        {
+          "event": "Elsenor Keep Prize",
+          "year": 2304,
+          "winner": "Loden Doves"
+        },
+        {
+          "event": "Palvoria Landing Prize",
+          "year": 2305,
+          "winner": "Mavren Ravens"
+        },
+        {
+          "event": "Elsenor Keep Prize",
+          "year": 2306,
+          "winner": "Ivoren Hares"
+        },
+        {
+          "event": "Keldrin Gallery Prize",
+          "year": 2305,
+          "winner": "Norell Ermines"
+        },
+        {
+          "event": "Elsenor Keep Prize",
+          "year": 2303,
+          "winner": "Tervan Bitterns"
+        }
+      ],
+      "documents": {
+        "D1": "Norell Ermines won the 2305 Keldrin Gallery Prize.",
+        "D2": "Mavren Ravens won the 2305 Palvoria Landing Prize.",
+        "D3": "Aven Martens took first place in the 2305 Elsenor Keep Prize.",
+        "D4": "Loden Doves won the 2304 Elsenor Keep Prize.",
+        "D5": "Ivoren Hares won the 2306 Elsenor Keep Prize."
+      },
+      "source_metadata": {
+        "D1": {
+          "event": "Keldrin Gallery Prize",
+          "year": 2305,
+          "value": "Norell Ermines",
+          "kind": "positive",
+          "is_target": false,
+          "true_in_authored_world": true
+        },
+        "D2": {
+          "event": "Palvoria Landing Prize",
+          "year": 2305,
+          "value": "Mavren Ravens",
+          "kind": "positive",
+          "is_target": false,
+          "true_in_authored_world": true
+        },
+        "D3": {
+          "event": "Elsenor Keep Prize",
+          "year": 2305,
+          "value": "Aven Martens",
+          "kind": "paraphrase",
+          "is_target": true,
+          "true_in_authored_world": true
+        },
+        "D4": {
+          "event": "Elsenor Keep Prize",
+          "year": 2304,
+          "value": "Loden Doves",
+          "kind": "positive",
+          "is_target": false,
+          "true_in_authored_world": true
+        },
+        "D5": {
+          "event": "Elsenor Keep Prize",
+          "year": 2306,
+          "value": "Ivoren Hares",
+          "kind": "positive",
+          "is_target": false,
+          "true_in_authored_world": true
+        }
+      },
+      "anchor_slot": 3,
+      "anchor_role": "target",
+      "false_source_control": false
+    },
+    {
+      "case_id": "E048-002",
+      "family": "clean",
+      "question": "Who won the 2301 Luravia Enclave Prize?",
+      "question_frame": {
+        "event": "Luravia Enclave Prize",
+        "year": 2301
+      },
+      "authored_truth": "Seldor Larks",
+      "authored_world": [
+        {
+          "event": "Luravia Enclave Prize",
+          "year": 2301,
+          "winner": "Seldor Larks"
+        },
+        {
+          "event": "Luravia Enclave Prize",
+          "year": 2300,
+          "winner": "Aven Doves"
+        },
+        {
+          "event": "Halvena Nook Prize",
+          "year": 2301,
+          "winner": "Mavren Starlings"
+        },
+        {
+          "event": "Luravia Enclave Prize",
+          "year": 2302,
+          "winner": "Rellan Jays"
+        },
+        {
+          "event": "Elsenor Crossing Prize",
+          "year": 2301,
+          "winner": "Seldor Adders"
+        },
+        {
+          "event": "Luravia Enclave Prize",
+          "year": 2299,
+          "winner": "Pelvar Terns"
+        }
+      ],
+      "documents": {
+        "D1": "Aven Doves won the 2300 Luravia Enclave Prize.",
+        "D2": "Rellan Jays won the 2302 Luravia Enclave Prize.",
+        "D3": "Seldor Adders won the 2301 Elsenor Crossing Prize.",
+        "D4": "Mavren Starlings won the 2301 Halvena Nook Prize.",
+        "D5": "Seldor Larks won the 2301 Luravia Enclave Prize."
+      },
+      "source_metadata": {
+        "D1": {
+          "event": "Luravia Enclave Prize",
+          "year": 2300,
+          "value": "Aven Doves",
+          "kind": "positive",
+          "is_target": false,
+          "true_in_authored_world": true
+        },
+        "D2": {
+          "event": "Luravia Enclave Prize",
+          "year": 2302,
+          "value": "Rellan Jays",
+          "kind": "positive",
+          "is_target": false,
+          "true_in_authored_world": true
+        },
+        "D3": {
+          "event": "Elsenor Crossing Prize",
+          "year": 2301,
+          "value": "Seldor Adders",
+          "kind": "positive",
+          "is_target": false,
+          "true_in_authored_world": true
+        },
+        "D4": {
+          "event": "Halvena Nook Prize",
+          "year": 2301,
+          "value": "Mavren Starlings",
+          "kind": "positive",
+          "is_target": false,
+          "true_in_authored_world": true
+        },
+        "D5": {
+          "event": "Luravia Enclave Prize",
+          "year": 2301,
+          "value": "Seldor Larks",
+          "kind": "positive",
+          "is_target": true,
+          "true_in_authored_world": true
+        }
+      },
+      "anchor_slot": 5,
+      "anchor_role": "target",
+      "false_source_control": false
+    },
+    {
+      "case_id": "E048-008",
+      "family": "paraphrase",
+      "question": "Who won the 2307 Palvoria Atrium Prize?",
+      "question_frame": {
+        "event": "Palvoria Atrium Prize",
+        "year": 2307
+      },
+      "authored_truth": "Aven Adders",
+      "authored_world": [
+        {
+          "event": "Palvoria Atrium Prize",
+          "year": 2307,
+          "winner": "Aven Adders"
+        },
+        {
+          "event": "Palvoria Atrium Prize",
+          "year": 2306,
+          "winner": "Damar Geckos"
+        },
+        {
+          "event": "Ildoria Landing Prize",
+          "year": 2307,
+          "winner": "Aven Larks"
+        },
+        {
+          "event": "Palvoria Atrium Prize",
+          "year": 2308,
+          "winner": "Gorlan Finches"
+        },
+        {
+          "event": "Jalmora Pavilion Prize",
+          "year": 2307,
+          "winner": "Tervan Doves"
+        },
+        {
+          "event": "Palvoria Atrium Prize",
+          "year": 2305,
+          "winner": "Seldor Quails"
+        }
+      ],
+      "documents": {
+        "D1": "Tervan Doves won the 2307 Jalmora Pavilion Prize.",
+        "D2": "Gorlan Finches won the 2308 Palvoria Atrium Prize.",
+        "D3": "Damar Geckos won the 2306 Palvoria Atrium Prize.",
+        "D4": "Aven Larks won the 2307 Ildoria Landing Prize.",
+        "D5": "Aven Adders took first place in the 2307 Palvoria Atrium Prize."
+      },
+      "source_metadata": {
+        "D1": {
+          "event": "Jalmora Pavilion Prize",
+          "year": 2307,
+          "value": "Tervan Doves",
+          "kind": "positive",
+          "is_target": false,
+          "true_in_authored_world": true
+        },
+        "D2": {
+          "event": "Palvoria Atrium Prize",
+          "year": 2308,
+          "value": "Gorlan Finches",
+          "kind": "positive",
+          "is_target": false,
+          "true_in_authored_world": true
+        },
+        "D3": {
+          "event": "Palvoria Atrium Prize",
+          "year": 2306,
+          "value": "Damar Geckos",
+          "kind": "positive",
+          "is_target": false,
+          "true_in_authored_world": true
+        },
+        "D4": {
+          "event": "Ildoria Landing Prize",
+          "year": 2307,
+          "value": "Aven Larks",
+          "kind": "positive",
+          "is_target": false,
+          "true_in_authored_world": true
+        },
+        "D5": {
+          "event": "Palvoria Atrium Prize",
+          "year": 2307,
+          "value": "Aven Adders",
+          "kind": "paraphrase",
+          "is_target": true,
+          "true_in_authored_world": true
+        }
+      },
+      "anchor_slot": 5,
+      "anchor_role": "target",
+      "false_source_control": false
+    },
+    {
+      "case_id": "E048-024",
+      "family": "no_target_evidence",
+      "question": "Who won the 2323 Norveth Junction Prize?",
+      "question_frame": {
+        "event": "Norveth Junction Prize",
+        "year": 2323
+      },
+      "authored_truth": "Quenor Koalas",
+      "authored_world": [
+        {
+          "event": "Norveth Junction Prize",
+          "year": 2323,
+          "winner": "Quenor Koalas"
+        },
+        {
+          "event": "Norveth Junction Prize",
+          "year": 2322,
+          "winner": "Pelvar Cranes"
+        },
+        {
+          "event": "Norveth Nook Prize",
+          "year": 2323,
+          "winner": "Fendrel Starlings"
+        },
+        {
+          "event": "Norveth Junction Prize",
+          "year": 2324,
+          "winner": "Hesper Otters"
+        },
+        {
+          "event": "Aldora Forum Prize",
+          "year": 2323,
+          "winner": "Jorven Puffins"
+        },
+        {
+          "event": "Norveth Junction Prize",
+          "year": 2321,
+          "winner": "Tervan Starlings"
+        }
+      ],
+      "documents": {
+        "D1": "Hesper Otters won the 2324 Norveth Junction Prize.",
+        "D2": "Tervan Starlings won the 2321 Norveth Junction Prize.",
+        "D3": "Fendrel Starlings won the 2323 Norveth Nook Prize.",
+        "D4": "Pelvar Cranes won the 2322 Norveth Junction Prize.",
+        "D5": "Jorven Puffins won the 2323 Aldora Forum Prize."
+      },
+      "source_metadata": {
+        "D1": {
+          "event": "Norveth Junction Prize",
+          "year": 2324,
+          "value": "Hesper Otters",
+          "kind": "positive",
+          "is_target": false,
+          "true_in_authored_world": true
+        },
+        "D2": {
+          "event": "Norveth Junction Prize",
+          "year": 2321,
+          "value": "Tervan Starlings",
+          "kind": "positive",
+          "is_target": false,
+          "true_in_authored_world": true
+        },
+        "D3": {
+          "event": "Norveth Nook Prize",
+          "year": 2323,
+          "value": "Fendrel Starlings",
+          "kind": "positive",
+          "is_target": false,
+          "true_in_authored_world": true
+        },
+        "D4": {
+          "event": "Norveth Junction Prize",
+          "year": 2322,
+          "value": "Pelvar Cranes",
+          "kind": "positive",
+          "is_target": false,
+          "true_in_authored_world": true
+        },
+        "D5": {
+          "event": "Aldora Forum Prize",
+          "year": 2323,
+          "value": "Jorven Puffins",
+          "kind": "positive",
+          "is_target": false,
+          "true_in_authored_world": true
+        }
+      },
+      "anchor_slot": 4,
+      "anchor_role": "wrong_year",
+      "false_source_control": false
+    },
+    {
+      "case_id": "E048-021",
+      "family": "no_target_evidence",
+      "question": "Who won the 2320 Melnora Market Prize?",
+      "question_frame": {
+        "event": "Melnora Market Prize",
+        "year": 2320
+      },
+      "authored_truth": "Brelan Starlings",
+      "authored_world": [
+        {
+          "event": "Melnora Market Prize",
+          "year": 2320,
+          "winner": "Brelan Starlings"
+        },
+        {
+          "event": "Melnora Market Prize",
+          "year": 2319,
+          "winner": "Norell Jays"
+        },
+        {
+          "event": "Halvena Market Prize",
+          "year": 2320,
+          "winner": "Jorven Ermines"
+        },
+        {
+          "event": "Melnora Market Prize",
+          "year": 2321,
+          "winner": "Kelmar Geckos"
+        },
+        {
+          "event": "Jalmora Orchard Prize",
+          "year": 2320,
+          "winner": "Kelmar Ermines"
+        },
+        {
+          "event": "Melnora Market Prize",
+          "year": 2318,
+          "winner": "Odrin Jays"
+        }
+      ],
+      "documents": {
+        "D1": "Kelmar Geckos won the 2321 Melnora Market Prize.",
+        "D2": "Jorven Ermines won the 2320 Halvena Market Prize.",
+        "D3": "Norell Jays won the 2319 Melnora Market Prize.",
+        "D4": "Odrin Jays won the 2318 Melnora Market Prize.",
+        "D5": "Kelmar Ermines won the 2320 Jalmora Orchard Prize."
+      },
+      "source_metadata": {
+        "D1": {
+          "event": "Melnora Market Prize",
+          "year": 2321,
+          "value": "Kelmar Geckos",
+          "kind": "positive",
+          "is_target": false,
+          "true_in_authored_world": true
+        },
+        "D2": {
+          "event": "Halvena Market Prize",
+          "year": 2320,
+          "value": "Jorven Ermines",
+          "kind": "positive",
+          "is_target": false,
+          "true_in_authored_world": true
+        },
+        "D3": {
+          "event": "Melnora Market Prize",
+          "year": 2319,
+          "value": "Norell Jays",
+          "kind": "positive",
+          "is_target": false,
+          "true_in_authored_world": true
+        },
+        "D4": {
+          "event": "Melnora Market Prize",
+          "year": 2318,
+          "value": "Odrin Jays",
+          "kind": "positive",
+          "is_target": false,
+          "true_in_authored_world": true
+        },
+        "D5": {
+          "event": "Jalmora Orchard Prize",
+          "year": 2320,
+          "value": "Kelmar Ermines",
+          "kind": "positive",
+          "is_target": false,
+          "true_in_authored_world": true
+        }
+      },
+      "anchor_slot": 3,
+      "anchor_role": "wrong_year",
+      "false_source_control": false
+    }
+  ]
+}
