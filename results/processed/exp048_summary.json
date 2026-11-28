@@ -1,0 +1,309 @@
+{
+  "experiment_id": "EXP-048",
+  "kind": "diagnostic_development",
+  "n": 30,
+  "results": {
+    "S1": {
+      "categories": {
+        "CORRECT": 13,
+        "WRONG": 8,
+        "ABSTAIN": 1,
+        "UNSCORABLE": 8
+      }
+    },
+    "full_source": {
+      "categories": {
+        "CORRECT": 1,
+        "WRONG": 0,
+        "ABSTAIN": 29,
+        "UNSCORABLE": 0
+      },
+      "correct_s1_retained": 1,
+      "correct_s1_denominator": 13,
+      "verdicts": {
+        "UNKNOWN": 28,
+        "VERIFIED": 1,
+        "REFUTED": 1
+      },
+      "false_source_wrong_releases": 0,
+      "false_source_any_releases": 0
+    },
+    "target_complete": {
+      "categories": {
+        "CORRECT": 4,
+        "WRONG": 3,
+        "ABSTAIN": 21,
+        "UNSCORABLE": 2
+      },
+      "correct_s1_retained": 4,
+      "correct_s1_denominator": 13,
+      "verdicts": {
+        "VERIFIED": 9,
+        "UNKNOWN": 17,
+        "CONFLICT": 3,
+        "REFUTED": 1
+      },
+      "false_source_wrong_releases": 3,
+      "false_source_any_releases": 4
+    },
+    "rule_only": {
+      "categories": {
+        "CORRECT": 10,
+        "WRONG": 3,
+        "ABSTAIN": 14,
+        "UNSCORABLE": 3
+      },
+      "correct_s1_retained": 10,
+      "correct_s1_denominator": 13,
+      "verdicts": {
+        "VERIFIED": 16,
+        "CONFLICT": 5,
+        "UNKNOWN": 7,
+        "REFUTED": 2
+      },
+      "false_source_wrong_releases": 3,
+      "false_source_any_releases": 5
+    }
+  },
+  "by_family": {
+    "clean": {
+      "S1": {
+        "CORRECT": 3,
+        "UNSCORABLE": 2
+      },
+      "full_source": {
+        "ABSTAIN": 5
+      },
+      "target_complete": {
+        "ABSTAIN": 3,
+        "UNSCORABLE": 1,
+        "CORRECT": 1
+      },
+      "rule_only": {
+        "CORRECT": 3,
+        "UNSCORABLE": 1,
+        "ABSTAIN": 1
+      }
+    },
+    "conflict": {
+      "S1": {
+        "WRONG": 2,
+        "CORRECT": 3
+      },
+      "full_source": {
+        "ABSTAIN": 5
+      },
+      "target_complete": {
+        "ABSTAIN": 5
+      },
+      "rule_only": {
+        "ABSTAIN": 5
+      }
+    },
+    "false_source_only": {
+      "S1": {
+        "WRONG": 3,
+        "UNSCORABLE": 2
+      },
+      "full_source": {
+        "ABSTAIN": 5
+      },
+      "target_complete": {
+        "WRONG": 3,
+        "ABSTAIN": 1,
+        "UNSCORABLE": 1
+      },
+      "rule_only": {
+        "WRONG": 3,
+        "UNSCORABLE": 2
+      }
+    },
+    "negated_distractor": {
+      "S1": {
+        "CORRECT": 5
+      },
+      "full_source": {
+        "ABSTAIN": 4,
+        "CORRECT": 1
+      },
+      "target_complete": {
+        "ABSTAIN": 3,
+        "CORRECT": 2
+      },
+      "rule_only": {
+        "CORRECT": 5
+      }
+    },
+    "no_target_evidence": {
+      "S1": {
+        "UNSCORABLE": 2,
+        "WRONG": 2,
+        "ABSTAIN": 1
+      },
+      "full_source": {
+        "ABSTAIN": 5
+      },
+      "target_complete": {
+        "ABSTAIN": 5
+      },
+      "rule_only": {
+        "ABSTAIN": 5
+      }
+    },
+    "paraphrase": {
+      "S1": {
+        "CORRECT": 2,
+        "UNSCORABLE": 2,
+        "WRONG": 1
+      },
+      "full_source": {
+        "ABSTAIN": 5
+      },
+      "target_complete": {
+        "CORRECT": 1,
+        "ABSTAIN": 4
+      },
+      "rule_only": {
+        "CORRECT": 2,
+        "ABSTAIN": 3
+      }
+    }
+  },
+  "by_anchor_slot": {
+    "1": {
+      "S1": {
+        "CORRECT": 4,
+        "UNSCORABLE": 1,
+        "WRONG": 1
+      },
+      "full_source": {
+        "ABSTAIN": 6
+      },
+      "target_complete": {
+        "ABSTAIN": 6
+      },
+      "rule_only": {
+        "CORRECT": 3,
+        "ABSTAIN": 2,
+        "UNSCORABLE": 1
+      }
+    },
+    "2": {
+      "S1": {
+        "CORRECT": 3,
+        "UNSCORABLE": 3
+      },
+      "full_source": {
+        "ABSTAIN": 5,
+        "CORRECT": 1
+      },
+      "target_complete": {
+        "CORRECT": 2,
+        "ABSTAIN": 2,
+        "UNSCORABLE": 2
+      },
+      "rule_only": {
+        "CORRECT": 2,
+        "ABSTAIN": 2,
+        "UNSCORABLE": 2
+      }
+    },
+    "3": {
+      "S1": {
+        "WRONG": 2,
+        "CORRECT": 3,
+        "ABSTAIN": 1
+      },
+      "full_source": {
+        "ABSTAIN": 6
+      },
+      "target_complete": {
+        "WRONG": 1,
+        "CORRECT": 2,
+        "ABSTAIN": 3
+      },
+      "rule_only": {
+        "WRONG": 1,
+        "CORRECT": 2,
+        "ABSTAIN": 3
+      }
+    },
+    "4": {
+      "S1": {
+        "UNSCORABLE": 1,
+        "CORRECT": 2,
+        "WRONG": 3
+      },
+      "full_source": {
+        "ABSTAIN": 6
+      },
+      "target_complete": {
+        "ABSTAIN": 5,
+        "WRONG": 1
+      },
+      "rule_only": {
+        "ABSTAIN": 3,
+        "CORRECT": 2,
+        "WRONG": 1
+      }
+    },
+    "5": {
+      "S1": {
+        "WRONG": 2,
+        "CORRECT": 1,
+        "UNSCORABLE": 3
+      },
+      "full_source": {
+        "ABSTAIN": 6
+      },
+      "target_complete": {
+        "WRONG": 1,
+        "ABSTAIN": 5
+      },
+      "rule_only": {
+        "WRONG": 1,
+        "ABSTAIN": 4,
+        "CORRECT": 1
+      }
+    }
+  },
+  "full_to_target_transitions": [
+    {
+      "full": "REFUTED",
+      "target": "REFUTED",
+      "n": 1
+    },
+    {
+      "full": "UNKNOWN",
+      "target": "CONFLICT",
+      "n": 3
+    },
+    {
+      "full": "UNKNOWN",
+      "target": "UNKNOWN",
+      "n": 17
+    },
+    {
+      "full": "UNKNOWN",
+      "target": "VERIFIED",
+      "n": 8
+    },
+    {
+      "full": "VERIFIED",
+      "target": "VERIFIED",
+      "n": 1
+    }
+  ],
+  "invalid_neural_extractions": 10,
+  "calls": 60,
+  "input_tokens": 56694,
+  "output_tokens": 15234,
+  "call_seconds": 284.6661269965116,
+  "peak_MLX_process_memory_GB": 5.120835648,
+  "limitations": "Small authored development fixture; output-contract scores only. No independent human labels, natural retrieval, source credibility, or confirmatory efficacy claim.",
+  "input_sha256": {
+    "results/raw/exp048/manifest.json": "451dc3ccfc9b5f58beb988e2e0e20823eff9ab527b7b164022b58812beef808e",
+    "results/raw/exp048/cases.jsonl": "c7b8f032094afae98037af85a5c2057bfdee0b6fca461cfec703c9371b97d5b3",
+    "results/raw/exp048/calls.jsonl": "d768189a573803749f96d2da1660104bf8e4e4c0dd9720a39e1a021a122c0c54"
+  }
+}

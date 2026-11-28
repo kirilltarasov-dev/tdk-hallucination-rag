@@ -1556,3 +1556,31 @@ truth, or five-source transfer. EXP-046 remains NOT_PASS. Raw rows:
 `results/processed/exp047_offline_summary.json`; analysis:
 `docs/exp047_results.md`. Next step is a new, bounded five-source development
 study, subject to author approval before inference.
+
+## EXP-048 — Fresh five-passage development diagnosis (2026-11-28)
+
+Objective: test whether target-complete neural coverage rescues correct drafts
+on new five-source inputs, and whether neural extraction adds value compared
+with direct parsing of the finite source language. The fixture and code were
+frozen at `ce06963`, tag `exp048-development-freeze-2026-11-28`. The author
+explicitly approved the bounded 60-call inference run. All 30 cases and 60
+calls completed; raw-to-summary replay passed. No EXP-046 inputs were reused.
+
+S1 scored 13 correct / 8 wrong / 1 abstain / 8 unscorable. Full-source scored
+1/0/29/0 and retained 1/13 correct S1 drafts. Target-complete scored
+4/3/21/2 and retained 4/13. Rule-only scored 10/3/14/3 and retained 10/13.
+Target-complete changed eight UNKNOWN verdicts to VERIFIED and three to
+CONFLICT. Ten V3 extractions were schema/provenance-invalid; six blocked
+correct S1 drafts. Target-complete released four of five false-source-only
+drafts, and rule-only released all five. These releases included wrong and
+unscorable answers. The rule-only comparator retained all ten correct drafts
+in the unambiguous true-evidence families but cannot validate false sources.
+
+Interpretation: the coverage correction has a measurable mechanism effect,
+yet the candidate is not a successful efficacy intervention. Neural extraction
+has not shown value over direct parsing on this finite grammar, and source
+credibility remains unsolved. These exact-contract counts are not an
+independently validated hallucination rate. EXP-046 remains NOT_PASS.
+Detailed report: `docs/exp048_results.md`; raw calls and cases:
+`results/raw/exp048/`; processed summary:
+`results/processed/exp048_summary.json`.
