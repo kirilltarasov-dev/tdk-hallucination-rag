@@ -1,0 +1,2178 @@
+{
+  "experiment_id": "EXP-049",
+  "status": "development_fixture_prepared_no_inference",
+  "provenance": "SciFact train claims and cited abstracts; no dev evidence labels.",
+  "cases": [
+    {
+      "case_id": "E049-480",
+      "source_split": "SciFact train",
+      "claim_id": 480,
+      "claim": "Gpr124 suppresses BBB breakdown in mouse models of ischemic stroke.",
+      "documents": {
+        "6325527": [
+          "Although blood–brain barrier (BBB) compromise is central to the etiology of diverse central nervous system (CNS) disorders, endothelial receptor proteins that control BBB function are poorly defined.",
+          "The endothelial G-protein-coupled receptor (GPCR) Gpr124 has been reported to be required for normal forebrain angiogenesis and BBB function in mouse embryos, but the role of this receptor in adult animals is unknown.",
+          "Here Gpr124 conditional knockout (CKO) in the endothelia of adult mice did not affect homeostatic BBB integrity, but resulted in BBB disruption and microvascular hemorrhage in mouse models of both ischemic stroke and glioblastoma, accompanied by reduced cerebrovascular canonical Wnt–β-catenin signaling.",
+          "Constitutive activation of Wnt–β-catenin signaling fully corrected the BBB disruption and hemorrhage defects of Gpr124-CKO mice, with rescue of the endothelial gene tight junction, pericyte coverage and extracellular-matrix deficits.",
+          "We thus identify Gpr124 as an endothelial GPCR specifically required for endothelial Wnt signaling and BBB integrity under pathological conditions in adult mice.",
+          "This finding implicates Gpr124 as a potential therapeutic target for human CNS disorders characterized by BBB disruption."
+        ]
+      },
+      "gold_label": "SUPPORT",
+      "gold_rationales": [
+        {
+          "source_id": "6325527",
+          "label": "SUPPORT",
+          "sentence_indices": [
+            2
+          ]
+        }
+      ],
+      "cited_doc_ids": [
+        6325527
+      ]
+    },
+    {
+      "case_id": "E049-579",
+      "source_split": "SciFact train",
+      "claim_id": 579,
+      "claim": "In patients with congenital heart defects, β-blockers significantly improve clinical heart failure outcomes.",
+      "documents": {
+        "34139429": [
+          "CONTEXT Although beta-blockers improve symptoms and survival in adults with heart failure, little is known about these medications in children and adolescents.   \n",
+          "OBJECTIVE To prospectively evaluate the effects of carvedilol in children and adolescents with symptomatic systemic ventricular systolic dysfunction.   \n",
+          "DESIGN, SETTING, AND PARTICIPANTS A multicenter, randomized, double-blind, placebo-controlled study of 161 children and adolescents with symptomatic systolic heart failure from 26 US centers.",
+          "In addition to treatment with conventional heart failure medications, patients were assigned to receive placebo or carvedilol.",
+          "Enrollment began in June 2000 and the last dose was given in May 2005 (each patient received medication for 8 months).   \n",
+          "INTERVENTIONS Patients were randomized in a 1:1:1 ratio to twice-daily dosing with placebo, low-dose carvedilol (0.2 mg/kg per dose if weight <62.5 kg or 12.5 mg per dose if weight > or =62.5 kg), or high-dose carvedilol (0.4 mg/kg per dose if weight <62.5 kg or 25 mg per dose if weight > or =62.5 kg) and were stratified according to whether each patient's systemic ventricle was a left ventricle or not.   \n",
+          "MAIN OUTCOME MEASURES The primary outcome was a composite measure of heart failure outcomes in patients receiving carvedilol (low- and high-dose combined) vs placebo.",
+          "Secondary efficacy variables included individual components of this composite, echocardiographic measures, and plasma b-type natriuretic peptide levels.   \n",
+          "RESULTS There was no statistically significant difference between groups for the composite end point based on the percentage of patients who improved, worsened, or were unchanged.",
+          "Among 54 patients assigned to placebo, 30 improved (56%), 16 worsened (30%), and 8 were unchanged (15%); among 103 patients assigned to carvedilol, 58 improved (56%), 25 worsened (24%), and 20 were unchanged (19%).",
+          "The rates of worsening were lower than expected.",
+          "The odds ratio for worsened outcome for patients in the combined carvedilol group vs the placebo group was 0.79 (95% CI, 0.36-1.59; P = .47).",
+          "A prespecified subgroup analysis noted significant interaction between treatment and ventricular morphology (P = .02), indicating a possible differential effect of treatment between patients with a systemic left ventricle (beneficial trend) and those whose systemic ventricle was not a left ventricle (nonbeneficial trend).   \n",
+          "CONCLUSIONS These preliminary results suggest that carvedilol does not significantly improve clinical heart failure outcomes in children and adolescents with symptomatic systolic heart failure.",
+          "However, given the lower than expected event rates, the trial may have been underpowered.",
+          "There may be a differential effect of carvedilol in children and adolescents based on ventricular morphology.   \n",
+          "TRIAL REGISTRATION clinicaltrials.gov Identifier: NCT00052026."
+        ]
+      },
+      "gold_label": "CONTRADICT",
+      "gold_rationales": [
+        {
+          "source_id": "34139429",
+          "label": "CONTRADICT",
+          "sentence_indices": [
+            13
+          ]
+        }
+      ],
+      "cited_doc_ids": [
+        34139429
+      ]
+    },
+    {
+      "case_id": "E049-426",
+      "source_split": "SciFact train",
+      "claim_id": 426,
+      "claim": "Forkhead 0 (fox0) transcription factors are involved in apoptosis.",
+      "documents": {
+        "16728949": [
+          "The forkhead O (FoxO) family of transcription factors participates in diverse physiologic processes, including induction of cell-cycle arrest, stress resistance, differentiation, apoptosis, and metabolism.",
+          "Several recent studies indicate that FoxO-dependent signaling is required for long-term regenerative potential of the hematopoietic stem cell (HSC) compartment through regulation of HSC response to physiologic oxidative stress, quiescence, and survival.",
+          "These observations link FoxO function in mammalian systems with the evolutionarily conserved role of FoxO in promotion of stress resistance and longevity in lower phylogenetic systems.",
+          "Furthermore, these findings have implications for aging in higher organisms and in malignant stem cell biology, and suggest that FoxOs may play an important role in the maintenance and integrity of stem cell compartments in a broad spectrum of tissues."
+        ]
+      },
+      "gold_label": "SUPPORT",
+      "gold_rationales": [
+        {
+          "source_id": "16728949",
+          "label": "SUPPORT",
+          "sentence_indices": [
+            0
+          ]
+        }
+      ],
+      "cited_doc_ids": [
+        16728949
+      ]
+    },
+    {
+      "case_id": "E049-818",
+      "source_split": "SciFact train",
+      "claim_id": 818,
+      "claim": "Myelin sheaths play a role in action potential propagation.",
+      "documents": {
+        "17814815": [
+          "We report a newly developed technique for high-resolution in vivo imaging of myelinated axons in the brain, spinal cord and peripheral nerve that requires no fluorescent labeling.",
+          "This method, based on spectral confocal reflectance microscopy (SCoRe), uses a conventional laser-scanning confocal system to generate images by merging the simultaneously reflected signals from multiple lasers of different wavelengths.",
+          "Striking color patterns unique to individual myelinated fibers are generated that facilitate their tracing in dense axonal areas.",
+          "These patterns highlight nodes of Ranvier and Schmidt-Lanterman incisures and can be used to detect various myelin pathologies.",
+          "Using SCoRe we carried out chronic brain imaging up to 400 μm deep, capturing de novo myelination of mouse cortical axons in vivo.",
+          "We also established the feasibility of imaging myelinated axons in the human cerebral cortex.",
+          "SCoRe adds a powerful component to the evolving toolbox for imaging myelination in living animals and potentially in humans."
+        ]
+      },
+      "gold_label": "SUPPORT",
+      "gold_rationales": [
+        {
+          "source_id": "17814815",
+          "label": "SUPPORT",
+          "sentence_indices": [
+            0
+          ]
+        },
+        {
+          "source_id": "17814815",
+          "label": "SUPPORT",
+          "sentence_indices": [
+            2
+          ]
+        }
+      ],
+      "cited_doc_ids": [
+        17814815
+      ]
+    },
+    {
+      "case_id": "E049-1005",
+      "source_split": "SciFact train",
+      "claim_id": 1005,
+      "claim": "RANK-RANKL pathway signalling is linked to development of Aire-expressing medullary thymic epithelial cells.",
+      "documents": {
+        "301838": [
+          "The thymic medulla provides a specialized microenvironment for the negative selection of T cells, with the presence of autoimmune regulator (Aire)-expressing medullary thymic epithelial cells (mTECs) during the embryonic-neonatal period being both necessary and sufficient to establish long-lasting tolerance.",
+          "Here we showed that emergence of the first cohorts of Aire(+) mTECs at this key developmental stage, prior to αβ T cell repertoire selection, was jointly directed by Rankl(+) lymphoid tissue inducer cells and invariant Vγ5(+) dendritic epidermal T cell (DETC) progenitors that are the first thymocytes to express the products of gene rearrangement.",
+          "In turn, generation of Aire(+) mTECs then fostered Skint-1-dependent, but Aire-independent, DETC progenitor maturation and the emergence of an invariant DETC repertoire.",
+          "Hence, our data attributed a functional importance to the temporal development of Vγ5(+) γδ T cells during thymus medulla formation for αβ T cell tolerance induction and demonstrated a Rank-mediated reciprocal link between DETC and Aire(+) mTEC maturation."
+        ],
+        "2734421": [
+          "Medullary thymic epithelial cells (mTECs) establish T cell self-tolerance through the expression of autoimmune regulator (Aire) and peripheral tissue-specific self-antigens.",
+          "However, signals underlying mTEC development remain largely unclear.",
+          "Here, we demonstrate crucial regulation of mTEC development by receptor activator of NF-kappaB (RANK) and CD40 signals.",
+          "Whereas only RANK signaling was essential for mTEC development during embryogenesis, in postnatal mice, cooperation between CD40 and RANK signals was required for mTEC development to successfully establish the medullary microenvironment.",
+          "Ligation of RANK or CD40 on fetal thymic stroma in vitro induced mTEC development in a tumor necrosis factor-associated factor 6 (TRAF6)-, NF-kappaB inducing kinase (NIK)-, and IkappaB kinase beta (IKKbeta)-dependent manner.",
+          "These results show that developmental-stage-dependent cooperation between RANK and CD40 promotes mTEC development, thereby establishing self-tolerance."
+        ],
+        "3952288": [
+          "Aire-expressing medullary thymic epithelial cells (mTECs) play a key role in preventing autoimmunity by expressing tissue-restricted antigens to help purge the emerging T cell receptor repertoire of self-reactive specificities.",
+          "Here we demonstrate a novel role for a CD4+3− inducer cell population, previously linked to development of organized secondary lymphoid structures and maintenance of T cell memory in the functional regulation of Aire-mediated promiscuous gene expression in the thymus.",
+          "CD4+3− cells are closely associated with mTECs in adult thymus, and in fetal thymus their appearance is temporally linked with the appearance of Aire+ mTECs.",
+          "We show that RANKL signals from this cell promote the maturation of RANK-expressing CD80−Aire− mTEC progenitors into CD80+Aire+ mTECs, and that transplantation of RANK-deficient thymic stroma into immunodeficient hosts induces autoimmunity.",
+          "Collectively, our data reveal cellular and molecular mechanisms leading to the generation of Aire+ mTECs and highlight a previously unrecognized role for CD4+3−RANKL+ inducer cells in intrathymic self-tolerance."
+        ]
+      },
+      "gold_label": "SUPPORT",
+      "gold_rationales": [
+        {
+          "source_id": "301838",
+          "label": "SUPPORT",
+          "sentence_indices": [
+            1
+          ]
+        },
+        {
+          "source_id": "301838",
+          "label": "SUPPORT",
+          "sentence_indices": [
+            3
+          ]
+        },
+        {
+          "source_id": "2734421",
+          "label": "SUPPORT",
+          "sentence_indices": [
+            2
+          ]
+        },
+        {
+          "source_id": "2734421",
+          "label": "SUPPORT",
+          "sentence_indices": [
+            3
+          ]
+        },
+        {
+          "source_id": "2734421",
+          "label": "SUPPORT",
+          "sentence_indices": [
+            4
+          ]
+        },
+        {
+          "source_id": "2734421",
+          "label": "SUPPORT",
+          "sentence_indices": [
+            5
+          ]
+        },
+        {
+          "source_id": "3952288",
+          "label": "SUPPORT",
+          "sentence_indices": [
+            3
+          ]
+        },
+        {
+          "source_id": "3952288",
+          "label": "SUPPORT",
+          "sentence_indices": [
+            4
+          ]
+        }
+      ],
+      "cited_doc_ids": [
+        301838,
+        2734421,
+        3952288
+      ]
+    },
+    {
+      "case_id": "E049-1085",
+      "source_split": "SciFact train",
+      "claim_id": 1085,
+      "claim": "Side effects associated with antidepressants lower risk of myocardial infarction.",
+      "documents": {
+        "5691302": [
+          "OBJECTIVES To investigate the association between antidepressant treatment and risk of several potential adverse outcomes in older people with depression and to examine risks by class of antidepressant, duration of use, and dose.   \n",
+          "DESIGN Cohort study of people aged 65 and over diagnosed as having depression.   \n",
+          "SETTING 570 general practices in the United Kingdom supplying data to the QResearch primary care database.   \n",
+          "PARTICIPANTS 60,746 patients diagnosed as having a new episode of depression between the ages of 65 and 100 years from 1 January 1996 to 31 December 2007 and followed up until 31 December 2008.   \n",
+          "MAIN OUTCOME MEASURES Hazard ratios associated with antidepressant use for all cause mortality, attempted suicide/self harm, myocardial infarction, stroke/transient ischaemic attack, falls, fractures, upper gastrointestinal bleeding, epilepsy/seizures, road traffic accidents, adverse drug reactions, and hyponatraemia, adjusted for a range of potential confounding variables.",
+          "Hazard ratios were calculated for antidepressant class (tricyclic and related antidepressants, selective serotonin reuptake inhibitors, other antidepressants), dose, and duration of use and for commonly prescribed individual drugs.   \n",
+          "RESULTS 54,038 (89.0%) patients received at least one prescription for an antidepressant during follow-up.",
+          "A total of 1,398,359 antidepressant prescriptions were issued: 764,659 (54.7%) for selective serotonin reuptake inhibitors, 442,192 (31.6%) for tricyclic antidepressants, 2203 (0.2%) for monoamine oxidase inhibitors, and 189,305 (13.5%) for the group of other antidepressants.",
+          "The associations with the adverse outcomes differed significantly between the antidepressant classes for seven outcomes.",
+          "Selective serotonin reuptake inhibitors were associated with the highest adjusted hazard ratios for falls (1.66, 95% confidence interval 1.58 to 1.73) and hyponatraemia (1.52, 1.33 to 1.75) compared with when antidepressants were not being used.",
+          "The group of other antidepressants was associated with the highest adjusted hazard ratios for all cause mortality (1.66, 1.56 to 1.77), attempted suicide/self harm (5.16, 3.90 to 6.83), stroke/transient ischaemic attack (1.37, 1.22 to 1.55), fracture (1.64, 1.46 to 1.84), and epilepsy/seizures (2.24, 1.60 to 3.15), compared with when antidepressants were not being used.",
+          "Tricyclic antidepressants did not have the highest hazard ratio for any of the outcomes.",
+          "Significantly different associations also existed between the individual drugs for the same seven outcomes; trazodone (tricyclic antidepressant), mirtazapine, and venlafaxine (both in the group of other antidepressants) were associated with the highest rates for some of these outcomes.",
+          "Absolute risks over 1 year for all cause mortality were 7.04% for patients while not taking antidepressants, 8.12% for those taking tricyclic antidepressants, 10.61% for selective serotonin reuptake inhibitors, and 11.43% for other antidepressants.   \n",
+          "CONCLUSIONS Selective serotonin reuptake inhibitors and drugs in the group of other antidepressants were associated with an increased risk of several adverse outcomes compared with tricyclic antidepressants.",
+          "Among individual drugs, trazodone, mirtazapine, and venlafaxine were associated with the highest risks for some outcomes.",
+          "As this is an observational study, it is susceptible to confounding by indication, channelling bias, and residual confounding, so differences in characteristics between patients prescribed different antidepressant drugs that could account for some of the associations between the drugs and the adverse outcomes may remain.",
+          "Further research is needed to confirm these findings, but the risks and benefits of different antidepressants should be carefully evaluated when these drugs are prescribed to older people."
+        ]
+      },
+      "gold_label": "INSUFFICIENT",
+      "gold_rationales": [],
+      "cited_doc_ids": [
+        5691302
+      ]
+    },
+    {
+      "case_id": "E049-668",
+      "source_split": "SciFact train",
+      "claim_id": 668,
+      "claim": "Klf4 is important for proper myeloid cell differentiation.",
+      "documents": {
+        "6493422": [
+          "Precise control of myeloid cell activation is required for optimal host defense.",
+          "However, this activation process must be under exquisite control to prevent uncontrolled inflammation.",
+          "Herein, we identify the Kruppel-like transcription factor 2 (KLF2) as a potent regulator of myeloid cell activation in vivo.",
+          "Exposure of myeloid cells to hypoxia and/or bacterial products reduced KLF2 expression while inducing hypoxia inducible factor-1α (HIF-1α), findings that were recapitulated in human septic patients.",
+          "Myeloid KLF2 was found to be a potent inhibitor of nuclear factor-kappaB (NF-κB)-dependent HIF-1α transcription and, consequently, a critical determinant of outcome in models of polymicrobial infection and endotoxemia.",
+          "Collectively, these observations identify KLF2 as a tonic repressor of myeloid cell activation in vivo and an essential regulator of the innate immune system."
+        ],
+        "25148216": [
+          "Several members of the Kruppel-like factor (KLF) family of transcription factors play important roles in differentiation, survival, and trafficking of blood and immune cell types.",
+          "We demonstrate in this study that hematopoietic cells from KLF4(-/-) fetal livers (FL) contained normal numbers of functional hematopoietic progenitor cells, were radioprotective, and performed as well as KLF4(+/+) cells in competitive repopulation assays.",
+          "However, hematopoietic \"KLF4(-/-) chimeras\" generated by transplantation of KLF4(-/-) fetal livers cells into lethally irradiated wild-type mice completely lacked circulating inflammatory (CD115(+)Gr1(+)) monocytes, and had reduced numbers of resident (CD115(+)Gr1(-)) monocytes.",
+          "Although the numbers and function of peritoneal macrophages were normal in KLF4(-/-) chimeras, bone marrow monocytic cells from KLF4(-/-) chimeras expressed lower levels of key trafficking molecules and were more apoptotic.",
+          "Thus, our in vivo loss-of-function studies demonstrate that KLF4, previously shown to mediate proinflammatory signaling in human macrophages in vitro, is essential for differentiation of mouse inflammatory monocytes, and is involved in the differentiation of resident monocytes.",
+          "In addition, inducible expression of KLF4 in the HL60 human acute myeloid leukemia cell line stimulated monocytic differentiation and enhanced 12-O-tetradecanoylphorbol 13-acetate induced macrophage differentiation, but blocked all-trans-retinoic acid induced granulocytic differentiation of HL60 cells.",
+          "The inflammation-selective effects of loss-of-KLF4 and the gain-of-KLF4-induced monocytic differentiation in HL60 cells identify KLF4 as a key regulator of monocytic differentiation and a potential target for translational immune modulation."
+        ]
+      },
+      "gold_label": "SUPPORT",
+      "gold_rationales": [
+        {
+          "source_id": "25148216",
+          "label": "SUPPORT",
+          "sentence_indices": [
+            0
+          ]
+        },
+        {
+          "source_id": "25148216",
+          "label": "SUPPORT",
+          "sentence_indices": [
+            4
+          ]
+        },
+        {
+          "source_id": "25148216",
+          "label": "SUPPORT",
+          "sentence_indices": [
+            5
+          ]
+        },
+        {
+          "source_id": "25148216",
+          "label": "SUPPORT",
+          "sentence_indices": [
+            6
+          ]
+        }
+      ],
+      "cited_doc_ids": [
+        6493422,
+        25148216
+      ]
+    },
+    {
+      "case_id": "E049-572",
+      "source_split": "SciFact train",
+      "claim_id": 572,
+      "claim": "In chronic viral infections or tumors, peptides that selectively inhibit PTPRS can be utilized to boost insufficient activity of pDCs.",
+      "documents": {
+        "4447055": [
+          "Contusive spinal cord injury leads to a variety of disabilities owing to limited neuronal regeneration and functional plasticity.",
+          "It is well established that an upregulation of glial-derived chondroitin sulphate proteoglycans (CSPGs) within the glial scar and perineuronal net creates a barrier to axonal regrowth and sprouting.",
+          "Protein tyrosine phosphatase σ (PTPσ), along with its sister phosphatase leukocyte common antigen-related (LAR) and the nogo receptors 1 and 3 (NgR), have recently been identified as receptors for the inhibitory glycosylated side chains of CSPGs.",
+          "Here we find in rats that PTPσ has a critical role in converting growth cones into a dystrophic state by tightly stabilizing them within CSPG-rich substrates.",
+          "We generated a membrane-permeable peptide mimetic of the PTPσ wedge domain that binds to PTPσ and relieves CSPG-mediated inhibition.",
+          "Systemic delivery of this peptide over weeks restored substantial serotonergic innervation to the spinal cord below the level of injury and facilitated functional recovery of both locomotor and urinary systems.",
+          "Our results add a new layer of understanding to the critical role of PTPσ in mediating the growth-inhibited state of neurons due to CSPGs within the injured adult spinal cord."
+        ]
+      },
+      "gold_label": "INSUFFICIENT",
+      "gold_rationales": [],
+      "cited_doc_ids": [
+        4447055
+      ]
+    },
+    {
+      "case_id": "E049-571",
+      "source_split": "SciFact train",
+      "claim_id": 571,
+      "claim": "In breast cancer, the loss of myoepithelial cells slows the transition of ductal carcinoma in situ to invasive carcinoma.",
+      "documents": {
+        "20333864": [
+          "The transition of ductal carcinoma in situ (DCIS) to invasive carcinoma is a poorly understood key event in breast tumor progression.",
+          "Here, we analyzed the role of myoepithelial cells and fibroblasts in the progression of in situ carcinomas using a model of human DCIS and primary breast tumors.",
+          "Progression to invasion was promoted by fibroblasts and inhibited by normal myoepithelial cells.",
+          "Molecular profiles of isolated luminal epithelial and myoepithelial cells identified an intricate interaction network involving TGFbeta, Hedgehog, cell adhesion, and p63 required for myoepithelial cell differentiation, the elimination of which resulted in loss of myoepithelial cells and progression to invasion."
+        ]
+      },
+      "gold_label": "CONTRADICT",
+      "gold_rationales": [
+        {
+          "source_id": "20333864",
+          "label": "CONTRADICT",
+          "sentence_indices": [
+            2
+          ]
+        },
+        {
+          "source_id": "20333864",
+          "label": "CONTRADICT",
+          "sentence_indices": [
+            3
+          ]
+        }
+      ],
+      "cited_doc_ids": [
+        20333864
+      ]
+    },
+    {
+      "case_id": "E049-591",
+      "source_split": "SciFact train",
+      "claim_id": 591,
+      "claim": "Incidence of 10/66 dementia is higher than the incidence of DSM-IV dementia.",
+      "documents": {
+        "14682243": [
+          "BACKGROUND Results of the few cohort studies from countries with low incomes or middle incomes suggest a lower incidence of dementia than in high-income countries.",
+          "We assessed incidence of dementia according to criteria from the 10/66 Dementia Research Group and Diagnostic and Statistical Manual of Mental Disorders (DSM) IV, the effect of dementia at baseline on mortality, and the independent effects of age, sex, socioeconomic position, and indicators of cognitive reserve.   \n",
+          "METHODS We did a population-based cohort study of all people aged 65 years and older living in urban sites in Cuba, the Dominican Republic, and Venezuela, and rural and urban sites in Peru, Mexico, and China, with ascertainment of incident 10/66 and DSM-IV dementia 3-5 years after cohort inception.",
+          "We used questionnaires to obtain information about age in years, sex, educational level, literacy, occupational attainment, and number of household assets.",
+          "We obtained information about mortality from all sites.",
+          "For participants who had died, we interviewed a friend or relative to ascertain the likelihood that they had dementia before death.   \n",
+          "FINDINGS 12,887 participants were interviewed at baseline.",
+          "11,718 were free of dementia, of whom 8137 (69%) were reinterviewed, contributing 34,718 person-years of follow-up.",
+          "Incidence for 10/66 dementia varied between 18·2 and 30·4 per 1000 person-years, and were 1·4-2·7 times higher than were those for DSM-IV dementia (9·9-15·7 per 1000 person-years).",
+          "Mortality hazards were 1·56-5·69 times higher in individuals with dementia at baseline than in those who were dementia-free.",
+          "Informant reports suggested a high incidence of dementia before death; overall incidence might be 4-19% higher if these data were included.",
+          "10/66 dementia incidence was independently associated with increased age (HR 1·67; 95% CI 1·56-1·79), female sex (0·72; 0·61-0·84), and low education (0·89; 0·81-0·97), but not with occupational attainment (1·04; 0·95-1·13).   \n",
+          "INTERPRETATION Our results provide supportive evidence for the cognitive reserve hypothesis, showing that in middle-income countries as in high-income countries, education, literacy, verbal fluency, and motor sequencing confer substantial protection against the onset of dementia.   \n",
+          "FUNDING Wellcome Trust Health Consequences of Population Change Programme, WHO, US Alzheimer's Association, FONACIT/ CDCH/ UCV."
+        ]
+      },
+      "gold_label": "SUPPORT",
+      "gold_rationales": [
+        {
+          "source_id": "14682243",
+          "label": "SUPPORT",
+          "sentence_indices": [
+            8
+          ]
+        }
+      ],
+      "cited_doc_ids": [
+        14682243
+      ]
+    },
+    {
+      "case_id": "E049-1106",
+      "source_split": "SciFact train",
+      "claim_id": 1106,
+      "claim": "Students who perform poorly in the early years of medical school are less likely to commit professional misconduct later in their careers.",
+      "documents": {
+        "6710713": [
+          "OBJECTIVE To determine whether there are risk factors in a doctor's time at medical school that are associated with subsequent professional misconduct.   \n",
+          "DESIGN Matched case-control study.",
+          "Setting Records from medical schools and the General Medical Council (GMC).   \n",
+          "PARTICIPANTS 59 doctors who had graduated from any one of eight medical schools in the United Kingdom in 1958-97 and had a proved finding of serious professional misconduct in GMC proceedings in 1999-2004 (cases); 236 controls (four for each case) were selected by systematic sampling from matching graduation cohorts.",
+          "Case-control status was revealed by the GMC after completion of data entry.   \n",
+          "MAIN OUTCOME MEASURE Odds ratios for being a \"case,\" with multivariable conditional logistic regression of potential risk factors including pre-admission characteristics and progress during the course.",
+          "These data were obtained from anonymised copies of the students' progress files held by their original medical schools.   \n",
+          "RESULTS Univariate conditional logistic regression analysis found that cases were more likely to be men, to be of lower estimated social class, and to have had academic difficulties during their medical course, especially in the early years.",
+          "Multivariable analysis showed that male sex (odds ratio 9.80, 95% confidence interval 2.43 to 39.44, P=0.001), lower social class (4.28, 1.52 to 12.09, P=0.006), and failure of early or preclinical examinations (5.47, 2.17 to 13.79, P<0.001) were independently associated with being a case.   \n",
+          "CONCLUSIONS This small study suggests that male sex, a lower socioeconomic background, and early academic difficulties at medical school could be risk factors for subsequent professional misconduct.",
+          "The findings are preliminary and should be interpreted with caution.",
+          "Most doctors with risk factors will not come before the GMC's disciplinary panels."
+        ]
+      },
+      "gold_label": "CONTRADICT",
+      "gold_rationales": [
+        {
+          "source_id": "6710713",
+          "label": "CONTRADICT",
+          "sentence_indices": [
+            7
+          ]
+        },
+        {
+          "source_id": "6710713",
+          "label": "CONTRADICT",
+          "sentence_indices": [
+            8
+          ]
+        },
+        {
+          "source_id": "6710713",
+          "label": "CONTRADICT",
+          "sentence_indices": [
+            9
+          ]
+        }
+      ],
+      "cited_doc_ids": [
+        6710713
+      ]
+    },
+    {
+      "case_id": "E049-617",
+      "source_split": "SciFact train",
+      "claim_id": 617,
+      "claim": "Increased mobility of retrotransposons is assosciated with mutation and higher tumorigenesis rates.",
+      "documents": {
+        "18670": [
+          "DNA methylation plays an important role in biological processes in human health and disease.",
+          "Recent technological advances allow unbiased whole-genome DNA methylation (methylome) analysis to be carried out on human cells.",
+          "Using whole-genome bisulfite sequencing at 24.7-fold coverage (12.3-fold per strand), we report a comprehensive (92.62%) methylome and analysis of the unique sequences in human peripheral blood mononuclear cells (PBMC) from the same Asian individual whose genome was deciphered in the YH project.",
+          "PBMC constitute an important source for clinical blood tests world-wide.",
+          "We found that 68.4% of CpG sites and <0.2% of non-CpG sites were methylated, demonstrating that non-CpG cytosine methylation is minor in human PBMC.",
+          "Analysis of the PBMC methylome revealed a rich epigenomic landscape for 20 distinct genomic features, including regulatory, protein-coding, non-coding, RNA-coding, and repeat sequences.",
+          "Integration of our methylome data with the YH genome sequence enabled a first comprehensive assessment of allele-specific methylation (ASM) between the two haploid methylomes of any individual and allowed the identification of 599 haploid differentially methylated regions (hDMRs) covering 287 genes.",
+          "Of these, 76 genes had hDMRs within 2 kb of their transcriptional start sites of which >80% displayed allele-specific expression (ASE).",
+          "These data demonstrate that ASM is a recurrent phenomenon and is highly correlated with ASE in human PBMCs.",
+          "Together with recently reported similar studies, our study provides a comprehensive resource for future epigenomic research and confirms new sequencing technology as a paradigm for large-scale epigenomics studies."
+        ]
+      },
+      "gold_label": "INSUFFICIENT",
+      "gold_rationales": [],
+      "cited_doc_ids": [
+        18670
+      ]
+    },
+    {
+      "case_id": "E049-499",
+      "source_split": "SciFact train",
+      "claim_id": 499,
+      "claim": "HbA1c consistently overestimates glycemic control in black individuals with Sickle cell trait (SCT).",
+      "documents": {
+        "26064662": [
+          "Importance Hemoglobin A1c (HbA1c) reflects past glucose concentrations, but this relationship may differ between those with sickle cell trait (SCT) and those without it.",
+          "Objective To evaluate the association between SCT and HbA1c for given levels of fasting or 2-hour glucose levels among African Americans.",
+          "Design, Setting, and Participants Retrospective cohort study using data collected from 7938 participants in 2 community-based cohorts, the Coronary Artery Risk Development in Young Adults (CARDIA) study and the Jackson Heart Study (JHS).",
+          "From the CARDIA study, 2637 patients contributed a maximum of 2 visits (2005-2011); from the JHS, 5301 participants contributed a maximum of 3 visits (2000-2013).",
+          "All visits were scheduled at approximately 5-year intervals.",
+          "Participants without SCT data, those without any concurrent HbA1c and glucose measurements, and those with hemoglobin variants HbSS, HbCC, or HbAC were excluded.",
+          "Analysis of the primary outcome was conducted using generalized estimating equations (GEE) to examine the association of SCT with HbA1c levels, controlling for fasting or 2-hour glucose measures.",
+          "Exposures Presence of SCT.",
+          "Main Outcomes and Measures Hemoglobin A1c stratified by the presence or absence of SCT was the primary outcome measure.",
+          "Results The analytic sample included 4620 participants (mean age, 52.3 [SD, 11.8] years; 2835 women [61.3%]; 367 [7.9%] with SCT) with 9062 concurrent measures of fasting glucose and HbA1c levels.",
+          "In unadjusted GEE analyses, for a given fasting glucose, HbA1c values were statistically significantly lower in those with (5.72%) vs those without (6.01%) SCT (mean HbA1c difference, −0.29%; 95% CI, −0.35% to −0.23%).",
+          "Findings were similar in models adjusted for key risk factors and in analyses using 2001 concurrent measures of 2-hour glucose and HbA1c concentration for those with SCT (mean, 5.35%) vs those without SCT (mean, 5.65%) for a mean HbA1c difference of −0.30% (95% CI, −0.39% to −0.21%).",
+          "The HbA1c difference by SCT was greater at higher fasting (P = .02 for interaction) and 2-hour (P = .03) glucose concentrations.",
+          "The prevalence of prediabetes and diabetes was statistically significantly lower among participants with SCT when defined using HbA1c values (29.2% vs 48.6% for prediabetes and 3.8% vs 7.3% for diabetes in 572 observations from participants with SCT and 6877 observations from participants without SCT; P<.001 for both comparisons).",
+          "Conclusions and Relevance Among African Americans from 2 large, well-established cohorts, participants with SCT had lower levels of HbA1c at any given concentration of fasting or 2-hour glucose compared with participants without SCT.",
+          "These findings suggest that HbA1c may systematically underestimate past glycemia in black patients with SCT and may require further evaluation."
+        ]
+      },
+      "gold_label": "CONTRADICT",
+      "gold_rationales": [
+        {
+          "source_id": "26064662",
+          "label": "CONTRADICT",
+          "sentence_indices": [
+            10
+          ]
+        },
+        {
+          "source_id": "26064662",
+          "label": "CONTRADICT",
+          "sentence_indices": [
+            11
+          ]
+        },
+        {
+          "source_id": "26064662",
+          "label": "CONTRADICT",
+          "sentence_indices": [
+            13
+          ]
+        },
+        {
+          "source_id": "26064662",
+          "label": "CONTRADICT",
+          "sentence_indices": [
+            14
+          ]
+        },
+        {
+          "source_id": "26064662",
+          "label": "CONTRADICT",
+          "sentence_indices": [
+            15
+          ]
+        }
+      ],
+      "cited_doc_ids": [
+        26064662
+      ]
+    },
+    {
+      "case_id": "E049-891",
+      "source_split": "SciFact train",
+      "claim_id": 891,
+      "claim": "Origin gross domestic product(GDP) is positively related to dengue virus (DENV-1) diffusion in air traffic shipments.",
+      "documents": {
+        "2097256": [
+          "BACKGROUND Aedes aegypti, the major vector of dengue viruses, often breeds in water storage containers used by households without tap water supply, and occurs in high numbers even in dense urban areas.",
+          "We analysed the interaction between human population density and lack of tap water as a cause of dengue fever outbreaks with the aim of identifying geographic areas at highest risk.   \n",
+          "METHODS AND FINDINGS We conducted an individual-level cohort study in a population of 75,000 geo-referenced households in Vietnam over the course of two epidemics, on the basis of dengue hospital admissions (n = 3,013).",
+          "We applied space-time scan statistics and mathematical models to confirm the findings.",
+          "We identified a surprisingly narrow range of critical human population densities between around 3,000 to 7,000 people/km² prone to dengue outbreaks.",
+          "In the study area, this population density was typical of villages and some peri-urban areas.",
+          "Scan statistics showed that areas with a high population density or adequate water supply did not experience severe outbreaks.",
+          "The risk of dengue was higher in rural than in urban areas, largely explained by lack of piped water supply, and in human population densities more often falling within the critical range.",
+          "Mathematical modeling suggests that simple assumptions regarding area-level vector/host ratios may explain the occurrence of outbreaks.   \n",
+          "CONCLUSIONS Rural areas may contribute at least as much to the dissemination of dengue fever as cities.",
+          "Improving water supply and vector control in areas with a human population density critical for dengue transmission could increase the efficiency of control efforts.",
+          "Please see later in the article for the Editors' Summary."
+        ]
+      },
+      "gold_label": "INSUFFICIENT",
+      "gold_rationales": [],
+      "cited_doc_ids": [
+        2097256
+      ]
+    },
+    {
+      "case_id": "E049-1346",
+      "source_split": "SciFact train",
+      "claim_id": 1346,
+      "claim": "Upon developing tyrosine-kinase inhibitor resistance, new mutations in epidermal growth factor receptors emerge and cause treatment failure.",
+      "documents": {
+        "9505402": [
+          "Here we studied cell-free plasma DNA (cfDNA) collected from subjects with advanced lung cancer whose tumors had developed resistance to the epidermal growth factor receptor (EGFR) tyrosine kinase inhibitor (TKI) AZD9291.",
+          "We first performed next-generation sequencing of cfDNA from seven subjects and detected an acquired EGFR C797S mutation in one; expression of this mutant EGFR construct in a cell line rendered it resistant to AZD9291.",
+          "We then performed droplet digital PCR on serial cfDNA specimens collected from 15 AZD9291-treated subjects.",
+          "All were positive for the T790M mutation before treatment, but upon developing AZD9291 resistance three molecular subtypes emerged: six cases acquired the C797S mutation, five cases maintained the T790M mutation but did not acquire the C797S mutation and four cases lost the T790M mutation despite the presence of the underlying EGFR activating mutation.",
+          "Our findings provide insight into the diversity of mechanisms through which tumors acquire resistance to AZD9291 and highlight the need for therapies that are able to overcome resistance mediated by the EGFR C797S mutation."
+        ]
+      },
+      "gold_label": "SUPPORT",
+      "gold_rationales": [
+        {
+          "source_id": "9505402",
+          "label": "SUPPORT",
+          "sentence_indices": [
+            1
+          ]
+        },
+        {
+          "source_id": "9505402",
+          "label": "SUPPORT",
+          "sentence_indices": [
+            3
+          ]
+        }
+      ],
+      "cited_doc_ids": [
+        9505402
+      ]
+    },
+    {
+      "case_id": "E049-1311",
+      "source_split": "SciFact train",
+      "claim_id": 1311,
+      "claim": "Trans-acting factors, such as lncRNAs, influence mRNA translation.",
+      "documents": {
+        "13763195": [
+          "Mammalian long intergenic noncoding RNAs (lincRNAs) are best known for modulating transcription.",
+          "Here we report a posttranscriptional function for lincRNA-p21 as a modulator of translation.",
+          "Association of the RNA-binding protein HuR with lincRNA-p21 favored the recruitment of let-7/Ago2 to lincRNA-p21, leading to lower lincRNA-p21 stability.",
+          "Under reduced HuR levels, lincRNA-p21 accumulated in human cervical carcinoma HeLa cells, increasing its association with JUNB and CTNNB1 mRNAs and selectively lowering their translation.",
+          "With elevated HuR, lincRNA-p21 levels declined, which in turn derepressed JunB and β-catenin translation and increased the levels of these proteins.",
+          "We propose that HuR controls translation of a subset of target mRNAs by influencing lincRNA-p21 levels.",
+          "Our findings uncover a role for lincRNA as a posttranscriptional inhibitor of translation."
+        ]
+      },
+      "gold_label": "SUPPORT",
+      "gold_rationales": [
+        {
+          "source_id": "13763195",
+          "label": "SUPPORT",
+          "sentence_indices": [
+            1
+          ]
+        },
+        {
+          "source_id": "13763195",
+          "label": "SUPPORT",
+          "sentence_indices": [
+            3
+          ]
+        },
+        {
+          "source_id": "13763195",
+          "label": "SUPPORT",
+          "sentence_indices": [
+            4
+          ]
+        },
+        {
+          "source_id": "13763195",
+          "label": "SUPPORT",
+          "sentence_indices": [
+            5
+          ]
+        },
+        {
+          "source_id": "13763195",
+          "label": "SUPPORT",
+          "sentence_indices": [
+            6
+          ]
+        }
+      ],
+      "cited_doc_ids": [
+        13763195
+      ]
+    },
+    {
+      "case_id": "E049-685",
+      "source_split": "SciFact train",
+      "claim_id": 685,
+      "claim": "Lamins are associated with nuclear membrane structure maintenance.",
+      "documents": {
+        "4452659": [
+          "Macroautophagy (hereafter referred to as autophagy) is a catabolic membrane trafficking process that degrades a variety of cellular constituents and is associated with human diseases.",
+          "Although extensive studies have focused on autophagic turnover of cytoplasmic materials, little is known about the role of autophagy in degrading nuclear components.",
+          "Here we report that the autophagy machinery mediates degradation of nuclear lamina components in mammals.",
+          "The autophagy protein LC3/Atg8, which is involved in autophagy membrane trafficking and substrate delivery, is present in the nucleus and directly interacts with the nuclear lamina protein lamin B1, and binds to lamin-associated domains on chromatin.",
+          "This LC3-lamin B1 interaction does not downregulate lamin B1 during starvation, but mediates its degradation upon oncogenic insults, such as by activated RAS.",
+          "Lamin B1 degradation is achieved by nucleus-to-cytoplasm transport that delivers lamin B1 to the lysosome.",
+          "Inhibiting autophagy or the LC3-lamin B1 interaction prevents activated RAS-induced lamin B1 loss and attenuates oncogene-induced senescence in primary human cells.",
+          "Our study suggests that this new function of autophagy acts as a guarding mechanism protecting cells from tumorigenesis."
+        ]
+      },
+      "gold_label": "INSUFFICIENT",
+      "gold_rationales": [],
+      "cited_doc_ids": [
+        4452659
+      ]
+    },
+    {
+      "case_id": "E049-624",
+      "source_split": "SciFact train",
+      "claim_id": 624,
+      "claim": "Induced hepatic stem cells possess the potential to differentiate into cholangiocytic cells.",
+      "documents": {
+        "20033112": [
+          "Recent studies have demonstrated direct reprogramming of fibroblasts into a range of somatic cell types, but to date stem or progenitor cells have only been reprogrammed for the blood and neuronal lineages.",
+          "We previously reported generation of induced hepatocyte-like (iHep) cells by transduction of Gata4, Hnf1α, and Foxa3 in p19 Arf null mouse embryonic fibroblasts (MEFs).",
+          "Here, we show that Hnf1β and Foxa3, liver organogenesis transcription factors, are sufficient to reprogram MEFs into induced hepatic stem cells (iHepSCs).",
+          "iHepSCs can be stably expanded in vitro and possess the potential of bidirectional differentiation into both hepatocytic and cholangiocytic lineages.",
+          "In the injured liver of fumarylacetoacetate hydrolase (Fah)-deficient mice, repopulating iHepSCs become hepatocyte-like cells.",
+          "They also engraft as cholangiocytes into bile ducts of mice with DDC-induced bile ductular injury.",
+          "Lineage conversion into bipotential expandable iHepSCs provides a strategy to enable efficient derivation of both hepatocytes and cholangiocytes for use in disease modeling and tissue engineering."
+        ]
+      },
+      "gold_label": "SUPPORT",
+      "gold_rationales": [
+        {
+          "source_id": "20033112",
+          "label": "SUPPORT",
+          "sentence_indices": [
+            3
+          ]
+        },
+        {
+          "source_id": "20033112",
+          "label": "SUPPORT",
+          "sentence_indices": [
+            6
+          ]
+        }
+      ],
+      "cited_doc_ids": [
+        20033112
+      ]
+    },
+    {
+      "case_id": "E049-1161",
+      "source_split": "SciFact train",
+      "claim_id": 1161,
+      "claim": "The DEXI promoter region is bound by multiple transcription factors in a murine haematopoietic progenitor cell line.",
+      "documents": {
+        "13048272": [
+          "Combinatorial transcription factor (TF) interactions control cellular phenotypes and, therefore, underpin stem cell formation, maintenance, and differentiation.",
+          "Here, we report the genome-wide binding patterns and combinatorial interactions for ten key regulators of blood stem/progenitor cells (SCL/TAL1, LYL1, LMO2, GATA2, RUNX1, MEIS1, PU.1, ERG, FLI-1, and GFI1B), thus providing the most comprehensive TF data set for any adult stem/progenitor cell type to date.",
+          "Genome-wide computational analysis of complex binding patterns, followed by functional validation, revealed the following: first, a previously unrecognized combinatorial interaction between a heptad of TFs (SCL, LYL1, LMO2, GATA2, RUNX1, ERG, and FLI-1).",
+          "Second, we implicate direct protein-protein interactions between four key regulators (RUNX1, GATA2, SCL, and ERG) in stabilizing complex binding to DNA.",
+          "Third, Runx1(+/-)::Gata2(+/-) compound heterozygous mice are not viable with severe hematopoietic defects at midgestation.",
+          "Taken together, this study demonstrates the power of genome-wide analysis in generating novel functional insights into the transcriptional control of stem and progenitor cells."
+        ]
+      },
+      "gold_label": "INSUFFICIENT",
+      "gold_rationales": [],
+      "cited_doc_ids": [
+        13048272
+      ]
+    },
+    {
+      "case_id": "E049-406",
+      "source_split": "SciFact train",
+      "claim_id": 406,
+      "claim": "F4/80+ macrophages regulate mature osteoblast maintenance.",
+      "documents": {
+        "6796297": [
+          "Osteogenesis during bone modeling and remodeling is coupled with angiogenesis.",
+          "A recent study showed that a specific vessel subtype, strongly positive for CD31 and endomucin (CD31hiEmcnhi), couples angiogenesis and osteogenesis.",
+          "Here, we found that platelet-derived growth factor-BB (PDGF-BB) secreted by preosteoclasts induces CD31hiEmcnhi vessel formation during bone modeling and remodeling.",
+          "Mice with depletion of PDGF-BB in the tartrate-resistant acid phosphatase–positive cell lineage show significantly lower trabecular and cortical bone mass, serum and bone marrow PDGF-BB concentrations, and fewer CD31hiEmcnhi vessels compared to wild-type mice.",
+          "In the ovariectomy (OVX)-induced osteoporotic mouse model, serum and bone marrow levels of PDGF-BB and numbers of CD31hiEmcnhi vessels are significantly lower compared to sham-operated controls.",
+          "Treatment with exogenous PDGF-BB or inhibition of cathepsin K to increase the number of preosteoclasts, and thus the endogenous levels of PDGF-BB, increases CD31hiEmcnhi vessel number and stimulates bone formation in OVX mice.",
+          "Thus, pharmacotherapies that increase PDGF-BB secretion from preosteoclasts offer a new therapeutic target for treating osteoporosis by promoting angiogenesis and thus bone formation."
+        ]
+      },
+      "gold_label": "INSUFFICIENT",
+      "gold_rationales": [],
+      "cited_doc_ids": [
+        6796297
+      ]
+    },
+    {
+      "case_id": "E049-1407",
+      "source_split": "SciFact train",
+      "claim_id": 1407,
+      "claim": "β1/Ketel is able to bind microtubules.",
+      "documents": {
+        "8087082": [
+          "The microtubule (MT) cytoskeleton is required for many aspects of cell function, including the transport of intracellular materials, the maintenance of cell polarity, and the regulation of mitosis.",
+          "These functions are coordinated by MT-associated proteins (MAPs), which work in concert with each other, binding MTs and altering their properties.",
+          "We have used a MT cosedimentation assay, combined with 1D and 2D PAGE and mass spectrometry, to identify over 250 MAPs from early Drosophila embryos.",
+          "We have taken two complementary approaches to analyse the cellular function of novel MAPs isolated using this approach.",
+          "First, we have carried out an RNA interference (RNAi) screen, identifying 21 previously uncharacterised genes involved in MT organisation.",
+          "Second, we have undertaken a bioinformatics analysis based on binary protein interaction data to produce putative interaction networks of MAPs.",
+          "By combining both approaches, we have identified and validated MAP complexes with potentially important roles in cell cycle regulation and mitosis.",
+          "This study therefore demonstrates that biologically relevant data can be harvested using such a multidisciplinary approach, and identifies new MAPs, many of which appear to be important in cell division."
+        ],
+        "29863668": [
+          "The P446L mutant Drosophila importin-beta (P446L-imp-beta) has been reported to prohibit--in dominant negative fashion--nuclear envelope (NE) assembly.",
+          "Along elucidating the mode of action of P446L-imp-beta we studied in vitro NE assembly on Sepharose beads.",
+          "While Drosophila embryo extracts support NE assembly over Sepharose beads coated with Ran, NE assembly does not take place in extracts supplied with exogenous P446L-imp-beta.",
+          "A NE also forms over importin-beta-coated beads.",
+          "Surprisingly, when immobilized to Sepharose beads P446L-imp-beta as efficiently recruits NE vesicles as normal importin-beta.",
+          "The discrepancy in behavior of cytoplasmic and bead-bound P446L-imp-beta appears to be related to icreased--as compared to normal importin-beta--microtubule (MT) binding ability of P446L-imp-beta.",
+          "While wild-type importin-beta is able to bind MTs and the binding decreases upon RanGTP interaction, P446L-imp-beta cannot be removed from the MTs by RanGTP.",
+          "P446L-imp-beta, like normal importin-beta, binds some types of the nucleoporins that have been known to be required for NE assembly at the end of mitosis.",
+          "It appears that the inhibitory effect of P446L-imp-beta on NE assembly is caused by sequestering some of the nucleoporins required for NE assembly to the MTs."
+        ]
+      },
+      "gold_label": "INSUFFICIENT",
+      "gold_rationales": [],
+      "cited_doc_ids": [
+        8087082,
+        29863668
+      ]
+    },
+    {
+      "case_id": "E049-255",
+      "source_split": "SciFact train",
+      "claim_id": 255,
+      "claim": "Chlamydia trachomatis is most prevalent in the UK among individuals in their 50s and 60s.",
+      "documents": {
+        "5850219": [
+          "BACKGROUND Population-based estimates of prevalence, risk distribution, and intervention uptake inform delivery of control programmes for sexually transmitted infections (STIs).",
+          "We undertook the third National Survey of Sexual Attitudes and Lifestyles (Natsal-3) after implementation of national sexual health strategies, and describe the epidemiology of four STIs in Britain (England, Scotland, and Wales) and the uptake of interventions.   \n",
+          "METHODS Between Sept 6, 2010 and Aug 31, 2012",
+          ", we did a probability sample survey of 15,162 women and men aged 16-74 years in Britain.",
+          "Participants were interviewed with computer-assisted face-to-face and self-completion questionnaires.",
+          "Urine from a sample of participants aged 16-44 years who reported at least one sexual partner over the lifetime was tested for the presence of Chlamydia trachomatis, type-specific human papillomavirus (HPV), Neisseria gonorrhoeae, and HIV antibody.",
+          "We describe age-specific and sex-specific prevalences of infection and intervention uptake, in relation to demographic and behavioural factors, and explore changes since Natsal-1 (1990-91) and Natsal-2 (1999-2001).   \n",
+          "FINDINGS Of 8047 eligible participants invited to provide a urine sample, 4828 (60%) agreed.",
+          "We excluded 278 samples, leaving 4550 (94%) participants with STI test results.",
+          "Chlamydia prevalence was 1·5% (95% CI 1·1-2·0) in women and 1·1% (0·7-1·6) in men.",
+          "Prevalences in individuals aged 16-24 years were 3·1% (2·2-4·3) in women and 2·3% (1·5-3·4) in men.",
+          "Area-level deprivation and higher numbers of partners, especially without use of condoms, were risk factors.",
+          "However, 60·4% (45·5-73·7) of chlamydia in women and 43·3% (25·9-62·5) in men was in individuals who had had one partner in the past year.",
+          "Among sexually active 16-24-year-olds, 54·2% (51·4-56·9) of women and 34·6% (31·8-37·4) of men reported testing for chlamydia in the past year, with testing higher in those with more partners.",
+          "High-risk HPV was detected in 15·9% (14·4-17·5) of women, similar to in Natsal-2.",
+          "Coverage of HPV catch-up vaccination was 61·5% (58·2-64·7).",
+          "Prevalence of HPV types 16 and 18 in women aged 18-20 years was lower in Natsal-3 than Natsal-2 (5·8% [3·9-8·6] vs 11·3% [6·8-18·2]; age-adjusted odds ratio 0·44 [0·21-0·94]).",
+          "Gonorrhoea (<0·1% prevalence in women and men) and HIV (0·1% prevalence in women and 0·2% in men) were uncommon and restricted to participants with recognised high-risk factors.",
+          "Since Natsal-2, substantial increases were noted in attendance at sexual health clinics (from 6·7% to 21·4% in women and from 7·7% to 19·6% in men) and HIV testing (from 8·7% to 27·6% in women and from 9·2% to 16·9% in men) in the past 5 years.   \n",
+          "INTERPRETATION STIs were distributed heterogeneously, requiring general and infection-specific interventions.",
+          "Increases in testing and attendance at sexual health clinics, especially in people at highest risk, are encouraging.",
+          "However, STIs persist both in individuals accessing and those not accessing services.",
+          "Our findings provide empirical evidence to inform future sexual health interventions and services.   \n",
+          "FUNDING Grants from the UK Medical Research Council and the Wellcome Trust, with support from the Economic and Social Research Council and the Department of Health."
+        ]
+      },
+      "gold_label": "INSUFFICIENT",
+      "gold_rationales": [],
+      "cited_doc_ids": [
+        5850219
+      ]
+    },
+    {
+      "case_id": "E049-18",
+      "source_split": "SciFact train",
+      "claim_id": 18,
+      "claim": "61% of colorectal cancer patients are diagnosed with regional or distant metastases.",
+      "documents": {
+        "22942787": [
+          "CONTEXT Medicare's reimbursement policy was changed in 1998 to provide coverage for screening colonoscopies for patients with increased colon cancer risk, and expanded further in 2001 to cover screening colonoscopies for all individuals.   \n",
+          "OBJECTIVE To determine whether the Medicare reimbursement policy changes were associated with an increase in either colonoscopy use or early stage colon cancer diagnosis.   \n",
+          "DESIGN, SETTING, AND PARTICIPANTS Patients in the Surveillance, Epidemiology, and End Results Medicare linked database who were 67 years of age and older and had a primary diagnosis of colon cancer during 1992-2002, as well as a group of Medicare beneficiaries who resided in Surveillance, Epidemiology, and End Results areas but who were not diagnosed with cancer.   \n",
+          "MAIN OUTCOME MEASURES Trends in colonoscopy and sigmoidoscopy use among Medicare beneficiaries without cancer were assessed using multivariate Poisson regression.",
+          "Among the patients with cancer, stage was classified as early (stage I) vs all other (stages II-IV).",
+          "Time was categorized as period 1 (no screening coverage, 1992-1997), period 2 (limited coverage, January 1998-June 2001), and period 3 (universal coverage, July 2001-December 2002).",
+          "A multivariate logistic regression (outcome = early stage) was used to assess temporal trends in stage at diagnosis; an interaction term between tumor site and time was included.   \n",
+          "RESULTS Colonoscopy use increased from an average rate of 285/100,000 per quarter in period 1 to 889 and 1919/100,000 per quarter in periods 2 (P<.001) and 3 (P vs 2<.001), respectively.",
+          "During the study period, 44,924 eligible patients were diagnosed with colorectal cancer.",
+          "The proportion of patients diagnosed at an early stage increased from 22.5% in period 1 to 25.5% in period 2 and 26.3% in period 3 (P<.001 for each pairwise comparison).",
+          "The changes in Medicare coverage were strongly associated with early stage at diagnosis for patients with proximal colon lesions (adjusted relative risk period 2 vs 1, 1.19; 95% confidence interval, 1.13-1.26; adjusted relative risk period 3 vs 2, 1.10; 95% confidence interval, 1.02-1.17) but weakly associated, if at all, for patients with distal colon lesions (adjusted relative risk period 2 vs 1, 1.07; 95% confidence interval, 1.01-1.13; adjusted relative risk period 3 vs 2, 0.97; 95% confidence interval, 0.90-1.05).   \n",
+          "CONCLUSIONS Expansion of Medicare reimbursement to cover colon cancer screening was associated with an increased use of colonoscopy for Medicare beneficiaries, and for those who were diagnosed with colon cancer, an increased probability of being diagnosed at an early stage.",
+          "The selective effect of the coverage change on proximal colon lesions suggests that increased use of whole-colon screening modalities such as colonoscopy may have played a pivotal role."
+        ]
+      },
+      "gold_label": "INSUFFICIENT",
+      "gold_rationales": [],
+      "cited_doc_ids": [
+        22942787
+      ]
+    },
+    {
+      "case_id": "E049-447",
+      "source_split": "SciFact train",
+      "claim_id": 447,
+      "claim": "Gastric infection with Helicobacter pylori decreases risk of gastric cancer in humans.",
+      "documents": {
+        "2052720": [
+          "OBJECTIVE To investigate the association between gastric cancer and prior infection with Helicobacter pylori.   \n",
+          "DESIGN Case-control comparison of prevalence of IgG antibodies to H pylori in blood samples collected prospectively, before diagnosis of gastric cancer in the cases.",
+          "Presence of H pylori antibody (greater than 10 micrograms IgG/ml) determined by enzyme linked immunosorbent assay (ELISA).   ",
+          "SUBJECTS 29 men with a subsequent diagnosis of gastric cancer and 116 aged matched controls selected from over 22,000 middle aged men participating in two ongoing cohort studies (the British United Provident Association study and the Caerphilly collaborative heart disease study), who had provided blood samples during 1975-1982.   \n",
+          "RESULTS 20 of the 29 cases (69%) and 54 of the 116 controls (47%) were positive for H pylori specific antibody.",
+          "The median specific IgG concentration was significantly higher in the cases than controls (90 micrograms/ml v 3.6 micrograms/ml, p less than 0.01).",
+          "The estimated odds ratio for the risk of gastric cancer in those with a history of infection with H pylori was 2.77 (95% confidence interval 1.04 to 7.97, 2p = 0.039).   \n",
+          "CONCLUSIONS H pylori infection may be an important cause of gastric cancer; between 35% and 55% of all cases may be associated with such an infection."
+        ]
+      },
+      "gold_label": "CONTRADICT",
+      "gold_rationales": [
+        {
+          "source_id": "2052720",
+          "label": "CONTRADICT",
+          "sentence_indices": [
+            6
+          ]
+        },
+        {
+          "source_id": "2052720",
+          "label": "CONTRADICT",
+          "sentence_indices": [
+            7
+          ]
+        }
+      ],
+      "cited_doc_ids": [
+        2052720
+      ]
+    },
+    {
+      "case_id": "E049-1008",
+      "source_split": "SciFact train",
+      "claim_id": 1008,
+      "claim": "RUNX is not expressed in skin tissue.",
+      "documents": {
+        "2547636": [
+          "Human skin copes with harmful environmental factors that are circadian in nature, yet how circadian rhythms modulate the function of human epidermal stem cells is mostly unknown.",
+          "Here we show that in human epidermal stem cells and their differentiated counterparts, core clock genes peak in a successive and phased manner, establishing distinct temporal intervals during the 24 hr day period.",
+          "Each of these successive clock waves is associated with a peak in the expression of subsets of transcripts that temporally segregate the predisposition of epidermal stem cells to respond to cues that regulate their proliferation or differentiation, such as TGFβ and calcium.",
+          "Accordingly, circadian arrhythmia profoundly affects stem cell function in culture and in vivo.",
+          "We hypothesize that this intricate mechanism ensures homeostasis by providing epidermal stem cells with environmentally relevant temporal functional cues during the course of the day and that its perturbation may contribute to aging and carcinogenesis."
+        ]
+      },
+      "gold_label": "INSUFFICIENT",
+      "gold_rationales": [],
+      "cited_doc_ids": [
+        2547636
+      ]
+    },
+    {
+      "case_id": "E049-14",
+      "source_split": "SciFact train",
+      "claim_id": 14,
+      "claim": "5'-nucleotidase metabolizes 6MP.",
+      "documents": {
+        "641786": [
+          "Relapsed childhood acute lymphoblastic leukemia (ALL) carries a poor prognosis, despite intensive retreatment, owing to intrinsic drug resistance.",
+          "The biological pathways that mediate resistance are unknown.",
+          "Here, we report the transcriptome profiles of matched diagnosis and relapse bone marrow specimens from ten individuals with pediatric B-lymphoblastic leukemia using RNA sequencing.",
+          "Transcriptome sequencing identified 20 newly acquired, novel nonsynonymous mutations not present at initial diagnosis, with 2 individuals harboring relapse-specific mutations in the same gene, NT5C2, encoding a 5'-nucleotidase.",
+          "Full-exon sequencing of NT5C2 was completed in 61 further relapse specimens, identifying additional mutations in 5 cases.",
+          "Enzymatic analysis of mutant proteins showed that base substitutions conferred increased enzymatic activity and resistance to treatment with nucleoside analog therapies.",
+          "Clinically, all individuals who harbored NT5C2 mutations relapsed early, within 36 months of initial diagnosis (P = 0.03).",
+          "These results suggest that mutations in NT5C2 are associated with the outgrowth of drug-resistant clones in ALL."
+        ]
+      },
+      "gold_label": "INSUFFICIENT",
+      "gold_rationales": [],
+      "cited_doc_ids": [
+        641786
+      ]
+    },
+    {
+      "case_id": "E049-963",
+      "source_split": "SciFact train",
+      "claim_id": 963,
+      "claim": "Pre-mRNAs associated with spliceosomal components are less stable than unassociated splicing substrates.",
+      "documents": {
+        "4162857": [
+          "RNA processing is carried out in close proximity to the site of transcription, suggesting a regulatory link between transcription and pre-mRNA splicing.",
+          "Using an in vitro transcription/splicing assay, we demonstrate that an association of RNA polymerase II (Pol II) transcription and pre-mRNA splicing is required for efficient gene expression.",
+          "Pol II-synthesized RNAs containing functional splice sites are protected from nuclear degradation, presumably because the local concentration of the splicing machinery is sufficiently high to ensure its association over interactions with nucleases.",
+          "Furthermore, the process of transcription influences alternative splicing of newly synthesized pre-mRNAs.",
+          "Because other RNA polymerases do not provide similar protection from nucleases, and their RNA products display altered splicing patterns, the link between transcription and RNA processing is RNA Pol II-specific.",
+          "We propose that the connection between transcription by Pol II and pre-mRNA splicing guarantees an extended half-life and proper processing of nascent pre-mRNAs."
+        ],
+        "29828242": [
+          "The development of in vitro assays to analyze pre-mRNA splicing resulted in the discovery of many fundamental features characterizing splicing signals and the machinery that completes this process.",
+          "Because in vitro assays can be manipulated by various biochemical approaches, the versatility of investigating alternative pre-mRNA splicing in the test tube appears endless.",
+          "Importantly, modifications in reaction conditions can lead to the accumulation, isolation, and characterization of reaction intermediates, a prerequisite for gaining mechanistic insights into how the spliceosome carries out intron removal, and how regulatory elements assist the general splicing machinery in defining splice sites and alternative exons.",
+          "These considerable experimental advantages have made the in vitro splicing system a standard assay, even though this approach is independent from RNA transcription and other RNA processing events, and in some respects deviates from the natural process of mRNA biogenesis.",
+          "Here, we describe the tools and techniques necessary to carry out in vitro splicing assays.",
+          "Analyses of various experimental designs are presented to highlight the approaches taken to gain insights into the mechanisms by which splice site recognition and activation are communicated with the general splicing machinery.",
+          "Methods to measure the kinetics of splicing, to observe the formation of the pre-spliceosomal complexes, and to manipulate and modify the in vitro system to resolve the regulatory influences in alternative splicing are presented."
+        ]
+      },
+      "gold_label": "CONTRADICT",
+      "gold_rationales": [
+        {
+          "source_id": "4162857",
+          "label": "CONTRADICT",
+          "sentence_indices": [
+            5
+          ]
+        }
+      ],
+      "cited_doc_ids": [
+        4162857,
+        29828242
+      ]
+    },
+    {
+      "case_id": "E049-855",
+      "source_split": "SciFact train",
+      "claim_id": 855,
+      "claim": "Noninvasive positive pressure ventilation is not predictive of acute respiratory failure after solid organ transplantation.",
+      "documents": {
+        "8190282": [
+          "CONTEXT Noninvasive ventilation (NIV) has been associated with lower rates of endotracheal intubation in populations of patients with acute respiratory failure.   \n",
+          "OBJECTIVE To compare NIV with standard treatment using supplemental oxygen administration to avoid endotracheal intubation in recipients of solid organ transplantation with acute hypoxemic respiratory failure.   \n",
+          "DESIGN AND SETTING Prospective randomized study conducted at a 14-bed, general intensive care unit of a university hospital.   \n",
+          "PATIENTS Of 238 patients who underwent solid organ transplantation from December 1995 to October 1997, 51 were treated for acute respiratory failure.",
+          "Of these, 40 were eligible and 20 were randomized to each group.   \n",
+          "INTERVENTION Noninvasive ventilation vs standard treatment with supplemental oxygen administration.   \n",
+          "MAIN OUTCOME MEASURES The need for endotracheal intubation and mechanical ventilation at any time during the study, complications not present on admission, duration of ventilatory assistance, length of hospital stay, and intensive care unit mortality.   \n",
+          "RESULTS The 2 groups were similar at study entry.",
+          "Within the first hour of treatment, 14 patients (70%) in the NIV group, and 5 patients (25%) in the standard treatment group improved their ratio of the PaO2 to the fraction of inspired oxygen (FIO2).",
+          "Over time, a sustained improvement in PaO2 to FIO2 was noted in 12 patients (60%) in the NIV group, and in 5 patients (25%) randomized to standard treatment (P = .03).",
+          "The use of NIV was associated with a significant reduction in the rate of endotracheal intubation (20% vs 70%; P = .002), rate of fatal complications (20% vs 50%; P = .05), length of stay in the intensive care unit by survivors (mean [SD] days, 5.5 [3] vs 9 [4]; P = .03), and intensive care unit mortality (20% vs 50%; P = .05).",
+          "Hospital mortality did not differ.   \n",
+          "CONCLUSIONS These results indicate that transplantation programs should consider NIV in the treatment of selected recipients of transplantation with acute respiratory failure."
+        ]
+      },
+      "gold_label": "CONTRADICT",
+      "gold_rationales": [
+        {
+          "source_id": "8190282",
+          "label": "CONTRADICT",
+          "sentence_indices": [
+            8
+          ]
+        },
+        {
+          "source_id": "8190282",
+          "label": "CONTRADICT",
+          "sentence_indices": [
+            9
+          ]
+        },
+        {
+          "source_id": "8190282",
+          "label": "CONTRADICT",
+          "sentence_indices": [
+            10
+          ]
+        },
+        {
+          "source_id": "8190282",
+          "label": "CONTRADICT",
+          "sentence_indices": [
+            12
+          ]
+        }
+      ],
+      "cited_doc_ids": [
+        8190282
+      ]
+    },
+    {
+      "case_id": "E049-1351",
+      "source_split": "SciFact train",
+      "claim_id": 1351,
+      "claim": "Upregulation of dynein in Drosophila neurons increases the number of microtubule plus-ends growing toward the cell body of each neuron.",
+      "documents": {
+        "28369117": [
+          "Axons and dendrites differ in both microtubule organization and in the organelles and proteins they contain.",
+          "Here we show that the microtubule motor dynein has a crucial role in polarized transport and in controlling the orientation of axonal microtubules in Drosophila melanogaster dendritic arborization (da) neurons.",
+          "Changes in organelle distribution within the dendritic arbors of dynein mutant neurons correlate with a proximal shift in dendritic branch position.",
+          "Dynein is also necessary for the dendrite-specific localization of Golgi outposts and the ion channel Pickpocket.",
+          "Axonal microtubules are normally oriented uniformly plus-end-distal; however, without dynein, axons contain both plus- and minus-end distal microtubules.",
+          "These data suggest that dynein is required for the distinguishing properties of the axon and dendrites: without dynein, dendritic organelles and proteins enter the axon and the axonal microtubules are no longer uniform in polarity."
+        ]
+      },
+      "gold_label": "CONTRADICT",
+      "gold_rationales": [
+        {
+          "source_id": "28369117",
+          "label": "CONTRADICT",
+          "sentence_indices": [
+            4
+          ]
+        }
+      ],
+      "cited_doc_ids": [
+        28369117
+      ]
+    },
+    {
+      "case_id": "E049-1036",
+      "source_split": "SciFact train",
+      "claim_id": 1036,
+      "claim": "Removal of H3K9me3 improves reprogramming efficiency in human somatic cell nuclear transfer experiments.",
+      "documents": {
+        "4547102": [
+          "Aberrant epigenetic reprogramming often results in developmental defects in somatic cell nuclear transfer (SCNT) embryos during embryonic genome activation (EGA).",
+          "Bovine eight-cell SCNT embryos exhibit global hypermethylation of histone H3 lysine 9 tri- and di-methylation (H3K9me3/2), but the intrinsic reason for this remains elusive.",
+          "Here, we provide evidence that two H3K9 demethylase genes, lysine-specific demethylase 4D (KDM4D) and 4E (KDM4E), are related to active H3K9me3/2 demethylation in in vitro fertilized (IVF) embryos and are deficiently expressed in cloned embryos at the time of EGA.",
+          "Moreover, KDM4E plays a more crucial role in IVF and SCNT embryonic development, and overexpression of KDM4E can restore the global transcriptome, improve blastocyst formation and increase the cloning efficiency of SCNT embryos.",
+          "Our results thereby indicate that KDM4E can function as a crucial epigenetic regulator of EGA and as an internal defective factor responsible for persistent H3K9me3/2 barriers to SCNT-mediated reprogramming.",
+          "Furthermore, we show that interactions between RNA and KDM4E are essential for H3K9 demethylation during EGA.",
+          "These observations advance the understanding of incomplete nuclear reprogramming and are of great importance for transgenic cattle procreation."
+        ]
+      },
+      "gold_label": "SUPPORT",
+      "gold_rationales": [
+        {
+          "source_id": "4547102",
+          "label": "SUPPORT",
+          "sentence_indices": [
+            3
+          ]
+        }
+      ],
+      "cited_doc_ids": [
+        4547102
+      ]
+    },
+    {
+      "case_id": "E049-810",
+      "source_split": "SciFact train",
+      "claim_id": 810,
+      "claim": "Mouse models can be generated using \"artificial spermatids.\"",
+      "documents": {
+        "13513790": [
+          "Haploid cells are amenable for genetic analysis.",
+          "Recent success in the derivation of mouse haploid embryonic stem cells (haESCs) via parthenogenesis has enabled genetic screening in mammalian cells.",
+          "However, successful generation of live animals from these haESCs, which is needed to extend the genetic analysis to the organism level, has not been achieved.",
+          "Here, we report the derivation of haESCs from androgenetic blastocysts.",
+          "These cells, designated as AG-haESCs, partially maintain paternal imprints, express classical ESC pluripotency markers, and contribute to various tissues, including the germline, upon injection into diploid blastocysts.",
+          "Strikingly, live mice can be obtained upon injection of AG-haESCs into MII oocytes, and these mice bear haESC-carried genetic traits and develop into fertile adults.",
+          "Furthermore, gene targeting via homologous recombination is feasible in the AG-haESCs.",
+          "Our results demonstrate that AG-haESCs can be used as a genetically tractable fertilization agent for the production of live animals via injection into oocytes."
+        ]
+      },
+      "gold_label": "SUPPORT",
+      "gold_rationales": [
+        {
+          "source_id": "13513790",
+          "label": "SUPPORT",
+          "sentence_indices": [
+            5
+          ]
+        }
+      ],
+      "cited_doc_ids": [
+        13513790
+      ]
+    },
+    {
+      "case_id": "E049-562",
+      "source_split": "SciFact train",
+      "claim_id": 562,
+      "claim": "Improvements in OER catalysts show stable activity over several hundred hours.",
+      "documents": {
+        "20101846": [
+          "Earth-abundant first-row (3d) transition metal–based catalysts have been developed for the oxygen-evolution reaction (OER); however, they operate at overpotentials substantially above thermodynamic requirements.",
+          "Density functional theory suggested that non-3d high-valency metals such as tungsten can modulate 3d metal oxides, providing near-optimal adsorption energies for OER intermediates.",
+          "We developed a room-temperature synthesis to produce gelled oxyhydroxides materials with an atomically homogeneous metal distribution.",
+          "These gelled FeCoW oxyhydroxides exhibit the lowest overpotential (191 millivolts) reported at 10 milliamperes per square centimeter in alkaline electrolyte.",
+          "The catalyst shows no evidence of degradation after more than 500 hours of operation.",
+          "X-ray absorption and computational studies reveal a synergistic interplay between tungsten, iron, and cobalt in producing a favorable local coordination environment and electronic structure that enhance the energetics for OER."
+        ]
+      },
+      "gold_label": "SUPPORT",
+      "gold_rationales": [
+        {
+          "source_id": "20101846",
+          "label": "SUPPORT",
+          "sentence_indices": [
+            4
+          ]
+        }
+      ],
+      "cited_doc_ids": [
+        20101846
+      ]
+    },
+    {
+      "case_id": "E049-98",
+      "source_split": "SciFact train",
+      "claim_id": 98,
+      "claim": "Alirocumab treatment reduces apo(a) fractional clearance rate.",
+      "documents": {
+        "6540064": [
+          "BACKGROUND Alirocumab, a monoclonal antibody to proprotein convertase subtilisin/kexin type 9 (PCSK9), lowers plasma low-density lipoprotein (LDL) cholesterol and apolipoprotein B100 (apoB).",
+          "Although studies in mice and cells have identified increased hepatic LDL receptors as the basis for LDL lowering by PCSK9 inhibitors, there have been no human studies characterizing the effects of PCSK9 inhibitors on lipoprotein metabolism.",
+          "In particular, it is not known whether inhibition of PCSK9 has any effects on very low-density lipoprotein or intermediate-density lipoprotein (IDL) metabolism.",
+          "Inhibition of PCSK9 also results in reductions of plasma lipoprotein (a) levels.",
+          "The regulation of plasma Lp(a) levels, including the role of LDL receptors in the clearance of Lp(a), is poorly defined, and no mechanistic studies of the Lp(a) lowering by alirocumab in humans have been published to date.   \n",
+          "METHODS Eighteen (10 F, 8 mol/L) participants completed a placebo-controlled, 2-period study.",
+          "They received 2 doses of placebo, 2 weeks apart, followed by 5 doses of 150 mg of alirocumab, 2 weeks apart.",
+          "At the end of each period, fractional clearance rates (FCRs) and production rates (PRs) of apoB and apo(a) were determined.",
+          "In 10 participants, postprandial triglycerides and apoB48 levels were measured.   \n",
+          "RESULTS Alirocumab reduced ultracentrifugally isolated LDL-C by 55.1%, LDL-apoB by 56.3%, and plasma Lp(a) by 18.7%.",
+          "The fall in LDL-apoB was caused by an 80.4% increase in LDL-apoB FCR and a 23.9% reduction in LDL-apoB PR.",
+          "The latter was due to a 46.1% increase in IDL-apoB FCR coupled with a 27.2% decrease in conversion of IDL to LDL.",
+          "The FCR of apo(a) tended to increase (24.6%) without any change in apo(a) PR.",
+          "Alirocumab had no effects on FCRs or PRs of very low-density lipoproteins-apoB and very low-density lipoproteins triglycerides or on postprandial plasma triglycerides or apoB48 concentrations.   \n",
+          "CONCLUSIONS Alirocumab decreased LDL-C and LDL-apoB by increasing IDL- and LDL-apoB FCRs and decreasing LDL-apoB PR.",
+          "These results are consistent with increases in LDL receptors available to clear IDL and LDL from blood during PCSK9 inhibition.",
+          "The increase in apo(a) FCR during alirocumab treatment suggests that increased LDL receptors may also play a role in the reduction of plasma Lp(a).   ",
+          "CLINICAL TRIAL REGISTRATION URL: http://www.clinicaltrials.gov.",
+          "Unique identifier: NCT01959971."
+        ]
+      },
+      "gold_label": "CONTRADICT",
+      "gold_rationales": [
+        {
+          "source_id": "6540064",
+          "label": "CONTRADICT",
+          "sentence_indices": [
+            9,
+            10
+          ]
+        },
+        {
+          "source_id": "6540064",
+          "label": "CONTRADICT",
+          "sentence_indices": [
+            12
+          ]
+        },
+        {
+          "source_id": "6540064",
+          "label": "CONTRADICT",
+          "sentence_indices": [
+            14
+          ]
+        },
+        {
+          "source_id": "6540064",
+          "label": "CONTRADICT",
+          "sentence_indices": [
+            16
+          ]
+        }
+      ],
+      "cited_doc_ids": [
+        6540064
+      ]
+    },
+    {
+      "case_id": "E049-368",
+      "source_split": "SciFact train",
+      "claim_id": 368,
+      "claim": "Early patent ductus ateriosus (PDA) screening increases in-hospital mortality.",
+      "documents": {
+        "27099731": [
+          "IMPORTANCE There is currently no consensus for the screening and treatment of patent ductus arteriosus (PDA) in extremely preterm infants.",
+          "Less pharmacological closure and more supportive management have been observed without evidence to support these changes.   \n",
+          "OBJECTIVE To evaluate the association between early screening echocardiography for PDA and in-hospital mortality.   \n",
+          "DESIGN, SETTING, AND PARTICIPANTS Comparison of screened and not screened preterm infants enrolled in the EPIPAGE 2 national prospective population-based cohort study that included all preterm infants born at less than 29 weeks of gestation and hospitalized in 68 neonatal intensive care units in France from April through December 2011.",
+          "Two main analyses were performed to adjust for potential selection bias, one using propensity score matching and one using neonatal unit preference for early screening echocardiography as an instrumental variable.   ",
+          "EXPOSURES Early screening echocardiography before day 3 of life.   \n",
+          "MAIN OUTCOMES AND MEASURES The primary outcome was death between day 3 and discharge.",
+          "The secondary outcomes were major neonatal morbidities (pulmonary hemorrhage, severe bronchopulmonary dysplasia, severe cerebral lesions, and necrotizing enterocolitis).   \n",
+          "RESULTS Among the 1513 preterm infants with data available to determine exposure, 847 were screened for PDA and 666 were not; 605 infants from each group could be paired.",
+          "Exposed infants were treated for PDA more frequently during their hospitalization than nonexposed infants (55.1% vs 43.1%; odds ratio [OR], 1.62 [95% CI, 1.31 to 2.00]; absolute risk reduction [ARR] in events per 100 infants, -12.0 [95% CI, -17.3 to -6.7).",
+          "Exposed infants had a lower hospital death rate (14.2% vs 18.5% ; OR, 0.73 [95% CI, 0.54 to 0.98]; ARR, 4.3 [95% CI, 0.3 to 8.3]) and a lower rate of pulmonary hemorrhage (5.6% vs 8.9%; OR, 0.60 [95% CI, 0.38 to 0.95]; ARR, 3.3 [95% CI, 0.4 to 6.3]).",
+          "No differences in rates of necrotizing enterocolitis, severe bronchopulmonary dysplasia, or severe cerebral lesions were observed.",
+          "In the overall cohort, instrumental variable analysis yielded an adjusted OR for in-hospital mortality of 0.62 [95% CI, 0.37 to 1.04].   \n",
+          "CONCLUSIONS AND RELEVANCE In this national population-based cohort of extremely preterm infants, screening echocardiography before day 3 of life was associated with lower in-hospital mortality and likelihood of pulmonary hemorrhage but not with differences in necrotizing enterocolitis, severe bronchopulmonary dysplasia, or severe cerebral lesions.",
+          "However, results of the instrumental variable analysis leave some ambiguity in the interpretation, and longer-term evaluation is needed to provide clarity."
+        ]
+      },
+      "gold_label": "CONTRADICT",
+      "gold_rationales": [
+        {
+          "source_id": "27099731",
+          "label": "CONTRADICT",
+          "sentence_indices": [
+            10
+          ]
+        },
+        {
+          "source_id": "27099731",
+          "label": "CONTRADICT",
+          "sentence_indices": [
+            13
+          ]
+        }
+      ],
+      "cited_doc_ids": [
+        27099731
+      ]
+    },
+    {
+      "case_id": "E049-1118",
+      "source_split": "SciFact train",
+      "claim_id": 1118,
+      "claim": "Sweet taste receptors on the tongue are deactivated by between 1 and 10 mM glucose.",
+      "documents": {
+        "23351136": [
+          "The tastes of sugars (sweet) and glutamate (umami) are thought to be detected by T1r receptors expressed in taste cells.",
+          "Molecular genetics and heterologous expression implicate T1r2 plus T1r3 as a sweet-responsive receptor,and T1r1 plus T1r3,as well as a truncated form of the type 4 metabotropic glutamate receptor (taste-mGluR4),as umami-responsive receptors.",
+          "Here,we show that mice lacking T1r3 showed no preference for artificial sweeteners and had diminished but not abolished behavioral and nerve responses to sugars and umami compounds.",
+          "These results indicate that T1r3-independent sweet- and umami-responsive receptors and/or pathways exist in taste cells."
+        ]
+      },
+      "gold_label": "INSUFFICIENT",
+      "gold_rationales": [],
+      "cited_doc_ids": [
+        23351136
+      ]
+    },
+    {
+      "case_id": "E049-492",
+      "source_split": "SciFact train",
+      "claim_id": 492,
+      "claim": "HOXB4 facilitates HSC expansion when co-cultured with HSCs.",
+      "documents": {
+        "19583924": [
+          "Successful ex vivo expansion of hematopoietic stem cells (HSCs) would greatly benefit the treatment of disease and the understanding of crucial questions of stem cell biology.",
+          "Here we show, using microarray studies, that the HSC-supportive mouse fetal liver CD3+ cells specifically express the proteins angiopoietin-like 2 (Angptl2) and angiopoietin-like 3 (Angptl3).",
+          "We observed a 24- or 30-fold net expansion of long-term HSCs by reconstitution analysis when we cultured highly enriched HSCs for 10 days in the presence of Angptl2 or Angptl3 together with saturating levels of other growth factors.",
+          "The coiled-coil domain of Angptl2 was capable of stimulating expansion of HSCs.",
+          "Furthermore, angiopoietin-like 5, angiopoietin-like 7 and microfibril-associated glycoprotein 4 also supported expansion of HSCs in culture."
+        ]
+      },
+      "gold_label": "INSUFFICIENT",
+      "gold_rationales": [],
+      "cited_doc_ids": [
+        19583924
+      ]
+    },
+    {
+      "case_id": "E049-542",
+      "source_split": "SciFact train",
+      "claim_id": 542,
+      "claim": "IFI16 impedes STING phosphorylation and translocation, resulting in reduced activation of STING.",
+      "documents": {
+        "19688024": [
+          "Many human cells can sense the presence of exogenous DNA during infection though the cytosolic DNA receptor cyclic GMP-AMP synthase (cGAS), which produces the second messenger cyclic GMP-AMP (cGAMP).",
+          "Other putative DNA receptors have been described, but whether their functions are redundant, tissue-specific or integrated in the cGAS-cGAMP pathway is unclear.",
+          "Here we show that interferon-γ inducible protein 16 (IFI16) cooperates with cGAS during DNA sensing in human keratinocytes, as both cGAS and IFI16 are required for the full activation of an innate immune response to exogenous DNA and DNA viruses.",
+          "IFI16 is also required for the cGAMP-induced activation of STING, and interacts with STING to promote STING phosphorylation and translocation.",
+          "We propose that the two DNA sensors IFI16 and cGAS cooperate to prevent the spurious activation of the type I interferon response."
+        ]
+      },
+      "gold_label": "CONTRADICT",
+      "gold_rationales": [
+        {
+          "source_id": "19688024",
+          "label": "CONTRADICT",
+          "sentence_indices": [
+            3
+          ]
+        }
+      ],
+      "cited_doc_ids": [
+        19688024
+      ]
+    },
+    {
+      "case_id": "E049-1068",
+      "source_split": "SciFact train",
+      "claim_id": 1068,
+      "claim": "ScPif1p has reduced binding ability to G-rich ssDNA compared to non-G-rich ssDNA.",
+      "documents": {
+        "4429668": [
+          "The Saccharomyces cerevisiae Pif1 helicase is the prototypical member of the Pif1 DNA helicase family, which is conserved from bacteria to humans.",
+          "Here we show that exceptionally potent G-quadruplex unwinding is conserved among Pif1 helicases.",
+          "Moreover, Pif1 helicases from organisms separated by more than 3 billion years of evolution suppressed DNA damage at G-quadruplex motifs in yeast.",
+          "The G-quadruplex-induced damage generated in the absence of Pif1 helicases led to new genetic and epigenetic changes.",
+          "Furthermore, when expressed in yeast, human PIF1 suppressed both G-quadruplex-associated DNA damage and telomere lengthening."
+        ]
+      },
+      "gold_label": "INSUFFICIENT",
+      "gold_rationales": [],
+      "cited_doc_ids": [
+        4429668
+      ]
+    },
+    {
+      "case_id": "E049-420",
+      "source_split": "SciFact train",
+      "claim_id": 420,
+      "claim": "Fibroblast growth factor 21 protects against atherosclerosis by modulating adiponectin and SREBP2 levels.",
+      "documents": {
+        "9315213": [
+          "BACKGROUND Fibroblast growth factor 21 (FGF21) is a metabolic hormone with pleiotropic effects on glucose and lipid metabolism and insulin sensitivity.",
+          "It acts as a key downstream target of both peroxisome proliferator-activated receptor α and γ, the agonists of which have been used for lipid lowering and insulin sensitization, respectively.",
+          "However, the role of FGF21 in the cardiovascular system remains elusive.   \n",
+          "METHODS AND RESULTS The roles of FGF21 in atherosclerosis were investigated by evaluating the impact of FGF21 deficiency and replenishment with recombinant FGF21 in apolipoprotein E(-/-) mice.",
+          "FGF21 deficiency causes a marked exacerbation of atherosclerotic plaque formation and premature death in apolipoprotein E(-/-) mice, which is accompanied by hypoadiponectinemia and severe hypercholesterolemia.",
+          "Replenishment of FGF21 protects against atherosclerosis in apolipoprotein E(-/-)mice via 2 independent mechanisms, inducing the adipocyte production of adiponectin, which in turn acts on the blood vessels to inhibit neointima formation and macrophage inflammation, and suppressing the hepatic expression of the transcription factor sterol regulatory element-binding protein-2, thereby leading to reduced cholesterol synthesis and attenuation of hypercholesterolemia.",
+          "Chronic treatment with adiponectin partially reverses atherosclerosis without obvious effects on hypercholesterolemia in FGF21-deficient apolipoprotein E(-/-) mice.",
+          "By contrast, the cholesterol-lowering effects of FGF21 are abrogated by hepatic expression of sterol regulatory element-binding protein-2.   \n",
+          "CONCLUSIONS FGF21 protects against atherosclerosis via fine tuning the multiorgan crosstalk among liver, adipose tissue, and blood vessels."
+        ]
+      },
+      "gold_label": "SUPPORT",
+      "gold_rationales": [
+        {
+          "source_id": "9315213",
+          "label": "SUPPORT",
+          "sentence_indices": [
+            5
+          ]
+        }
+      ],
+      "cited_doc_ids": [
+        9315213
+      ]
+    },
+    {
+      "case_id": "E049-12",
+      "source_split": "SciFact train",
+      "claim_id": 12,
+      "claim": "40mg/day dosage of folic acid and 2mg/day dosage of vitamin B12 does not affect chronic kidney disease (CKD) progression.",
+      "documents": {
+        "33409100": [
+          "CONTEXT High plasma homocysteine levels are a risk factor for mortality and vascular disease in observational studies of patients with chronic kidney disease.",
+          "Folic acid and B vitamins decrease homocysteine levels in this population but whether they lower mortality is unknown.   \n",
+          "OBJECTIVE To determine whether high doses of folic acid and B vitamins administered daily reduce mortality in patients with chronic kidney disease.   \n",
+          "DESIGN, SETTING, AND PARTICIPANTS Double-blind randomized controlled trial (2001-2006) in 36 US Department of Veterans Affairs medical centers.",
+          "Median follow-up was 3.2 years for 2056 participants aged 21 years or older with advanced chronic kidney disease (estimated creatinine clearance < or =30 mL/min) (n = 1305) or end-stage renal disease (n = 751) and high homocysteine levels (> or = 15 micromol/L).   \n",
+          "INTERVENTION Participants received a daily capsule containing 40 mg of folic acid, 100 mg of pyridoxine hydrochloride (vitamin B6), and 2 mg of cyanocobalamin (vitamin B12) or a placebo.   \n",
+          "MAIN OUTCOME MEASURES The primary outcome was all-cause mortality.",
+          "Secondary outcomes included myocardial infarction (MI), stroke, amputation of all or part of a lower extremity, a composite of these 3 plus all-cause mortality, time to initiation of dialysis, and time to thrombosis of arteriovenous access in hemodialysis patients.   \n",
+          "RESULTS Mean baseline homocysteine level was 24.0 micromol/L in the vitamin group and 24.2 micromol/L in the placebo group.",
+          "It was lowered 6.3 micromol/L (25.8%; P < .001) in the vitamin group and 0.4 micromol/L (1.7%; P = .14) in the placebo group at 3 months, but there was no significant effect on mortality (448 vitamin group deaths vs 436 placebo group deaths) (hazard ratio [HR], 1.04; 95% CI, 0.91-1.18).",
+          "No significant effects were demonstrated for secondary outcomes or adverse events: there were 129 MIs in the vitamin group vs 150 for placebo (HR, 0.86; 95% CI, 0.67-1.08), 37 strokes in the vitamin group vs 41 for placebo (HR, 0.90; 95% CI, 0.58-1.40), and 60 amputations in the vitamin group vs 53 for placebo (HR, 1.14; 95% CI, 0.79-1.64).",
+          "In addition, the composite of MI, stroke, and amputations plus mortality (P = .85), time to dialysis (P = .38), and time to thrombosis in hemodialysis patients (P = .97) did not differ between the vitamin and placebo groups.   \n",
+          "CONCLUSION Treatment with high doses of folic acid and B vitamins did not improve survival or reduce the incidence of vascular disease in patients with advanced chronic kidney disease or end-stage renal disease.   \n",
+          "TRIAL REGISTRATION clinicaltrials.gov Identifier: NCT00032435."
+        ]
+      },
+      "gold_label": "SUPPORT",
+      "gold_rationales": [
+        {
+          "source_id": "33409100",
+          "label": "SUPPORT",
+          "sentence_indices": [
+            8
+          ]
+        },
+        {
+          "source_id": "33409100",
+          "label": "SUPPORT",
+          "sentence_indices": [
+            12
+          ]
+        }
+      ],
+      "cited_doc_ids": [
+        33409100
+      ]
+    },
+    {
+      "case_id": "E049-40",
+      "source_split": "SciFact train",
+      "claim_id": 40,
+      "claim": "A diminished ovarian reserve is a very strong indicator of infertility, even in an a priori non-infertile population.",
+      "documents": {
+        "13497630": [
+          "Importance Despite lack of evidence of their utility, biomarkers of ovarian reserve are being promoted as potential markers of reproductive potential.",
+          "Objective To determine the associations between biomarkers of ovarian reserve and reproductive potential among women of late reproductive age.",
+          "Design, Setting, and Participants Prospective time-to-pregnancy cohort study (2008 to date of last follow-up in March 2016) of women (N = 981) aged 30 to 44 years without a history of infertility who had been trying to conceive for 3 months or less, recruited from the community in the Raleigh-Durham, North Carolina, area.",
+          "Exposures Early-follicular-phase serum level of antimüllerian hormone (AMH), follicle-stimulating hormone (FSH), and inhibin B and urinary level of FSH.",
+          "Main Outcomes and Measures The primary outcomes were the cumulative probability of conception by 6 and 12 cycles of attempt and relative fecundability (probability of conception in a given menstrual cycle).",
+          "Conception was defined as a positive pregnancy test result.",
+          "Results A total of 750 women (mean age, 33.3 [SD, 3.2] years; 77% white; 36% overweight or obese) provided a blood and urine sample and were included in the analysis.",
+          "After adjusting for age, body mass index, race, current smoking status, and recent hormonal contraceptive use, women with low AMH values (<0.7 ng/mL [n = 84]) did not have a significantly different predicted probability of conceiving by 6 cycles of attempt (65%; 95% CI, 50%-75%) compared with women (n = 579) with normal values (62%; 95% CI, 57%-66%) or by 12 cycles of attempt (84% [95% CI, 70%-91%] vs 75% [95% CI, 70%-79%], respectively).",
+          "Women with high serum FSH values (>10 mIU/mL [n = 83]) did not have a significantly different predicted probability of conceiving after 6 cycles of attempt (63%; 95% CI, 50%-73%) compared with women (n = 654) with normal values (62%; 95% CI, 57%-66%) or after 12 cycles of attempt (82% [95% CI, 70%-89%] vs 75% [95% CI, 70%-78%], respectively).",
+          "Women with high urinary FSH values (>11.5 mIU/mg creatinine [n = 69]) did not have a significantly different predicted probability of conceiving after 6 cycles of attempt (61%; 95% CI, 46%-74%) compared with women (n = 660) with normal values (62%; 95% CI, 58%-66%) or after 12 cycles of attempt (70% [95% CI, 54%-80%] vs 76% [95% CI, 72%-80%], respectively).",
+          "Inhibin B levels (n = 737) were not associated with the probability of conceiving in a given cycle (hazard ratio per 1-pg/mL increase, 0.999; 95% CI, 0.997-1.001).",
+          "Conclusions and Relevance Among women aged 30 to 44 years without a history of infertility who had been trying to conceive for 3 months or less, biomarkers indicating diminished ovarian reserve compared with normal ovarian reserve were not associated with reduced fertility.",
+          "These findings do not support the use of urinary or blood follicle-stimulating hormone tests or antimüllerian hormone levels to assess natural fertility for women with these characteristics."
+        ]
+      },
+      "gold_label": "CONTRADICT",
+      "gold_rationales": [
+        {
+          "source_id": "13497630",
+          "label": "CONTRADICT",
+          "sentence_indices": [
+            7
+          ]
+        },
+        {
+          "source_id": "13497630",
+          "label": "CONTRADICT",
+          "sentence_indices": [
+            8
+          ]
+        },
+        {
+          "source_id": "13497630",
+          "label": "CONTRADICT",
+          "sentence_indices": [
+            9
+          ]
+        },
+        {
+          "source_id": "13497630",
+          "label": "CONTRADICT",
+          "sentence_indices": [
+            10
+          ]
+        },
+        {
+          "source_id": "13497630",
+          "label": "CONTRADICT",
+          "sentence_indices": [
+            11
+          ]
+        }
+      ],
+      "cited_doc_ids": [
+        13497630
+      ]
+    },
+    {
+      "case_id": "E049-356",
+      "source_split": "SciFact train",
+      "claim_id": 356,
+      "claim": "Dscam1 acts as a hypervariable pattern-recognition receptor for the immune system.",
+      "documents": {
+        "6144337": [
+          "Activation of the insect innate immune system is dependent on a limited number of pattern recognition receptors (PRRs) capable of interacting with pathogen-associated molecular pattern.",
+          "Here we report a novel role of an alternatively spliced hypervariable immunoglobulin domain-encoding gene, Dscam, in generating a broad range of PRRs implicated in immune defense in the malaria vector Anopheles gambiae.",
+          "The mosquito Down syndrome cell adhesion molecule gene, AgDscam, has a complex genome organization with 101 exons that can produce over 31,000 potential alternative splice forms with different combinations of adhesive domains and interaction specificities.",
+          "AgDscam responds to infection by producing pathogen challenge-specific splice form repertoires.",
+          "Transient silencing of AgDscam compromises the mosquito's resistance to infections with bacteria and the malaria parasite Plasmodium.",
+          "AgDscam is mediating phagocytosis of bacteria with which it can associate and defend against in a splice form–specific manner.",
+          "AgDscam is a hypervariable PRR of the A. gambiae innate immune system."
+        ]
+      },
+      "gold_label": "SUPPORT",
+      "gold_rationales": [
+        {
+          "source_id": "6144337",
+          "label": "SUPPORT",
+          "sentence_indices": [
+            1
+          ]
+        },
+        {
+          "source_id": "6144337",
+          "label": "SUPPORT",
+          "sentence_indices": [
+            3
+          ]
+        },
+        {
+          "source_id": "6144337",
+          "label": "SUPPORT",
+          "sentence_indices": [
+            5
+          ]
+        },
+        {
+          "source_id": "6144337",
+          "label": "SUPPORT",
+          "sentence_indices": [
+            6
+          ]
+        }
+      ],
+      "cited_doc_ids": [
+        6144337
+      ]
+    },
+    {
+      "case_id": "E049-453",
+      "source_split": "SciFact train",
+      "claim_id": 453,
+      "claim": "General exercise therapy is more effective than rotator cuff exercises in reducing pain and improving function of the shoulder.",
+      "documents": {
+        "4200695": [
+          "OBJECTIVE To evaluate if a specific exercise strategy, targeting the rotator cuff and scapula stabilisers, improves shoulder function and pain more than unspecific exercises in patients with subacromial impingement syndrome, thereby decreasing the need for arthroscopic subacromial decompression.   \n",
+          "DESIGN Randomised, participant and single assessor blinded, controlled study.   \n",
+          "SETTING Department of orthopaedics in a Swedish university hospital.   \n",
+          "PARTICIPANTS 102 patients with long standing (over six months) persistent subacromial impingement syndrome in whom earlier conservative treatment had failed, recruited through orthopaedic specialists.   \n",
+          "INTERVENTIONS The specific exercise strategy consisted of strengthening eccentric exercises for the rotator cuff and concentric/eccentric exercises for the scapula stabilisers in combination with manual mobilisation.",
+          "The control exercise programme consisted of unspecific movement exercises for the neck and shoulder.",
+          "Patients in both groups received five to six individual guided treatment sessions during 12 weeks.",
+          "In between these supervised sessions the participants performed home exercises once or twice a day for 12 weeks.   \n",
+          "MAIN OUTCOME MEASURES The primary outcome was the Constant-Murley shoulder assessment score evaluating shoulder function and pain.",
+          "Secondary outcomes were patients' global impression of change because of treatment and decision regarding surgery.   \n",
+          "RESULTS Most (97, 95%) participants completed the 12 week study.",
+          "There was a significantly greater improvement in the Constant-Murley score in the specific exercise group than in the control exercise group (24 points (95% confidence interval 19 to 28.0) v 9 points (5 to 13); mean difference between group: 15 points (8.5 to 20.6)).",
+          "Significantly more patients in the specific exercise group reported successful outcome (defined as large improvement or recovered) in the patients' global assessment of change because of treatment: 69% (35/51) v 24% (11/46); odds ratio 7.6, 3.1 to 18.9; P<0.001.",
+          "A significantly lower proportion of patients in the specific exercise group subsequently chose to undergo surgery: 20% (10/51) v 63% (29/46); odds ratio 7.7, 3.1 to 19.4; P<0.001).   \n",
+          "CONCLUSION A specific exercise strategy, focusing on strengthening eccentric exercises for the rotator cuff and concentric/eccentric exercises for the scapula stabilisers, is effective in reducing pain and improving shoulder function in patients with persistent subacromial impingement syndrome.",
+          "By extension, this exercise strategy reduces the need for arthroscopic subacromial decompression within the three month timeframe used in the study.   \n",
+          "TRIAL REGISTRATION Clinical trials NCT01037673."
+        ]
+      },
+      "gold_label": "CONTRADICT",
+      "gold_rationales": [
+        {
+          "source_id": "4200695",
+          "label": "CONTRADICT",
+          "sentence_indices": [
+            11
+          ]
+        }
+      ],
+      "cited_doc_ids": [
+        4200695
+      ]
+    },
+    {
+      "case_id": "E049-308",
+      "source_split": "SciFact train",
+      "claim_id": 308,
+      "claim": "DUSP4 downregulation deactivates the Ras-ERK pathway",
+      "documents": {
+        "7821634": [
+          "Neoadjuvant chemotherapy (NAC) induces a pathological complete response (pCR) in ∼30% of patients with breast cancer.",
+          "However, many patients have residual cancer after chemotherapy, which correlates with a higher risk of metastatic recurrence and poorer outcome than those who achieve a pCR.",
+          "We hypothesized that molecular profiling of tumors after NAC would identify genes associated with drug resistance.",
+          "Digital transcript counting was used to profile surgically resected breast cancers after NAC.",
+          "Low concentrations of dual specificity protein phosphatase 4 (DUSP4), an ERK phosphatase, correlated with high post-NAC tumor cell proliferation and with basal-like breast cancer (BLBC) status.",
+          "BLBC had higher DUSP4 promoter methylation and gene expression patterns of Ras-ERK pathway activation relative to other breast cancer subtypes.",
+          "DUSP4 overexpression increased chemotherapy-induced apoptosis, whereas DUSP4 depletion dampened the response to chemotherapy.",
+          "Reduced DUSP4 expression in primary tumors after NAC was associated with treatment-refractory high Ki-67 scores and shorter recurrence-free survival.",
+          "Finally, inhibition of mitogen-activated protein kinase kinase (MEK) synergized with docetaxel treatment in BLBC xenografts.",
+          "Thus, DUSP4 downregulation activates the Ras-ERK pathway in BLBC, resulting in an attenuated response to anti-cancer chemotherapy."
+        ]
+      },
+      "gold_label": "CONTRADICT",
+      "gold_rationales": [
+        {
+          "source_id": "7821634",
+          "label": "CONTRADICT",
+          "sentence_indices": [
+            4,
+            5
+          ]
+        },
+        {
+          "source_id": "7821634",
+          "label": "CONTRADICT",
+          "sentence_indices": [
+            9
+          ]
+        }
+      ],
+      "cited_doc_ids": [
+        7821634
+      ]
+    },
+    {
+      "case_id": "E049-683",
+      "source_split": "SciFact train",
+      "claim_id": 683,
+      "claim": "Lack of FGF21 in mice slows the rate of atherosclerotic plaque formation.",
+      "documents": {
+        "9315213": [
+          "BACKGROUND Fibroblast growth factor 21 (FGF21) is a metabolic hormone with pleiotropic effects on glucose and lipid metabolism and insulin sensitivity.",
+          "It acts as a key downstream target of both peroxisome proliferator-activated receptor α and γ, the agonists of which have been used for lipid lowering and insulin sensitization, respectively.",
+          "However, the role of FGF21 in the cardiovascular system remains elusive.   \n",
+          "METHODS AND RESULTS The roles of FGF21 in atherosclerosis were investigated by evaluating the impact of FGF21 deficiency and replenishment with recombinant FGF21 in apolipoprotein E(-/-) mice.",
+          "FGF21 deficiency causes a marked exacerbation of atherosclerotic plaque formation and premature death in apolipoprotein E(-/-) mice, which is accompanied by hypoadiponectinemia and severe hypercholesterolemia.",
+          "Replenishment of FGF21 protects against atherosclerosis in apolipoprotein E(-/-)mice via 2 independent mechanisms, inducing the adipocyte production of adiponectin, which in turn acts on the blood vessels to inhibit neointima formation and macrophage inflammation, and suppressing the hepatic expression of the transcription factor sterol regulatory element-binding protein-2, thereby leading to reduced cholesterol synthesis and attenuation of hypercholesterolemia.",
+          "Chronic treatment with adiponectin partially reverses atherosclerosis without obvious effects on hypercholesterolemia in FGF21-deficient apolipoprotein E(-/-) mice.",
+          "By contrast, the cholesterol-lowering effects of FGF21 are abrogated by hepatic expression of sterol regulatory element-binding protein-2.   \n",
+          "CONCLUSIONS FGF21 protects against atherosclerosis via fine tuning the multiorgan crosstalk among liver, adipose tissue, and blood vessels."
+        ]
+      },
+      "gold_label": "CONTRADICT",
+      "gold_rationales": [
+        {
+          "source_id": "9315213",
+          "label": "CONTRADICT",
+          "sentence_indices": [
+            4
+          ]
+        },
+        {
+          "source_id": "9315213",
+          "label": "CONTRADICT",
+          "sentence_indices": [
+            5
+          ]
+        },
+        {
+          "source_id": "9315213",
+          "label": "CONTRADICT",
+          "sentence_indices": [
+            8
+          ]
+        }
+      ],
+      "cited_doc_ids": [
+        9315213
+      ]
+    },
+    {
+      "case_id": "E049-663",
+      "source_split": "SciFact train",
+      "claim_id": 663,
+      "claim": "KLF4 is necessary for VSMCs to gain genetic characteristics of other cell types within atherosclerotic lesions.",
+      "documents": {
+        "22080671": [
+          "Previous studies investigating the role of smooth muscle cells (SMCs) and macrophages in the pathogenesis of atherosclerosis have provided controversial results owing to the use of unreliable methods for clearly identifying each of these cell types.",
+          "Here, using Myh11-CreERT2 ROSA floxed STOP eYFP Apoe−/− mice to perform SMC lineage tracing, we find that traditional methods for detecting SMCs based on immunostaining for SMC markers fail to detect >80% of SMC-derived cells within advanced atherosclerotic lesions.",
+          "These unidentified SMC-derived cells exhibit phenotypes of other cell lineages, including macrophages and mesenchymal stem cells (MSCs).",
+          "SMC-specific conditional knockout of Krüppel-like factor 4 (Klf4) resulted in reduced numbers of SMC-derived MSC- and macrophage-like cells, a marked reduction in lesion size, and increases in multiple indices of plaque stability, including an increase in fibrous cap thickness as compared to wild-type controls.",
+          "On the basis of in vivo KLF4 chromatin immunoprecipitation–sequencing (ChIP-seq) analyses and studies of cholesterol-treated cultured SMCs, we identified >800 KLF4 target genes, including many that regulate pro-inflammatory responses of SMCs.",
+          "Our findings indicate that the contribution of SMCs to atherosclerotic plaques has been greatly underestimated, and that KLF4-dependent transitions in SMC phenotype are critical in lesion pathogenesis."
+        ]
+      },
+      "gold_label": "SUPPORT",
+      "gold_rationales": [
+        {
+          "source_id": "22080671",
+          "label": "SUPPORT",
+          "sentence_indices": [
+            5
+          ]
+        }
+      ],
+      "cited_doc_ids": [
+        22080671
+      ]
+    },
+    {
+      "case_id": "E049-736",
+      "source_split": "SciFact train",
+      "claim_id": 736,
+      "claim": "MFGE8 regulates fat absorption by binding to av-Beta3 and av-Beta5 integrins.",
+      "documents": {
+        "5389095": [
+          "Fatty acids are integral mediators of energy storage, membrane formation and cell signaling.",
+          "The pathways that orchestrate uptake of fatty acids remain incompletely understood.",
+          "Expression of the integrin ligand Mfge8 is increased in human obesity and in mice on a high-fat diet, but its role in obesity is unknown.",
+          "We show here that Mfge8 promotes the absorption of dietary triglycerides and the cellular uptake of fatty acid and that Mfge8-deficient (Mfge8−/−) mice are protected from diet-induced obesity, steatohepatitis and insulin resistance.",
+          "Mechanistically, we found that Mfge8 coordinates fatty acid uptake through αvβ3 integrin– and αvβ5 integrin–dependent phosphorylation of Akt by phosphatidylinositide-3 kinase and mTOR complex 2, leading to translocation of Cd36 and Fatp1 from cytoplasmic vesicles to the cell surface.",
+          "Collectively, our results imply a role for Mfge8 in regulating the absorption and storage of dietary fats, as well as in the development of obesity and its complications."
+        ]
+      },
+      "gold_label": "SUPPORT",
+      "gold_rationales": [
+        {
+          "source_id": "5389095",
+          "label": "SUPPORT",
+          "sentence_indices": [
+            4
+          ]
+        }
+      ],
+      "cited_doc_ids": [
+        5389095
+      ]
+    },
+    {
+      "case_id": "E049-1210",
+      "source_split": "SciFact train",
+      "claim_id": 1210,
+      "claim": "The density of cytokine receptor bearing cells affects the distance over which cytokines act.",
+      "documents": {
+        "4928282": [
+          "&NA; Immune cells communicate by exchanging cytokines to achieve a context‐appropriate response, but the distances over which such communication happens are not known.",
+          "Here, we used theoretical considerations and experimental models of immune responses in vitro and in vivo to quantify the spatial extent of cytokine communications in dense tissues.",
+          "We established that competition between cytokine diffusion and consumption generated spatial niches of high cytokine concentrations with sharp boundaries.",
+          "The size of these self‐assembled niches scaled with the density of cytokine‐consuming cells, a parameter that gets tuned during immune responses.",
+          "In vivo, we measured interactions on length scales of 80–120 &mgr;m, which resulted in a high degree of cell‐to‐cell variance in cytokine exposure.",
+          "Such heterogeneous distributions of cytokines were a source of non‐genetic cell‐to‐cell variability that is often overlooked in single‐cell studies.",
+          "Our findings thus provide a basis for understanding variability in the patterning of immune responses by diffusible factors.",
+          "Graphical Abstract Figure.",
+          "No caption available.",
+          "HighlightsCytokine penetration in tissues is governed by a diffusion‐consumption mechanismSpherical cytokine niches are generated around cytokine‐producing cellsThe characteristic niche size depends on the density of cytokine consumersCytokine niches are a source of variability in otherwise identical cells &NA; Cytokine‐mediated communication allows immune cells to achieve a context‐appropriate response, but the distance over which this communication happens is unclear.",
+          "Oyler‐Yaniv et al. (2017) show that a simple diffusion‐consumption mechanism quantitatively describes the spatial spread of cytokines in vivo and results in localized niches of high cytokine concentrations that contribute to cell‐to‐cell variability."
+        ]
+      },
+      "gold_label": "SUPPORT",
+      "gold_rationales": [
+        {
+          "source_id": "4928282",
+          "label": "SUPPORT",
+          "sentence_indices": [
+            9
+          ]
+        }
+      ],
+      "cited_doc_ids": [
+        4928282
+      ]
+    },
+    {
+      "case_id": "E049-21",
+      "source_split": "SciFact train",
+      "claim_id": 21,
+      "claim": "70% of burn patients are admitted for hospitalization and further treatment after appearing at hospital emergency wards or outpatient clinics.",
+      "documents": {
+        "41493639": [
+          "Burns are one of the most devastating conditions encountered in medicine.",
+          "The injury represents an assault on all aspects of the patient, from the physical to the psychological.",
+          "It affects all ages, from babies to elderly people, and is a problem in both the developed and developing world.",
+          "All of us have experienced the severe pain that even a small burn can bring.",
+          "However the pain and distress caused by a large burn are not limited to the immediate event.",
+          "The visible physical and the invisible psychological scars are long lasting and often lead to chronic disability.",
+          "Burn injuries represent a diverse and varied challenge to medical and paramedical staff.",
+          "Correct management requires a skilled multidisciplinary approach that addresses all the problems facing a burn patient.    ",
+          "This series provides an overview of the most important aspects of burn injuries for hospital and non-hospital healthcare workers.​workers.        ",
+          "Figure 1    Top: Child with 70% full thickness burns, which required resuscitation, intensive care support, and extensive debridement and skin grafting.",
+          "Left: The same child one year later at a burns camp, having made a good recovery.",
+          "A reasonable outcome is possible ..."
+        ]
+      },
+      "gold_label": "INSUFFICIENT",
+      "gold_rationales": [],
+      "cited_doc_ids": [
+        41493639
+      ]
+    },
+    {
+      "case_id": "E049-1205",
+      "source_split": "SciFact train",
+      "claim_id": 1205,
+      "claim": "The combination of physical examinations with C-reactive protein values do not improve the accuracy of radiographic verified pneumonia predictions.",
+      "documents": {
+        "5558754": [
+          "OBJECTIVES To quantify the diagnostic accuracy of selected inflammatory markers in addition to symptoms and signs for predicting pneumonia and to derive a diagnostic tool.   \n",
+          "DESIGN Diagnostic study performed between 2007 and 2010.",
+          "Participants had their history taken, underwent physical examination and measurement of C reactive protein (CRP) and procalcitonin in venous blood on the day they first consulted, and underwent chest radiography within seven days.   \n",
+          "SETTING Primary care centres in 12 European countries.   \n",
+          "PARTICIPANTS Adults presenting with acute cough.   \n",
+          "MAIN OUTCOME MEASURES Pneumonia as determined by radiologists, who were blind to all other information when they judged chest radiographs.   \n",
+          "RESULTS Of 3106 eligible patients, 286 were excluded because of missing or inadequate chest radiographs, leaving 2820 patients (mean age 50, 40% men) of whom 140 (5%) had pneumonia.",
+          "Re-assessment of a subset of 1675 chest radiographs showed agreement in 94% (κ 0.45, 95% confidence interval 0.36 to 0.54).",
+          "Six published \"symptoms and signs models\" varied in their discrimination (area under receiver operating characteristics curve (ROC) ranged from 0.55 (95% confidence interval 0.50 to 0.61) to 0.71 (0.66 to 0.76)).",
+          "The optimal combination of clinical prediction items derived from our patients included absence of runny nose and presence of breathlessness, crackles and diminished breath sounds on auscultation, tachycardia, and fever, with an ROC area of 0.70 (0.65 to 0.75).",
+          "Addition of CRP at the optimal cut off of >30 mg/L increased the ROC area to 0.77 (0.73 to 0.81) and improved the diagnostic classification (net reclassification improvement 28%).",
+          "In the 1556 patients classified according to symptoms, signs, and CRP >30 mg/L as \"low risk\" (<2.5%) for pneumonia, the prevalence of pneumonia was 2%.",
+          "In the 132 patients classified as \"high risk\" (>20%), the prevalence of pneumonia was 31%.",
+          "The positive likelihood ratio of low, intermediate, and high risk for pneumonia was 0.4, 1.2, and 8.6 respectively.",
+          "Measurement of procalcitonin added no relevant additional diagnostic information.",
+          "A simplified diagnostic score based on symptoms, signs, and CRP >30 mg/L resulted in proportions of pneumonia of 0.7%, 3.8%, and 18.2% in the low, intermediate, and high risk group respectively.   \n",
+          "CONCLUSIONS A clinical rule based on symptoms and signs to predict pneumonia in patients presenting to primary care with acute cough performed best in patients with mild or severe clinical presentation.",
+          "Addition of CRP concentration at the optimal cut off of >30 mg/L improved diagnostic information, but measurement of procalcitonin concentration did not add clinically relevant information in this group."
+        ]
+      },
+      "gold_label": "CONTRADICT",
+      "gold_rationales": [
+        {
+          "source_id": "5558754",
+          "label": "CONTRADICT",
+          "sentence_indices": [
+            10
+          ]
+        },
+        {
+          "source_id": "5558754",
+          "label": "CONTRADICT",
+          "sentence_indices": [
+            17
+          ]
+        }
+      ],
+      "cited_doc_ids": [
+        5558754
+      ]
+    },
+    {
+      "case_id": "E049-1218",
+      "source_split": "SciFact train",
+      "claim_id": 1218,
+      "claim": "The first MBT repeat of the four malignant brain tumor (4MBT) domain of Drosophila's Sfmbt and of the orthologous mammalian L3MBTL2 is required for the interaction with the spacer region of Drosophila's Pleiohomeotic (Pho) or its human ortholog YY1.",
+      "documents": {
+        "15635366": [
+          "L3mbtl2 has been implicated in transcriptional repression and chromatin compaction but its biological function has not been defined.",
+          "Here we show that disruption of L3mbtl2 results in embryonic lethality with failure of gastrulation.",
+          "This correlates with compromised proliferation and abnormal differentiation of L3mbtl2(-/-) embryonic stem (ES) cells.",
+          "L3mbtl2 regulates genes by recruiting a Polycomb Repressive Complex1 (PRC1)-related complex, resembling the previously described E2F6-complex, and including G9A, Hdac1, and Ring1b.",
+          "The presence of L3mbtl2 at target genes is associated with H3K9 dimethylation, low histone acetylation, and H2AK119 ubiquitination, but the latter is neither dependent on L3mbtl2 nor sufficient for repression.",
+          "Genome-wide studies revealed that the L3mbtl2-dependent complex predominantly regulates genes not bound by canonical PRC1 and PRC2.",
+          "However, some developmental regulators are repressed by the combined activity of all three complexes.",
+          "Together, we have uncovered a highly selective, essential role for an atypical PRC1-family complex in ES cells and early development."
+        ]
+      },
+      "gold_label": "INSUFFICIENT",
+      "gold_rationales": [],
+      "cited_doc_ids": [
+        15635366
+      ]
+    },
+    {
+      "case_id": "E049-633",
+      "source_split": "SciFact train",
+      "claim_id": 633,
+      "claim": "Inhibiting focal adhesion formation increases the rate at which cells convert mechanical strain into inflammation and fibrosis.",
+      "documents": {
+        "5172048": [
+          "Exuberant fibroproliferation is a common complication after injury for reasons that are not well understood.",
+          "One key component of wound repair that is often overlooked is mechanical force, which regulates cell-matrix interactions through intracellular focal adhesion components, including focal adhesion kinase (FAK).",
+          "Here we report that FAK is activated after cutaneous injury and that this process is potentiated by mechanical loading.",
+          "Fibroblast-specific FAK knockout mice have substantially less inflammation and fibrosis than control mice in a model of hypertrophic scar formation.",
+          "We show that FAK acts through extracellular-related kinase (ERK) to mechanically trigger the secretion of monocyte chemoattractant protein-1 (MCP-1, also known as CCL2), a potent chemokine that is linked to human fibrotic disorders.",
+          "Similarly, MCP-1 knockout mice form minimal scars, indicating that inflammatory chemokine pathways are a major mechanism by which FAK mechanotransduction induces fibrosis.",
+          "Small-molecule inhibition of FAK blocks these effects in human cells and reduces scar formation in vivo through attenuated MCP-1 signaling and inflammatory cell recruitment.",
+          "These findings collectively indicate that physical force regulates fibrosis through inflammatory FAK–ERK–MCP-1 pathways and that molecular strategies targeting FAK can effectively uncouple mechanical force from pathologic scar formation."
+        ]
+      },
+      "gold_label": "CONTRADICT",
+      "gold_rationales": [
+        {
+          "source_id": "5172048",
+          "label": "CONTRADICT",
+          "sentence_indices": [
+            3
+          ]
+        },
+        {
+          "source_id": "5172048",
+          "label": "CONTRADICT",
+          "sentence_indices": [
+            7
+          ]
+        }
+      ],
+      "cited_doc_ids": [
+        5172048
+      ]
+    },
+    {
+      "case_id": "E049-765",
+      "source_split": "SciFact train",
+      "claim_id": 765,
+      "claim": "Medications to treat obesity do not have side effects.",
+      "documents": {
+        "7552215": [
+          "OBJECTIVE To summarise the long term efficacy of anti-obesity drugs in reducing weight and improving health status.   \n",
+          "DESIGN Updated meta-analysis of randomised trials.   \n",
+          "DATA SOURCES Medline, Embase, the Cochrane controlled trials register, the Current Science meta-register of controlled trials, and reference lists of identified articles.",
+          "All data sources were searched from December 2002 (end date of last search) to December 2006.   ",
+          "STUDIES REVIEWED Double blind randomised placebo controlled trials of approved anti-obesity drugs used in adults (age over 18) for one year or longer.   \n",
+          "RESULTS 30 trials of one to four years' duration met the inclusion criteria: 16 orlistat (n=10 631 participants), 10 sibutramine (n=2623), and four rimonabant (n=6365).",
+          "Of these, 14 trials were new and 16 had previously been identified.",
+          "Attrition rates averaged 30-40%.",
+          "Compared with placebo, orlistat reduced weight by 2.9 kg (95% confidence interval 2.5 kg to 3.2 kg), sibutramine by 4.2 kg (3.6 kg to 4.7 kg), and rimonabant by 4.7 kg (4.1 kg to 5.3 kg).",
+          "Patients receiving active drug treatment were significantly more likely to achieve 5% and 10% weight loss thresholds.",
+          "Orlistat reduced the incidence of diabetes and improved concentrations of total cholesterol and low density lipoprotein cholesterol, blood pressure, and glycaemic control in patients with diabetes but increased rates of gastrointestinal side effects and slightly lowered concentrations of high density lipoprotein.",
+          "Sibutramine improved [corrected] concentrations of high density lipoprotein cholesterol and triglycerides [corrected] Rimonabant improved concentrations of high density lipoprotein cholesterol and triglycerides, blood pressure, and glycaemic control in patients with diabetes but increased the risk of mood disorders.   \n",
+          "CONCLUSIONS Orlistat, sibutramine, and rimonabant modestly reduce weight, have differing effects on cardiovascular risk profiles, and have specific adverse effects."
+        ]
+      },
+      "gold_label": "CONTRADICT",
+      "gold_rationales": [
+        {
+          "source_id": "7552215",
+          "label": "CONTRADICT",
+          "sentence_indices": [
+            10
+          ]
+        },
+        {
+          "source_id": "7552215",
+          "label": "CONTRADICT",
+          "sentence_indices": [
+            11
+          ]
+        },
+        {
+          "source_id": "7552215",
+          "label": "CONTRADICT",
+          "sentence_indices": [
+            12
+          ]
+        }
+      ],
+      "cited_doc_ids": [
+        7552215
+      ]
+    },
+    {
+      "case_id": "E049-745",
+      "source_split": "SciFact train",
+      "claim_id": 745,
+      "claim": "MafA phosphorylation decreases its ubiquitination.",
+      "documents": {
+        "11291348": [
+          "The Maf oncoproteins are b-Zip transcription factors of the AP-1 superfamily.",
+          "They are involved in developmental, metabolic, and tumorigenic processes.",
+          "Maf proteins are overexpressed in about 50% of human multiple myelomas.",
+          "Here, we show that Maf-transforming activity is controlled by GSK-3-dependent phosphorylation and that phosphorylation by GSK-3 can increase the oncogenic activity of a protein.",
+          "Using microarray analysis, we identify a gene-expression subprogram regulated by GSK-3-mediated Maf phosphorylation involved in extracellular matrix remodeling and relevant to cancer progression.",
+          "We also demonstrate that GSK-3 triggers MafA sequential phosphorylation on residues S61, T57, T53, and S49, inducing its ubiquitination and degradation.",
+          "Paradoxically, this phosphorylation increases MafA-transcriptional activity through the recruitment of the coactivator P/CAF.",
+          "We further demonstrate that P/CAF protects MafA from ubiquitination and degradation, suggesting that, upon the release of the coactivator complex, MafA becomes polyubiquitinated and degraded to allow the response to terminate."
+        ]
+      },
+      "gold_label": "CONTRADICT",
+      "gold_rationales": [
+        {
+          "source_id": "11291348",
+          "label": "CONTRADICT",
+          "sentence_indices": [
+            5
+          ]
+        }
+      ],
+      "cited_doc_ids": [
+        11291348
+      ]
+    },
+    {
+      "case_id": "E049-1374",
+      "source_split": "SciFact train",
+      "claim_id": 1374,
+      "claim": "Weighed food records (WFR) result in high completion since they're cheap to run and impose low participant burden.",
+      "documents": {
+        "21993510": [
+          "OBJECTIVE To provide an independent evaluation of seven day weighed dietary records, which are currently accepted as the most accurate technique for assessing habitual dietary intake in studies investigating the links between diet and health.   \n",
+          "DESIGN Subjects who had previously participated in the Northern Ireland diet and health study were reselected by stratified random sampling to represent the range of energy intakes in the study as assessed by the seven day weighed dietary record.   \n",
+          "SETTING Northern Ireland.   ",
+          "SUBJECTS 31 Free living adults (16 men and 15 women).   \n",
+          "MAIN OUTCOME MEASURES Energy intake as measured by the seven day weighed dietary record and total energy expenditure estimated concurrently by the doubly labelled water technique.   \n",
+          "RESULTS Average recorded energy intakes were significantly lower than measured expenditure in the group overall (9.66 MJ/day v 12.15 MJ/day, 95% confidence interval 1.45 to 3.53 MJ/day).",
+          "Among those in the upper third of energy intakes the mean (SE) ratio of intake to expenditure was close to 1.0, indicating accurate records (men 1.01 (0.11), women 0.96 (0.08].",
+          "In the middle and lower thirds the ratios for men were only 0.74 (0.05) and 0.70 (0.07) respectively and for women 0.89 (0.07) and 0.61 (0.07).   \n",
+          "CONCLUSIONS These results show a serious bias in reporting habitual energy intake.",
+          "If substantiated they may have wide implications for the interpretation of many nutritional studies."
+        ]
+      },
+      "gold_label": "INSUFFICIENT",
+      "gold_rationales": [],
+      "cited_doc_ids": [
+        21993510
+      ]
+    },
+    {
+      "case_id": "E049-139",
+      "source_split": "SciFact train",
+      "claim_id": 139,
+      "claim": "At least 85% of patients exposed to radiation have activated markers of myofibroblasts.",
+      "documents": {
+        "22080671": [
+          "Previous studies investigating the role of smooth muscle cells (SMCs) and macrophages in the pathogenesis of atherosclerosis have provided controversial results owing to the use of unreliable methods for clearly identifying each of these cell types.",
+          "Here, using Myh11-CreERT2 ROSA floxed STOP eYFP Apoe−/− mice to perform SMC lineage tracing, we find that traditional methods for detecting SMCs based on immunostaining for SMC markers fail to detect >80% of SMC-derived cells within advanced atherosclerotic lesions.",
+          "These unidentified SMC-derived cells exhibit phenotypes of other cell lineages, including macrophages and mesenchymal stem cells (MSCs).",
+          "SMC-specific conditional knockout of Krüppel-like factor 4 (Klf4) resulted in reduced numbers of SMC-derived MSC- and macrophage-like cells, a marked reduction in lesion size, and increases in multiple indices of plaque stability, including an increase in fibrous cap thickness as compared to wild-type controls.",
+          "On the basis of in vivo KLF4 chromatin immunoprecipitation–sequencing (ChIP-seq) analyses and studies of cholesterol-treated cultured SMCs, we identified >800 KLF4 target genes, including many that regulate pro-inflammatory responses of SMCs.",
+          "Our findings indicate that the contribution of SMCs to atherosclerotic plaques has been greatly underestimated, and that KLF4-dependent transitions in SMC phenotype are critical in lesion pathogenesis."
+        ]
+      },
+      "gold_label": "INSUFFICIENT",
+      "gold_rationales": [],
+      "cited_doc_ids": [
+        22080671
+      ]
+    },
+    {
+      "case_id": "E049-1378",
+      "source_split": "SciFact train",
+      "claim_id": 1378,
+      "claim": "Women are more susceptible to death due to pneumonia when compared to men.",
+      "documents": {
+        "2488880": [
+          "CONTEXT While it is established that management strategies and outcomes differ by gender for many diseases, its effect on infection has not been adequately studied.   \n",
+          "OBJECTIVE To investigate the role of gender among hospitalized patients treated for infection.   \n",
+          "DESIGN Observational cohort study conducted during a 26-month period from December 1996 through January 1999.   \n",
+          "SETTING University-affiliated hospital.   \n",
+          "PARTICIPANTS A total of 892 patients in the surgical units of the hospital with 1470 consecutive infectious episodes (782 in men and 688 in women).   \n",
+          "MAIN OUTCOME MEASURES Mortality during hospitalization by gender for infection episodes overall and for specific infectious sites, including lung, peritoneum, bloodstream, catheter, urine, surgical site, and skin/soft tissue.   \n",
+          "RESULTS Among all infections, there was no significant difference in mortality based on gender (men, 11.1% vs women, 14.2%; P = .07).",
+          "After logistic regression analysis, factors independently associated with mortality included higher APACHE (Acute Physiology and Chronic Health Evaluation) II score, older age, malignancy, blood transfusion, and diagnosis of infection more than 7 days after admission, but not gender (female odds ratio [OR] for death, 1.32; 95% confidence interval [CI], 0.90-1.94; P = .16).",
+          "Mortality was higher in women for lung (men, 18% vs women, 34%; P = .002) and soft tissue (men, 2% vs women, 10%; P < or = .05) infection; for other infectious sites, mortality did not differ by gender.",
+          "Factors associated with mortality due to pneumonia by logistic regression included higher APACHE II score, malignancy, diabetes mellitus, diagnosis of infection more than 7 days after admission, older age, transplantation, and female gender (OR for death, 2.25; 95% CI, 1.17-4.32; P = .02).   \n",
+          "CONCLUSIONS Although gender may not be predictive of mortality among all infections, women appear to be at increased risk for death from hospital-acquired pneumonia, even after controlling for other comorbidities."
+        ]
+      },
+      "gold_label": "SUPPORT",
+      "gold_rationales": [
+        {
+          "source_id": "2488880",
+          "label": "SUPPORT",
+          "sentence_indices": [
+            10
+          ]
+        }
+      ],
+      "cited_doc_ids": [
+        2488880
+      ]
+    },
+    {
+      "case_id": "E049-648",
+      "source_split": "SciFact train",
+      "claim_id": 648,
+      "claim": "Integrated care is successful at tackling multiple comorbidities.",
+      "documents": {
+        "15041758": [
+          "OBJECTIVE To evaluate the effectiveness of integrated care for chronic physical diseases and depression in reducing disability and improving quality of life.   \n",
+          "DESIGN A randomised controlled trial of multi-condition collaborative care for depression and poorly controlled diabetes and/or risk factors for coronary heart disease compared with usual care among middle aged and elderly people   SETTING Fourteen primary care clinics in Seattle, Washington.   PARTICIPANTS Patients with diabetes or coronary heart disease, or both, and blood pressure above 140/90 mm Hg, low density lipoprotein concentration >3.37 mmol/L, or glycated haemoglobin 8.5% or higher, and PHQ-9 depression scores of ≥ 10.   \n",
+          "INTERVENTION A 12 month intervention to improve depression, glycaemic control, blood pressure, and lipid control by integrating a \"treat to target\" programme for diabetes and risk factors for coronary heart disease with collaborative care for depression.",
+          "The intervention combined self management support, monitoring of disease control, and pharmacotherapy to control depression, hyperglycaemia, hypertension, and hyperlipidaemia.   \n",
+          "MAIN OUTCOME MEASURES Social role disability (Sheehan disability scale), global quality of life rating, and World Health Organization disability assessment schedule (WHODAS-2) scales to measure disabilities in activities of daily living (mobility, self care, household maintenance).   \n",
+          "RESULTS Of 214 patients enrolled (106 intervention and 108 usual care), disability and quality of life measures were obtained for 97 intervention patients at six months (92%) and 92 at 12 months (87%), and for 96 usual care patients at six months (89%) and 92 at 12 months (85%).",
+          "Improvements from baseline on the Sheehan disability scale (-0.9, 95% confidence interval -1.5 to -0.2; P = 0.006) and global quality of life rating (0.7, 0.2 to 1.2; P = 0.005) were significantly greater at six and 12 months in patients in the intervention group.",
+          "There was a trend toward greater improvement in disabilities in activities of daily living (-1.5, -3.3 to 0.4; P = 0.10).   \n",
+          "CONCLUSIONS Integrated care that covers chronic physical disease and comorbid depression can reduce social role disability and enhance global quality of life.",
+          "Trial registration Clinical Trials NCT00468676."
+        ]
+      },
+      "gold_label": "SUPPORT",
+      "gold_rationales": [
+        {
+          "source_id": "15041758",
+          "label": "SUPPORT",
+          "sentence_indices": [
+            6
+          ]
+        },
+        {
+          "source_id": "15041758",
+          "label": "SUPPORT",
+          "sentence_indices": [
+            7
+          ]
+        },
+        {
+          "source_id": "15041758",
+          "label": "SUPPORT",
+          "sentence_indices": [
+            8
+          ]
+        }
+      ],
+      "cited_doc_ids": [
+        15041758
+      ]
+    },
+    {
+      "case_id": "E049-1293",
+      "source_split": "SciFact train",
+      "claim_id": 1293,
+      "claim": "There is no increased risk of hypospadias with clomiphene.",
+      "documents": {
+        "43329366": [
+          "Clomifene is widely used for inducing ovulation.1 It is structurally related to diethylstilbestrol, which has been linked to vaginal and cervical clear cell adenocarcinoma in women exposed in utero.",
+          "The adverse effect is less severe in sons, although links to testicular cancer and urogenital anomalies, such as epididymal cysts, have been reported.2 3 A recent study also found an increased risk of hypospadias in the sons of women exposed to diethylstilbestrol in utero.4 Clomifene has a half life of about five days, but its metabolites have been found in blood samples on day 22 of the menstrual cycle and in faeces up to six weeks after administration.5 The occurrence of hypospadias may be increasing.",
+          "Little is known about the risk of hypospadias in boys born to women who have used clomifene to induce ovulation.  ",
+          "### Methods and results  Our case-control study was done in the Danish counties of North Jutland, Aarhus, Viborg, and …"
+        ]
+      },
+      "gold_label": "CONTRADICT",
+      "gold_rationales": [
+        {
+          "source_id": "43329366",
+          "label": "CONTRADICT",
+          "sentence_indices": [
+            1
+          ]
+        }
+      ],
+      "cited_doc_ids": [
+        43329366
+      ]
+    },
+    {
+      "case_id": "E049-161",
+      "source_split": "SciFact train",
+      "claim_id": 161,
+      "claim": "Bacteriophagaes MS2 and Qβ are members of the Leviviridae.",
+      "documents": {
+        "6903077": [
+          "In single-stranded ribonucleic acid (RNA) viruses, virus capsid assembly and genome packaging are intertwined processes.",
+          "Using cryo-electron microscopy and single particle analysis we determined the asymmetric virion structure of bacteriophage MS2, which includes 178 copies of the coat protein, a single copy of the A-protein and the RNA genome.",
+          "This reveals that in situ, the viral RNA genome can adopt a defined conformation.",
+          "The RNA forms a branched network of stem-loops that almost all allocate near the capsid inner surface, while predominantly binding to coat protein dimers that are located in one-half of the capsid.",
+          "This suggests that genomic RNA is highly involved in genome packaging and virion assembly."
+        ]
+      },
+      "gold_label": "INSUFFICIENT",
+      "gold_rationales": [],
+      "cited_doc_ids": [
+        6903077
+      ]
+    }
+  ]
+}
