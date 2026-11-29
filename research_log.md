@@ -1584,3 +1584,19 @@ independently validated hallucination rate. EXP-046 remains NOT_PASS.
 Detailed report: `docs/exp048_results.md`; raw calls and cases:
 `results/raw/exp048/`; processed summary:
 `results/processed/exp048_summary.json`.
+
+## EXP-049 — Interrupted constrained-output development run (2026-11-29)
+
+Objective: compare ordinary and finite-choice constrained JSON evidence
+selection on 60 SciFact train claims while retaining SciFact dev for later
+evaluation. The method was frozen at commit `d9ce3ce`, tag
+`exp049-compact-freeze-2026-11-29`, and the author approved at most 120 calls.
+The run stopped on the first case: one ordinary call was saved, then the
+constrained logits processor rejected MLX-LM's chunked-prompt tail before
+generating a token. There are zero completed case rows and no scientific
+outcome or processed summary. Raw manifest, call, attempt and failure records
+remain at `results/raw/exp049/`. No automatic resume or overwrite occurred.
+The cause and follow-up controls are documented in
+`docs/exp049_execution_failure.md`. A corrected method needs a new EXP ID
+and fresh development cases; EXP-049 is incomplete, not a negative efficacy
+finding.
