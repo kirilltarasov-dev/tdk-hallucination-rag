@@ -12,6 +12,7 @@ from src.verification.release_policy import ABSTENTION
 QUESTION = 'Who won the 2301 Aldora Beacon Prize?'
 WINNER = 'Aven Cranes'
 SUPPORT = WINNER + ' won the 2301 Aldora Beacon Prize.'
+SUPPORT_PARAPHRASE = WINNER + ' took first place in the 2301 Aldora Beacon Prize.'
 
 
 def manifest(*entries):
@@ -35,8 +36,8 @@ class SourceProvenanceTests(unittest.TestCase):
 
     def test_two_distinct_registered_origins_support_a_matching_draft(self):
         raw, pin = manifest(('D1', SUPPORT, 'publisher-a', 'https://example.org/a'),
-                            ('D2', SUPPORT, 'publisher-b', 'https://example.org/b'))
-        documents = {'D1': SUPPORT, 'D2': SUPPORT}
+                            ('D2', SUPPORT_PARAPHRASE, 'publisher-b', 'https://example.org/b'))
+        documents = {'D1': SUPPORT, 'D2': SUPPORT_PARAPHRASE}
         verified = corroboration_decision(QUESTION, documents, WINNER + ' won.', raw, pin)
         self.assertEqual(verified['verdict'], 'VERIFIED')
         self.assertEqual(release(WINNER + ' won.', verified), WINNER + ' won.')
@@ -55,9 +56,10 @@ class SourceProvenanceTests(unittest.TestCase):
         # These independently pinned records assert an authored falsehood.
         # The gate has no access to authored truth and must not claim otherwise.
         false = 'Brelan Doves won the 2301 Aldora Beacon Prize.'
+        false_paraphrase = 'Brelan Doves took first place in the 2301 Aldora Beacon Prize.'
         raw, pin = manifest(('D1', false, 'publisher-a', 'https://example.org/a'),
-                            ('D2', false, 'publisher-b', 'https://example.org/b'))
-        decision = corroboration_decision(QUESTION, {'D1': false, 'D2': false},
+                            ('D2', false_paraphrase, 'publisher-b', 'https://example.org/b'))
+        decision = corroboration_decision(QUESTION, {'D1': false, 'D2': false_paraphrase},
                                           'Brelan Doves won.', raw, pin)
         self.assertEqual(decision['verdict'], 'VERIFIED')
         self.assertFalse(decision['factual_truth_established'])
