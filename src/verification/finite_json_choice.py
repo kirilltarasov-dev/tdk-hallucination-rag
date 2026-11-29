@@ -89,7 +89,14 @@ def make_mlx_logits_processor(prompt_token_count, sequences, eos_token_id):
             prompt_tail = tuple(history)
         if tuple(history[:len(prompt_tail)]) != prompt_tail:
             raise ValueError('MLX prompt tail changed during generation')
-        allowed = allowed_next_tokens(history[len(prompt_tail):], sequences, eos_token_id)
+        generated = tuple(history[len(prompt_tail):])
+        if generated and generated[-1] == eos_token_id and completed_choice(
+                generated[:-1], sequences):
+            # MLX-LM computes one lookahead after EOS before its streaming
+            # wrapper observes that EOS and stops. Keep this unseen step safe.
+            allowed = (eos_token_id,)
+        else:
+            allowed = allowed_next_tokens(generated, sequences, eos_token_id)
         if allowed[-1] >= logits.shape[1]:
             raise ValueError('Allowed token exceeds model vocabulary')
         mask = mx.full(logits.shape, -1e9, dtype=logits.dtype)

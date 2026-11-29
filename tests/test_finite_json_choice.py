@@ -58,6 +58,19 @@ class FiniteJSONChoiceTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             processor(mx.array([8, 2]), scores)
 
+    def test_mlx_unconsumed_lookahead_after_eos_is_safe(self):
+        import mlx.core as mx
+        processor = make_mlx_logits_processor(5, ((2, 4),), 9)
+        scores = mx.zeros((1, 10))
+        for history, expected in [([7], 2), ([7, 2], 4),
+                                  ([7, 2, 4], 9), ([7, 2, 4, 9], 9)]:
+            masked = processor(mx.array(history), scores).tolist()[0]
+            self.assertEqual(masked[expected], 0)
+        early_eos = make_mlx_logits_processor(5, ((2, 4),), 9)
+        early_eos(mx.array([7]), scores)
+        with self.assertRaises(ValueError):
+            early_eos(mx.array([7, 9]), scores)
+
 
 if __name__ == '__main__':
     unittest.main()
