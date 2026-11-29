@@ -1,0 +1,19 @@
+{
+  "experiment_id": "EXP-051",
+  "purpose": "technical_integration_smoke",
+  "source_split": "SciFact train",
+  "claim_id": 6,
+  "claim": "10% of sudden infant death syndrome (SIDS) deaths happen in newborns aged less than 6 months.",
+  "documents": {
+    "2613775": [
+      "Despite declines in prevalence during the past two decades, sudden infant death syndrome (SIDS) continues to be the leading cause of death for infants aged between 1 month and 1 year in developed countries.",
+      "Behavioural risk factors identified in epidemiological studies include prone and side positions for infant sleep, smoke exposure, soft bedding and sleep surfaces, and overheating.",
+      "Evidence also suggests that pacifier use at sleep time and room sharing without bed sharing are associated with decreased risk of SIDS.",
+      "Although the cause of SIDS is unknown, immature cardiorespiratory autonomic control and failure of arousal responsiveness from sleep are important factors.",
+      "Gene polymorphisms relating to serotonin transport and autonomic nervous system development might make affected infants more vulnerable to SIDS.",
+      "Campaigns for risk reduction have helped to reduce SIDS incidence by 50-90%.",
+      "However, to reduce the incidence even further, greater strides must be made in reducing prenatal smoke exposure and implementing other recommended infant care practices.",
+      "Continued research is needed to identify the pathophysiological basis of SIDS."
+    ]
+  }
+}

@@ -23,7 +23,7 @@ class ZeroLogitModel(nn.Module):
         return mx.zeros((tokens.shape[0], tokens.shape[1], self.vocab_size))
 
 
-def main():
+def smoke():
     cache = (Path.home()/'.cache/huggingface/hub'/
              ('models--'+MODEL.replace('/','--'))/'snapshots'/REVISION)
     tokenizer = AutoTokenizer.from_pretrained(str(cache), local_files_only=True)
@@ -53,7 +53,15 @@ def main():
             or not completed_choice(ids, sequences)
             or ''.join(chunks) not in texts):
         raise ValueError('MLX-LM dummy streaming did not finish an exact JSON choice')
-    print('MLX-LM chunked prefill and post-EOS lookahead smoke passed; model weights loaded: no')
+    return {'status': 'passed', 'prompt_tokens': len(prompt),
+            'generated_tokens_including_eos': final.generation_tokens,
+            'model_weights_loaded': False}
+
+
+def main():
+    report = smoke()
+    print('MLX-LM chunked prefill and post-EOS lookahead smoke passed; '
+          f'model weights loaded: {report["model_weights_loaded"]}')
 
 
 if __name__ == '__main__':
