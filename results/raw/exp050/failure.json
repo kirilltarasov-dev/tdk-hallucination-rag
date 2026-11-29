@@ -1,0 +1,8 @@
+{
+  "status": "incomplete",
+  "completed_cases": 0,
+  "completed_calls": 1,
+  "error_type": "ValueError",
+  "error": "Generated prefix is not a valid JSON alternative",
+  "automatic_resume": false
+}

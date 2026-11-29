@@ -1600,3 +1600,18 @@ The cause and follow-up controls are documented in
 `docs/exp049_execution_failure.md`. A corrected method needs a new EXP ID
 and fresh development cases; EXP-049 is incomplete, not a negative efficacy
 finding.
+
+## EXP-050 — Interrupted constrained-output development run (2026-11-29)
+
+Objective: repeat the SciFact compact-output component comparison on 60
+different train claims after the EXP-049 prompt-tail integration fix. The
+method was frozen at `bd84473`, tag
+`exp050-chunked-prefill-freeze-2026-11-29`, and the author approved at most
+120 calls. The run stopped on the first case: one ordinary call completed,
+and the constrained call produced a complete-looking partial JSON string but
+failed during MLX-LM's lookahead past EOS. No case row or processed efficacy
+summary exists; partial text remains an attempt artifact only. The preserved
+raw manifest, call, attempts and failure record are under
+`results/raw/exp050/`. No automatic retry, overwrite or scientific conclusion
+was made. Cause and next one-call integration smoke:
+`docs/exp050_execution_failure.md`.
