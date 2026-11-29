@@ -64,23 +64,32 @@ def completed_choice(generated, sequences):
 def make_mlx_logits_processor(prompt_token_count, sequences, eos_token_id):
     """Mask all tokens except exact-prefix continuations in MLX-LM generation.
 
-    The caller must derive prompt_token_count from the *actual tokenized chat
-    prompt*, include room for EOS in max_tokens, and reject truncated outputs
-    with completed_choice. This processor has no model or network side effect.
+    MLX-LM may process most prompt tokens in prefill chunks before the first
+    logits-processor call. The first observed history is the remaining prompt
+    tail; later histories append generated tokens to that same tail. The caller
+    must pass the actual full tokenized chat prompt length, include room for
+    EOS in max_tokens, and reject truncated outputs with completed_choice.
+    This processor has no model or network side effect.
     """
     if type(prompt_token_count) is not int or prompt_token_count < 0:
         raise ValueError('Actual prompt token count required')
     if not sequences:
         raise ValueError('No allowed sequences')
     import mlx.core as mx
+    prompt_tail = None
 
     def processor(tokens, logits):
+        nonlocal prompt_tail
         if len(logits.shape) != 2 or logits.shape[0] != 1:
             raise ValueError('Expected one batch item')
         history = tokens.tolist()
-        if len(history) < prompt_token_count:
-            raise ValueError('Token history is shorter than frozen prompt')
-        allowed = allowed_next_tokens(history[prompt_token_count:], sequences, eos_token_id)
+        if prompt_tail is None:
+            if not 1 <= len(history) <= prompt_token_count:
+                raise ValueError('First MLX history is not a prompt tail')
+            prompt_tail = tuple(history)
+        if tuple(history[:len(prompt_tail)]) != prompt_tail:
+            raise ValueError('MLX prompt tail changed during generation')
+        allowed = allowed_next_tokens(history[len(prompt_tail):], sequences, eos_token_id)
         if allowed[-1] >= logits.shape[1]:
             raise ValueError('Allowed token exceeds model vocabulary')
         mask = mx.full(logits.shape, -1e9, dtype=logits.dtype)

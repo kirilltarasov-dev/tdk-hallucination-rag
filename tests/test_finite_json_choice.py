@@ -46,6 +46,18 @@ class FiniteJSONChoiceTests(unittest.TestCase):
         self.assertEqual(at_end[9], 0)
         self.assertLess(at_end[4], -1e8)
 
+    def test_mlx_chunked_prefill_exposes_only_prompt_tail(self):
+        import mlx.core as mx
+        processor = make_mlx_logits_processor(6, ((2, 4), (2, 5)), 9)
+        scores = mx.zeros((1, 10))
+        first = processor(mx.array([7]), scores).tolist()[0]
+        self.assertEqual(first[2], 0)
+        second = processor(mx.array([7, 2]), scores).tolist()[0]
+        self.assertEqual(second[4], 0)
+        self.assertEqual(second[5], 0)
+        with self.assertRaises(ValueError):
+            processor(mx.array([8, 2]), scores)
+
 
 if __name__ == '__main__':
     unittest.main()
