@@ -1634,3 +1634,36 @@ Interpretation: technical integration PASS only. No gold label was consulted
 for case selection or scored, and no model-quality, semantic evidence,
 source-truth or hallucination-rate conclusion is supported. EXP-049 and
 EXP-050 remain incomplete and unchanged.
+
+## EXP-052 — Fresh SciFact compact-output development comparison (2026-11-30)
+
+Objective: compare ordinary and finite-choice JSON generation on identical
+SciFact cited abstracts after the EXP-051 technical gate. The 60 fresh train
+cases (20 per label) excluded prior development claims and cited abstracts and
+SciFact dev. Protocol, fixture and scoring were frozen at `541ea3b`, tag
+`exp052-scifact-compact-freeze-2026-11-30`; preparation was sealed and the
+author explicitly approved at most 120 calls. All 120 pinned-Mistral calls
+completed, with alternating arm order, no retries or replacements. Exact
+raw-to-summary replay passed.
+
+Predeclared result: finite-choice produced 60/60 schema-valid exact JSON
+choices, 33/60 SciFact label agreements, and 25/40 single-sentence gold
+rationale hits. Ordinary generation produced 57/60 parseable JSON objects but
+0/60 schema-valid outputs, making its predeclared label and rationale scores
+unscorable. The failure came from 42 noncanonical label strings
+(`SUPPORTS`/`CONTRADICTS`), 15 INSUFFICIENT objects with a non-null citation,
+and three length-limited incomplete outputs. The shared prompt omitted exact
+label enums and the null-field rule.
+
+A disclosed post hoc alias diagnostic, which does not alter the frozen score,
+mapped ordinary labels to 32/60 SciFact agreements and found 27/40 cited
+single-sentence gold rationale hits. On 57 complete ordinary JSON outputs,
+mapped labels agreed with the constrained label on 56. This supports a format
+reliability result under the tested contract, **not** a semantic quality or
+hallucination-reduction gain. The supplied cited abstracts are not a retriever,
+and literal source IDs do not establish source truth. EXP-046 remains NOT_PASS.
+Full report: `docs/exp052_results.md`; raw: `results/raw/exp052/`; frozen
+summary: `results/processed/exp052_summary.json`; exploratory diagnostic:
+`results/processed/exp052_posthoc_diagnostic.json`. The next control must
+give both arms explicit enum/null instructions on fresh disjoint train cases
+before any held-out SciFact dev evaluation.

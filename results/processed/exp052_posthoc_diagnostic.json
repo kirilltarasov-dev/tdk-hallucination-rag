@@ -1,0 +1,62 @@
+{
+  "experiment_id": "EXP-052",
+  "analysis": "posthoc_exploratory_alias_diagnostic",
+  "changes_predeclared_score": false,
+  "model_calls": 0,
+  "n": 60,
+  "free_raw_label_counts_among_complete_json": {
+    "CONTRADICTS": 13,
+    "INSUFFICIENT": 15,
+    "SUPPORTS": 29
+  },
+  "free_failure_mechanisms": {
+    "insufficient_with_nonnull_citation": 15,
+    "length_limited": 3,
+    "noncanonical_label": 42,
+    "not_complete_json": 3
+  },
+  "free_literal_reference_validity_among_complete_json": {
+    "true": 57
+  },
+  "alias_map": {
+    "SUPPORTS": "SUPPORT",
+    "CONTRADICTS": "CONTRADICT"
+  },
+  "free_alias_label_correct_by_gold": {
+    "CONTRADICT": 7,
+    "INSUFFICIENT": 12,
+    "SUPPORT": 13
+  },
+  "free_alias_label_correct_all_60": 32,
+  "free_single_sentence_gold_rationale_hits_all_40": 27,
+  "same_mapped_label_as_constrained_among_json": 56,
+  "complete_json_for_label_comparison": 57,
+  "paired_alias_correctness_all_60": [
+    {
+      "free_alias_correct": false,
+      "constrained_correct": false,
+      "n": 26
+    },
+    {
+      "free_alias_correct": false,
+      "constrained_correct": true,
+      "n": 2
+    },
+    {
+      "free_alias_correct": true,
+      "constrained_correct": false,
+      "n": 1
+    },
+    {
+      "free_alias_correct": true,
+      "constrained_correct": true,
+      "n": 31
+    }
+  ],
+  "input_sha256": {
+    "data/scifact/exp052_train_development_cases.json": "f0a5fec89118b41722f33769bf8950abecd99b1a1e851e2499898dac6b1e4db3",
+    "results/raw/exp052/cases.jsonl": "8113967105fe5e08faae75e3499291b5cc5d68822c2149a07c53612cea75f80b",
+    "results/processed/exp052_summary.json": "bda5c1c4e5f5d5117ef02f1a0c29e21704d89f3613295a9a0089731ff1cfd19e"
+  },
+  "limitations": "Aliases and correctness proxy were chosen after seeing raw outputs. They diagnose the schema failure and cannot replace the predeclared score or establish semantic entailment, source truth, or hallucination reduction."
+}

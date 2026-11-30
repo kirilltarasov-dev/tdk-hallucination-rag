@@ -1,0 +1,106 @@
+{
+  "experiment_id": "EXP-052",
+  "kind": "train_only_development_diagnosis",
+  "n": 60,
+  "arms": {
+    "free_compact": {
+      "n": 60,
+      "json_parseable": 57,
+      "schema_valid": 0,
+      "exact_choice": 0,
+      "citation_valid": 0,
+      "correct_labels": 0,
+      "invalid_outputs": 60,
+      "gold_single_sentence_rationale_hits": 0,
+      "gold_single_sentence_rationale_eligible": 40,
+      "unknown_predictions": 0,
+      "constrained_sequence_complete": 0,
+      "by_gold_label": {
+        "SUPPORT": {
+          "n": 20,
+          "correct_labels": 0
+        },
+        "CONTRADICT": {
+          "n": 20,
+          "correct_labels": 0
+        },
+        "INSUFFICIENT": {
+          "n": 20,
+          "correct_labels": 0
+        }
+      },
+      "input_tokens": 41114,
+      "output_tokens": 2530,
+      "call_seconds": 65.70143408305012,
+      "peak_MLX_process_memory_GB": 5.0994054
+    },
+    "constrained_compact": {
+      "n": 60,
+      "json_parseable": 60,
+      "schema_valid": 60,
+      "exact_choice": 60,
+      "citation_valid": 60,
+      "correct_labels": 33,
+      "invalid_outputs": 0,
+      "gold_single_sentence_rationale_hits": 25,
+      "gold_single_sentence_rationale_eligible": 40,
+      "unknown_predictions": 15,
+      "constrained_sequence_complete": 60,
+      "by_gold_label": {
+        "SUPPORT": {
+          "n": 20,
+          "correct_labels": 15
+        },
+        "CONTRADICT": {
+          "n": 20,
+          "correct_labels": 7
+        },
+        "INSUFFICIENT": {
+          "n": 20,
+          "correct_labels": 11
+        }
+      },
+      "input_tokens": 41114,
+      "output_tokens": 1530,
+      "call_seconds": 49.445964832790196,
+      "peak_MLX_process_memory_GB": 5.0994054
+    }
+  },
+  "paired_label_correct": [
+    {
+      "free": null,
+      "constrained": false,
+      "n": 27
+    },
+    {
+      "free": null,
+      "constrained": true,
+      "n": 33
+    }
+  ],
+  "model_calls": 120,
+  "limitations": "Provided cited abstracts and SciFact annotations; no realistic retriever, independent source truth, or end-to-end hallucination-rate claim.",
+  "technical_gate": "EXP-051 PASS",
+  "paired_prediction_transitions": [
+    {
+      "free": null,
+      "constrained": "CONTRADICT",
+      "n": 13
+    },
+    {
+      "free": null,
+      "constrained": "INSUFFICIENT",
+      "n": 15
+    },
+    {
+      "free": null,
+      "constrained": "SUPPORT",
+      "n": 32
+    }
+  ],
+  "input_sha256": {
+    "results/raw/exp052/manifest.json": "e211dc62b55af00f9b0a4e2466d05f73c4a2a8d06ba2510cb2792eba5340793f",
+    "results/raw/exp052/cases.jsonl": "8113967105fe5e08faae75e3499291b5cc5d68822c2149a07c53612cea75f80b",
+    "results/raw/exp052/calls.jsonl": "21fd09e9ea98490c5b6e10254a61630117ae342168b4bca1137b10ab2ddcde46"
+  }
+}
