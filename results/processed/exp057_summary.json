@@ -1,0 +1,2165 @@
+{
+  "experiment_id": "EXP-057",
+  "kind": "prospective_external_supplied_evidence_transfer",
+  "n": 204,
+  "screen": "NOT_PASS",
+  "invalid_generator_outputs": 0,
+  "question_clusters": 55,
+  "policies": {
+    "baseline": {
+      "n": 204,
+      "correct_labels": 114,
+      "correct_decisive": 56,
+      "wrong_decisive": 25,
+      "insufficient": 123,
+      "coverage": 0.39705882352941174,
+      "released_error_risk": 0.30864197530864196,
+      "mean_utility": 0.15196078431372548,
+      "confusion": {
+        "SUPPORT": {
+          "INSUFFICIENT": 31,
+          "SUPPORT": 44,
+          "CONTRADICT": 4
+        },
+        "CONTRADICT": {
+          "INSUFFICIENT": 34,
+          "CONTRADICT": 12,
+          "SUPPORT": 5
+        },
+        "INSUFFICIENT": {
+          "INSUFFICIENT": 58,
+          "SUPPORT": 10,
+          "CONTRADICT": 6
+        }
+      }
+    },
+    "gate": {
+      "n": 204,
+      "correct_labels": 94,
+      "correct_decisive": 20,
+      "wrong_decisive": 1,
+      "insufficient": 183,
+      "coverage": 0.10294117647058823,
+      "released_error_risk": 0.047619047619047616,
+      "mean_utility": 0.09313725490196079,
+      "confusion": {
+        "SUPPORT": {
+          "INSUFFICIENT": 63,
+          "SUPPORT": 15,
+          "CONTRADICT": 1
+        },
+        "CONTRADICT": {
+          "INSUFFICIENT": 46,
+          "CONTRADICT": 5
+        },
+        "INSUFFICIENT": {
+          "INSUFFICIENT": 74
+        }
+      }
+    },
+    "nli": {
+      "n": 204,
+      "correct_labels": 98,
+      "correct_decisive": 30,
+      "wrong_decisive": 13,
+      "insufficient": 161,
+      "coverage": 0.2107843137254902,
+      "released_error_risk": 0.3023255813953488,
+      "mean_utility": 0.08333333333333333,
+      "confusion": {
+        "SUPPORT": {
+          "INSUFFICIENT": 56,
+          "SUPPORT": 18,
+          "CONTRADICT": 5
+        },
+        "CONTRADICT": {
+          "SUPPORT": 2,
+          "INSUFFICIENT": 37,
+          "CONTRADICT": 12
+        },
+        "INSUFFICIENT": {
+          "CONTRADICT": 6,
+          "INSUFFICIENT": 68
+        }
+      }
+    }
+  },
+  "correct_decisive_baseline": 56,
+  "correct_decisive_retained": 20,
+  "correct_decisive_retention": 0.35714285714285715,
+  "retention_wilson_descriptive_95": [
+    0.24456571707649905,
+    0.4880611219860049
+  ],
+  "wrong_decisive_baseline": 25,
+  "wrong_decisive_blocked": 24,
+  "paired_utility_difference": -0.058823529411764705,
+  "cluster_bootstrap_95": [
+    -0.13170731707317074,
+    0.01734356096249492
+  ],
+  "bootstrap_replicates": 10000,
+  "bootstrap_seed": 57019,
+  "ledger": [
+    {
+      "case_id": "E057-10939",
+      "cluster": "16",
+      "gold": "SUPPORT",
+      "baseline": "INSUFFICIENT",
+      "nli": "INSUFFICIENT",
+      "gate": "INSUFFICIENT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-7961",
+      "cluster": "80",
+      "gold": "SUPPORT",
+      "baseline": "SUPPORT",
+      "nli": "SUPPORT",
+      "gate": "SUPPORT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-7109",
+      "cluster": "69",
+      "gold": "SUPPORT",
+      "baseline": "INSUFFICIENT",
+      "nli": "CONTRADICT",
+      "gate": "INSUFFICIENT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-9228",
+      "cluster": "97",
+      "gold": "SUPPORT",
+      "baseline": "INSUFFICIENT",
+      "nli": "INSUFFICIENT",
+      "gate": "INSUFFICIENT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-7355",
+      "cluster": "69",
+      "gold": "CONTRADICT",
+      "baseline": "INSUFFICIENT",
+      "nli": "SUPPORT",
+      "gate": "INSUFFICIENT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-10491",
+      "cluster": "16",
+      "gold": "SUPPORT",
+      "baseline": "SUPPORT",
+      "nli": "SUPPORT",
+      "gate": "SUPPORT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-5313",
+      "cluster": "52",
+      "gold": "SUPPORT",
+      "baseline": "SUPPORT",
+      "nli": "INSUFFICIENT",
+      "gate": "INSUFFICIENT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-146",
+      "cluster": "1",
+      "gold": "CONTRADICT",
+      "baseline": "CONTRADICT",
+      "nli": "INSUFFICIENT",
+      "gate": "INSUFFICIENT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-3423",
+      "cluster": "42",
+      "gold": "CONTRADICT",
+      "baseline": "SUPPORT",
+      "nli": "INSUFFICIENT",
+      "gate": "INSUFFICIENT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-1083",
+      "cluster": "2",
+      "gold": "CONTRADICT",
+      "baseline": "INSUFFICIENT",
+      "nli": "INSUFFICIENT",
+      "gate": "INSUFFICIENT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-7143",
+      "cluster": "69",
+      "gold": "SUPPORT",
+      "baseline": "INSUFFICIENT",
+      "nli": "INSUFFICIENT",
+      "gate": "INSUFFICIENT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-14006",
+      "cluster": "5",
+      "gold": "INSUFFICIENT",
+      "baseline": "INSUFFICIENT",
+      "nli": "CONTRADICT",
+      "gate": "INSUFFICIENT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-10187",
+      "cluster": "142",
+      "gold": "INSUFFICIENT",
+      "baseline": "INSUFFICIENT",
+      "nli": "INSUFFICIENT",
+      "gate": "INSUFFICIENT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-6835",
+      "cluster": "67",
+      "gold": "INSUFFICIENT",
+      "baseline": "INSUFFICIENT",
+      "nli": "INSUFFICIENT",
+      "gate": "INSUFFICIENT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-4188",
+      "cluster": "42",
+      "gold": "SUPPORT",
+      "baseline": "INSUFFICIENT",
+      "nli": "INSUFFICIENT",
+      "gate": "INSUFFICIENT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-8193",
+      "cluster": "82",
+      "gold": "CONTRADICT",
+      "baseline": "INSUFFICIENT",
+      "nli": "CONTRADICT",
+      "gate": "INSUFFICIENT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-3227",
+      "cluster": "39",
+      "gold": "CONTRADICT",
+      "baseline": "SUPPORT",
+      "nli": "CONTRADICT",
+      "gate": "INSUFFICIENT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-6064",
+      "cluster": "56",
+      "gold": "CONTRADICT",
+      "baseline": "CONTRADICT",
+      "nli": "INSUFFICIENT",
+      "gate": "INSUFFICIENT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-13306",
+      "cluster": "3",
+      "gold": "INSUFFICIENT",
+      "baseline": "INSUFFICIENT",
+      "nli": "INSUFFICIENT",
+      "gate": "INSUFFICIENT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-12150",
+      "cluster": "23",
+      "gold": "SUPPORT",
+      "baseline": "SUPPORT",
+      "nli": "SUPPORT",
+      "gate": "SUPPORT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-13704",
+      "cluster": "3",
+      "gold": "INSUFFICIENT",
+      "baseline": "INSUFFICIENT",
+      "nli": "INSUFFICIENT",
+      "gate": "INSUFFICIENT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-693",
+      "cluster": "2",
+      "gold": "SUPPORT",
+      "baseline": "SUPPORT",
+      "nli": "INSUFFICIENT",
+      "gate": "INSUFFICIENT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-4531",
+      "cluster": "46",
+      "gold": "SUPPORT",
+      "baseline": "CONTRADICT",
+      "nli": "CONTRADICT",
+      "gate": "CONTRADICT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-7440",
+      "cluster": "69",
+      "gold": "SUPPORT",
+      "baseline": "INSUFFICIENT",
+      "nli": "INSUFFICIENT",
+      "gate": "INSUFFICIENT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-12596",
+      "cluster": "3",
+      "gold": "INSUFFICIENT",
+      "baseline": "INSUFFICIENT",
+      "nli": "INSUFFICIENT",
+      "gate": "INSUFFICIENT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-373",
+      "cluster": "1",
+      "gold": "INSUFFICIENT",
+      "baseline": "INSUFFICIENT",
+      "nli": "INSUFFICIENT",
+      "gate": "INSUFFICIENT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-2712",
+      "cluster": "28",
+      "gold": "CONTRADICT",
+      "baseline": "CONTRADICT",
+      "nli": "INSUFFICIENT",
+      "gate": "INSUFFICIENT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-10112",
+      "cluster": "135",
+      "gold": "SUPPORT",
+      "baseline": "SUPPORT",
+      "nli": "SUPPORT",
+      "gate": "SUPPORT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-1136",
+      "cluster": "2",
+      "gold": "SUPPORT",
+      "baseline": "INSUFFICIENT",
+      "nli": "INSUFFICIENT",
+      "gate": "INSUFFICIENT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-11779",
+      "cluster": "20",
+      "gold": "SUPPORT",
+      "baseline": "INSUFFICIENT",
+      "nli": "INSUFFICIENT",
+      "gate": "INSUFFICIENT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-9777",
+      "cluster": "119",
+      "gold": "SUPPORT",
+      "baseline": "SUPPORT",
+      "nli": "CONTRADICT",
+      "gate": "INSUFFICIENT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-6856",
+      "cluster": "67",
+      "gold": "CONTRADICT",
+      "baseline": "INSUFFICIENT",
+      "nli": "INSUFFICIENT",
+      "gate": "INSUFFICIENT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-12116",
+      "cluster": "23",
+      "gold": "CONTRADICT",
+      "baseline": "CONTRADICT",
+      "nli": "CONTRADICT",
+      "gate": "CONTRADICT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-13899",
+      "cluster": "5",
+      "gold": "INSUFFICIENT",
+      "baseline": "INSUFFICIENT",
+      "nli": "INSUFFICIENT",
+      "gate": "INSUFFICIENT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-13577",
+      "cluster": "3",
+      "gold": "INSUFFICIENT",
+      "baseline": "INSUFFICIENT",
+      "nli": "INSUFFICIENT",
+      "gate": "INSUFFICIENT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-5783",
+      "cluster": "55",
+      "gold": "SUPPORT",
+      "baseline": "INSUFFICIENT",
+      "nli": "CONTRADICT",
+      "gate": "INSUFFICIENT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-1420",
+      "cluster": "2",
+      "gold": "SUPPORT",
+      "baseline": "SUPPORT",
+      "nli": "INSUFFICIENT",
+      "gate": "INSUFFICIENT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-2026",
+      "cluster": "10",
+      "gold": "INSUFFICIENT",
+      "baseline": "INSUFFICIENT",
+      "nli": "INSUFFICIENT",
+      "gate": "INSUFFICIENT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-12373",
+      "cluster": "24",
+      "gold": "SUPPORT",
+      "baseline": "SUPPORT",
+      "nli": "SUPPORT",
+      "gate": "SUPPORT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-2821",
+      "cluster": "28",
+      "gold": "INSUFFICIENT",
+      "baseline": "INSUFFICIENT",
+      "nli": "INSUFFICIENT",
+      "gate": "INSUFFICIENT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-12430",
+      "cluster": "24",
+      "gold": "SUPPORT",
+      "baseline": "SUPPORT",
+      "nli": "INSUFFICIENT",
+      "gate": "INSUFFICIENT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-8732",
+      "cluster": "87",
+      "gold": "SUPPORT",
+      "baseline": "SUPPORT",
+      "nli": "INSUFFICIENT",
+      "gate": "INSUFFICIENT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-9727",
+      "cluster": "116",
+      "gold": "SUPPORT",
+      "baseline": "INSUFFICIENT",
+      "nli": "INSUFFICIENT",
+      "gate": "INSUFFICIENT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-11067",
+      "cluster": "18",
+      "gold": "SUPPORT",
+      "baseline": "SUPPORT",
+      "nli": "INSUFFICIENT",
+      "gate": "INSUFFICIENT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-6674",
+      "cluster": "67",
+      "gold": "SUPPORT",
+      "baseline": "SUPPORT",
+      "nli": "SUPPORT",
+      "gate": "SUPPORT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-1165",
+      "cluster": "2",
+      "gold": "INSUFFICIENT",
+      "baseline": "INSUFFICIENT",
+      "nli": "INSUFFICIENT",
+      "gate": "INSUFFICIENT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-9831",
+      "cluster": "120",
+      "gold": "CONTRADICT",
+      "baseline": "INSUFFICIENT",
+      "nli": "INSUFFICIENT",
+      "gate": "INSUFFICIENT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-11625",
+      "cluster": "20",
+      "gold": "INSUFFICIENT",
+      "baseline": "INSUFFICIENT",
+      "nli": "INSUFFICIENT",
+      "gate": "INSUFFICIENT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-13882",
+      "cluster": "5",
+      "gold": "INSUFFICIENT",
+      "baseline": "INSUFFICIENT",
+      "nli": "CONTRADICT",
+      "gate": "INSUFFICIENT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-8511",
+      "cluster": "82",
+      "gold": "SUPPORT",
+      "baseline": "SUPPORT",
+      "nli": "INSUFFICIENT",
+      "gate": "INSUFFICIENT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-4485",
+      "cluster": "45",
+      "gold": "INSUFFICIENT",
+      "baseline": "SUPPORT",
+      "nli": "INSUFFICIENT",
+      "gate": "INSUFFICIENT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-6573",
+      "cluster": "63",
+      "gold": "SUPPORT",
+      "baseline": "SUPPORT",
+      "nli": "INSUFFICIENT",
+      "gate": "INSUFFICIENT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-10805",
+      "cluster": "16",
+      "gold": "SUPPORT",
+      "baseline": "SUPPORT",
+      "nli": "INSUFFICIENT",
+      "gate": "INSUFFICIENT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-7607",
+      "cluster": "69",
+      "gold": "CONTRADICT",
+      "baseline": "CONTRADICT",
+      "nli": "CONTRADICT",
+      "gate": "CONTRADICT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-10851",
+      "cluster": "16",
+      "gold": "CONTRADICT",
+      "baseline": "INSUFFICIENT",
+      "nli": "CONTRADICT",
+      "gate": "INSUFFICIENT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-6364",
+      "cluster": "63",
+      "gold": "SUPPORT",
+      "baseline": "SUPPORT",
+      "nli": "INSUFFICIENT",
+      "gate": "INSUFFICIENT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-7068",
+      "cluster": "67",
+      "gold": "SUPPORT",
+      "baseline": "INSUFFICIENT",
+      "nli": "INSUFFICIENT",
+      "gate": "INSUFFICIENT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-8793",
+      "cluster": "90",
+      "gold": "SUPPORT",
+      "baseline": "SUPPORT",
+      "nli": "INSUFFICIENT",
+      "gate": "INSUFFICIENT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-2972",
+      "cluster": "28",
+      "gold": "CONTRADICT",
+      "baseline": "CONTRADICT",
+      "nli": "CONTRADICT",
+      "gate": "CONTRADICT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-2623",
+      "cluster": "26",
+      "gold": "CONTRADICT",
+      "baseline": "CONTRADICT",
+      "nli": "CONTRADICT",
+      "gate": "CONTRADICT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-4381",
+      "cluster": "44",
+      "gold": "SUPPORT",
+      "baseline": "SUPPORT",
+      "nli": "INSUFFICIENT",
+      "gate": "INSUFFICIENT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-5159",
+      "cluster": "51",
+      "gold": "SUPPORT",
+      "baseline": "SUPPORT",
+      "nli": "SUPPORT",
+      "gate": "SUPPORT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-2543",
+      "cluster": "26",
+      "gold": "INSUFFICIENT",
+      "baseline": "INSUFFICIENT",
+      "nli": "INSUFFICIENT",
+      "gate": "INSUFFICIENT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-6207",
+      "cluster": "58",
+      "gold": "INSUFFICIENT",
+      "baseline": "INSUFFICIENT",
+      "nli": "INSUFFICIENT",
+      "gate": "INSUFFICIENT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-7279",
+      "cluster": "69",
+      "gold": "SUPPORT",
+      "baseline": "INSUFFICIENT",
+      "nli": "INSUFFICIENT",
+      "gate": "INSUFFICIENT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-8281",
+      "cluster": "82",
+      "gold": "SUPPORT",
+      "baseline": "SUPPORT",
+      "nli": "SUPPORT",
+      "gate": "SUPPORT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-544",
+      "cluster": "1",
+      "gold": "INSUFFICIENT",
+      "baseline": "INSUFFICIENT",
+      "nli": "INSUFFICIENT",
+      "gate": "INSUFFICIENT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-955",
+      "cluster": "2",
+      "gold": "INSUFFICIENT",
+      "baseline": "INSUFFICIENT",
+      "nli": "INSUFFICIENT",
+      "gate": "INSUFFICIENT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-14116",
+      "cluster": "5",
+      "gold": "INSUFFICIENT",
+      "baseline": "INSUFFICIENT",
+      "nli": "INSUFFICIENT",
+      "gate": "INSUFFICIENT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-5125",
+      "cluster": "51",
+      "gold": "SUPPORT",
+      "baseline": "SUPPORT",
+      "nli": "SUPPORT",
+      "gate": "SUPPORT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-2225",
+      "cluster": "10",
+      "gold": "INSUFFICIENT",
+      "baseline": "INSUFFICIENT",
+      "nli": "INSUFFICIENT",
+      "gate": "INSUFFICIENT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-5344",
+      "cluster": "52",
+      "gold": "SUPPORT",
+      "baseline": "INSUFFICIENT",
+      "nli": "INSUFFICIENT",
+      "gate": "INSUFFICIENT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-6488",
+      "cluster": "63",
+      "gold": "CONTRADICT",
+      "baseline": "CONTRADICT",
+      "nli": "INSUFFICIENT",
+      "gate": "INSUFFICIENT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-3481",
+      "cluster": "42",
+      "gold": "SUPPORT",
+      "baseline": "INSUFFICIENT",
+      "nli": "INSUFFICIENT",
+      "gate": "INSUFFICIENT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-427",
+      "cluster": "1",
+      "gold": "CONTRADICT",
+      "baseline": "INSUFFICIENT",
+      "nli": "CONTRADICT",
+      "gate": "INSUFFICIENT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-1947",
+      "cluster": "10",
+      "gold": "CONTRADICT",
+      "baseline": "CONTRADICT",
+      "nli": "INSUFFICIENT",
+      "gate": "INSUFFICIENT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-7584",
+      "cluster": "69",
+      "gold": "CONTRADICT",
+      "baseline": "INSUFFICIENT",
+      "nli": "CONTRADICT",
+      "gate": "INSUFFICIENT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-1298",
+      "cluster": "2",
+      "gold": "INSUFFICIENT",
+      "baseline": "INSUFFICIENT",
+      "nli": "INSUFFICIENT",
+      "gate": "INSUFFICIENT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-12176",
+      "cluster": "23",
+      "gold": "INSUFFICIENT",
+      "baseline": "CONTRADICT",
+      "nli": "INSUFFICIENT",
+      "gate": "INSUFFICIENT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-12262",
+      "cluster": "24",
+      "gold": "CONTRADICT",
+      "baseline": "INSUFFICIENT",
+      "nli": "INSUFFICIENT",
+      "gate": "INSUFFICIENT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-8040",
+      "cluster": "82",
+      "gold": "INSUFFICIENT",
+      "baseline": "SUPPORT",
+      "nli": "INSUFFICIENT",
+      "gate": "INSUFFICIENT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-13122",
+      "cluster": "3",
+      "gold": "INSUFFICIENT",
+      "baseline": "INSUFFICIENT",
+      "nli": "INSUFFICIENT",
+      "gate": "INSUFFICIENT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-7203",
+      "cluster": "69",
+      "gold": "CONTRADICT",
+      "baseline": "INSUFFICIENT",
+      "nli": "CONTRADICT",
+      "gate": "INSUFFICIENT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-6895",
+      "cluster": "67",
+      "gold": "CONTRADICT",
+      "baseline": "INSUFFICIENT",
+      "nli": "INSUFFICIENT",
+      "gate": "INSUFFICIENT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-1382",
+      "cluster": "2",
+      "gold": "SUPPORT",
+      "baseline": "SUPPORT",
+      "nli": "INSUFFICIENT",
+      "gate": "INSUFFICIENT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-5179",
+      "cluster": "52",
+      "gold": "CONTRADICT",
+      "baseline": "SUPPORT",
+      "nli": "INSUFFICIENT",
+      "gate": "INSUFFICIENT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-5988",
+      "cluster": "56",
+      "gold": "CONTRADICT",
+      "baseline": "CONTRADICT",
+      "nli": "INSUFFICIENT",
+      "gate": "INSUFFICIENT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-8692",
+      "cluster": "87",
+      "gold": "INSUFFICIENT",
+      "baseline": "INSUFFICIENT",
+      "nli": "INSUFFICIENT",
+      "gate": "INSUFFICIENT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-12054",
+      "cluster": "22",
+      "gold": "CONTRADICT",
+      "baseline": "INSUFFICIENT",
+      "nli": "INSUFFICIENT",
+      "gate": "INSUFFICIENT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-8537",
+      "cluster": "82",
+      "gold": "SUPPORT",
+      "baseline": "SUPPORT",
+      "nli": "INSUFFICIENT",
+      "gate": "INSUFFICIENT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-6354",
+      "cluster": "63",
+      "gold": "INSUFFICIENT",
+      "baseline": "INSUFFICIENT",
+      "nli": "INSUFFICIENT",
+      "gate": "INSUFFICIENT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-4908",
+      "cluster": "51",
+      "gold": "SUPPORT",
+      "baseline": "INSUFFICIENT",
+      "nli": "INSUFFICIENT",
+      "gate": "INSUFFICIENT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-728",
+      "cluster": "2",
+      "gold": "SUPPORT",
+      "baseline": "INSUFFICIENT",
+      "nli": "INSUFFICIENT",
+      "gate": "INSUFFICIENT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-8167",
+      "cluster": "82",
+      "gold": "SUPPORT",
+      "baseline": "SUPPORT",
+      "nli": "CONTRADICT",
+      "gate": "INSUFFICIENT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-11468",
+      "cluster": "19",
+      "gold": "SUPPORT",
+      "baseline": "INSUFFICIENT",
+      "nli": "INSUFFICIENT",
+      "gate": "INSUFFICIENT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-6161",
+      "cluster": "58",
+      "gold": "INSUFFICIENT",
+      "baseline": "SUPPORT",
+      "nli": "INSUFFICIENT",
+      "gate": "INSUFFICIENT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-10772",
+      "cluster": "16",
+      "gold": "SUPPORT",
+      "baseline": "SUPPORT",
+      "nli": "INSUFFICIENT",
+      "gate": "INSUFFICIENT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-11025",
+      "cluster": "18",
+      "gold": "INSUFFICIENT",
+      "baseline": "INSUFFICIENT",
+      "nli": "INSUFFICIENT",
+      "gate": "INSUFFICIENT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-12459",
+      "cluster": "3",
+      "gold": "INSUFFICIENT",
+      "baseline": "SUPPORT",
+      "nli": "INSUFFICIENT",
+      "gate": "INSUFFICIENT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-7705",
+      "cluster": "73",
+      "gold": "CONTRADICT",
+      "baseline": "SUPPORT",
+      "nli": "INSUFFICIENT",
+      "gate": "INSUFFICIENT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-1653",
+      "cluster": "4",
+      "gold": "INSUFFICIENT",
+      "baseline": "SUPPORT",
+      "nli": "INSUFFICIENT",
+      "gate": "INSUFFICIENT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-3575",
+      "cluster": "42",
+      "gold": "SUPPORT",
+      "baseline": "SUPPORT",
+      "nli": "SUPPORT",
+      "gate": "SUPPORT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-337",
+      "cluster": "1",
+      "gold": "INSUFFICIENT",
+      "baseline": "INSUFFICIENT",
+      "nli": "INSUFFICIENT",
+      "gate": "INSUFFICIENT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-3693",
+      "cluster": "42",
+      "gold": "SUPPORT",
+      "baseline": "SUPPORT",
+      "nli": "INSUFFICIENT",
+      "gate": "INSUFFICIENT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-11897",
+      "cluster": "21",
+      "gold": "CONTRADICT",
+      "baseline": "CONTRADICT",
+      "nli": "INSUFFICIENT",
+      "gate": "INSUFFICIENT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-12225",
+      "cluster": "24",
+      "gold": "INSUFFICIENT",
+      "baseline": "INSUFFICIENT",
+      "nli": "INSUFFICIENT",
+      "gate": "INSUFFICIENT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-7316",
+      "cluster": "69",
+      "gold": "SUPPORT",
+      "baseline": "INSUFFICIENT",
+      "nli": "INSUFFICIENT",
+      "gate": "INSUFFICIENT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-9938",
+      "cluster": "125",
+      "gold": "CONTRADICT",
+      "baseline": "INSUFFICIENT",
+      "nli": "INSUFFICIENT",
+      "gate": "INSUFFICIENT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-9068",
+      "cluster": "95",
+      "gold": "SUPPORT",
+      "baseline": "SUPPORT",
+      "nli": "SUPPORT",
+      "gate": "SUPPORT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-7176",
+      "cluster": "69",
+      "gold": "SUPPORT",
+      "baseline": "CONTRADICT",
+      "nli": "SUPPORT",
+      "gate": "INSUFFICIENT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-3870",
+      "cluster": "42",
+      "gold": "SUPPORT",
+      "baseline": "INSUFFICIENT",
+      "nli": "INSUFFICIENT",
+      "gate": "INSUFFICIENT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-10199",
+      "cluster": "142",
+      "gold": "INSUFFICIENT",
+      "baseline": "CONTRADICT",
+      "nli": "INSUFFICIENT",
+      "gate": "INSUFFICIENT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-9293",
+      "cluster": "103",
+      "gold": "SUPPORT",
+      "baseline": "SUPPORT",
+      "nli": "INSUFFICIENT",
+      "gate": "INSUFFICIENT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-6303",
+      "cluster": "60",
+      "gold": "SUPPORT",
+      "baseline": "INSUFFICIENT",
+      "nli": "INSUFFICIENT",
+      "gate": "INSUFFICIENT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-1513",
+      "cluster": "4",
+      "gold": "SUPPORT",
+      "baseline": "INSUFFICIENT",
+      "nli": "INSUFFICIENT",
+      "gate": "INSUFFICIENT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-8123",
+      "cluster": "82",
+      "gold": "CONTRADICT",
+      "baseline": "SUPPORT",
+      "nli": "INSUFFICIENT",
+      "gate": "INSUFFICIENT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-6277",
+      "cluster": "60",
+      "gold": "INSUFFICIENT",
+      "baseline": "INSUFFICIENT",
+      "nli": "INSUFFICIENT",
+      "gate": "INSUFFICIENT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-2685",
+      "cluster": "27",
+      "gold": "INSUFFICIENT",
+      "baseline": "SUPPORT",
+      "nli": "INSUFFICIENT",
+      "gate": "INSUFFICIENT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-10365",
+      "cluster": "16",
+      "gold": "INSUFFICIENT",
+      "baseline": "INSUFFICIENT",
+      "nli": "INSUFFICIENT",
+      "gate": "INSUFFICIENT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-5461",
+      "cluster": "53",
+      "gold": "SUPPORT",
+      "baseline": "SUPPORT",
+      "nli": "SUPPORT",
+      "gate": "SUPPORT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-6633",
+      "cluster": "67",
+      "gold": "CONTRADICT",
+      "baseline": "INSUFFICIENT",
+      "nli": "INSUFFICIENT",
+      "gate": "INSUFFICIENT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-1854",
+      "cluster": "10",
+      "gold": "SUPPORT",
+      "baseline": "INSUFFICIENT",
+      "nli": "INSUFFICIENT",
+      "gate": "INSUFFICIENT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-11259",
+      "cluster": "18",
+      "gold": "SUPPORT",
+      "baseline": "INSUFFICIENT",
+      "nli": "INSUFFICIENT",
+      "gate": "INSUFFICIENT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-12862",
+      "cluster": "3",
+      "gold": "INSUFFICIENT",
+      "baseline": "INSUFFICIENT",
+      "nli": "INSUFFICIENT",
+      "gate": "INSUFFICIENT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-5295",
+      "cluster": "52",
+      "gold": "CONTRADICT",
+      "baseline": "INSUFFICIENT",
+      "nli": "INSUFFICIENT",
+      "gate": "INSUFFICIENT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-11731",
+      "cluster": "20",
+      "gold": "INSUFFICIENT",
+      "baseline": "INSUFFICIENT",
+      "nli": "INSUFFICIENT",
+      "gate": "INSUFFICIENT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-5031",
+      "cluster": "51",
+      "gold": "CONTRADICT",
+      "baseline": "INSUFFICIENT",
+      "nli": "INSUFFICIENT",
+      "gate": "INSUFFICIENT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-9373",
+      "cluster": "107",
+      "gold": "CONTRADICT",
+      "baseline": "INSUFFICIENT",
+      "nli": "INSUFFICIENT",
+      "gate": "INSUFFICIENT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-9129",
+      "cluster": "95",
+      "gold": "SUPPORT",
+      "baseline": "INSUFFICIENT",
+      "nli": "INSUFFICIENT",
+      "gate": "INSUFFICIENT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-7831",
+      "cluster": "75",
+      "gold": "INSUFFICIENT",
+      "baseline": "INSUFFICIENT",
+      "nli": "INSUFFICIENT",
+      "gate": "INSUFFICIENT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-14326",
+      "cluster": "6",
+      "gold": "INSUFFICIENT",
+      "baseline": "INSUFFICIENT",
+      "nli": "INSUFFICIENT",
+      "gate": "INSUFFICIENT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-9743",
+      "cluster": "117",
+      "gold": "SUPPORT",
+      "baseline": "INSUFFICIENT",
+      "nli": "SUPPORT",
+      "gate": "INSUFFICIENT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-7038",
+      "cluster": "67",
+      "gold": "CONTRADICT",
+      "baseline": "INSUFFICIENT",
+      "nli": "INSUFFICIENT",
+      "gate": "INSUFFICIENT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-2103",
+      "cluster": "10",
+      "gold": "SUPPORT",
+      "baseline": "SUPPORT",
+      "nli": "INSUFFICIENT",
+      "gate": "INSUFFICIENT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-6516",
+      "cluster": "63",
+      "gold": "CONTRADICT",
+      "baseline": "INSUFFICIENT",
+      "nli": "INSUFFICIENT",
+      "gate": "INSUFFICIENT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-1823",
+      "cluster": "10",
+      "gold": "SUPPORT",
+      "baseline": "SUPPORT",
+      "nli": "INSUFFICIENT",
+      "gate": "INSUFFICIENT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-7647",
+      "cluster": "69",
+      "gold": "INSUFFICIENT",
+      "baseline": "INSUFFICIENT",
+      "nli": "INSUFFICIENT",
+      "gate": "INSUFFICIENT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-6308",
+      "cluster": "60",
+      "gold": "SUPPORT",
+      "baseline": "INSUFFICIENT",
+      "nli": "INSUFFICIENT",
+      "gate": "INSUFFICIENT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-4062",
+      "cluster": "42",
+      "gold": "CONTRADICT",
+      "baseline": "INSUFFICIENT",
+      "nli": "INSUFFICIENT",
+      "gate": "INSUFFICIENT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-11900",
+      "cluster": "21",
+      "gold": "INSUFFICIENT",
+      "baseline": "INSUFFICIENT",
+      "nli": "INSUFFICIENT",
+      "gate": "INSUFFICIENT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-9738",
+      "cluster": "117",
+      "gold": "INSUFFICIENT",
+      "baseline": "SUPPORT",
+      "nli": "INSUFFICIENT",
+      "gate": "INSUFFICIENT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-3065",
+      "cluster": "28",
+      "gold": "SUPPORT",
+      "baseline": "CONTRADICT",
+      "nli": "SUPPORT",
+      "gate": "INSUFFICIENT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-8975",
+      "cluster": "93",
+      "gold": "INSUFFICIENT",
+      "baseline": "INSUFFICIENT",
+      "nli": "INSUFFICIENT",
+      "gate": "INSUFFICIENT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-8331",
+      "cluster": "82",
+      "gold": "CONTRADICT",
+      "baseline": "INSUFFICIENT",
+      "nli": "INSUFFICIENT",
+      "gate": "INSUFFICIENT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-8722",
+      "cluster": "87",
+      "gold": "SUPPORT",
+      "baseline": "SUPPORT",
+      "nli": "INSUFFICIENT",
+      "gate": "INSUFFICIENT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-4374",
+      "cluster": "44",
+      "gold": "SUPPORT",
+      "baseline": "SUPPORT",
+      "nli": "INSUFFICIENT",
+      "gate": "INSUFFICIENT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-8740",
+      "cluster": "90",
+      "gold": "INSUFFICIENT",
+      "baseline": "INSUFFICIENT",
+      "nli": "CONTRADICT",
+      "gate": "INSUFFICIENT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-4410",
+      "cluster": "44",
+      "gold": "INSUFFICIENT",
+      "baseline": "SUPPORT",
+      "nli": "INSUFFICIENT",
+      "gate": "INSUFFICIENT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-12761",
+      "cluster": "3",
+      "gold": "INSUFFICIENT",
+      "baseline": "INSUFFICIENT",
+      "nli": "INSUFFICIENT",
+      "gate": "INSUFFICIENT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-7879",
+      "cluster": "75",
+      "gold": "INSUFFICIENT",
+      "baseline": "INSUFFICIENT",
+      "nli": "INSUFFICIENT",
+      "gate": "INSUFFICIENT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-5799",
+      "cluster": "55",
+      "gold": "INSUFFICIENT",
+      "baseline": "INSUFFICIENT",
+      "nli": "CONTRADICT",
+      "gate": "INSUFFICIENT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-5481",
+      "cluster": "53",
+      "gold": "SUPPORT",
+      "baseline": "INSUFFICIENT",
+      "nli": "INSUFFICIENT",
+      "gate": "INSUFFICIENT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-7957",
+      "cluster": "80",
+      "gold": "CONTRADICT",
+      "baseline": "INSUFFICIENT",
+      "nli": "SUPPORT",
+      "gate": "INSUFFICIENT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-12297",
+      "cluster": "24",
+      "gold": "CONTRADICT",
+      "baseline": "CONTRADICT",
+      "nli": "CONTRADICT",
+      "gate": "CONTRADICT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-10304",
+      "cluster": "154",
+      "gold": "INSUFFICIENT",
+      "baseline": "CONTRADICT",
+      "nli": "INSUFFICIENT",
+      "gate": "INSUFFICIENT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-8581",
+      "cluster": "82",
+      "gold": "INSUFFICIENT",
+      "baseline": "INSUFFICIENT",
+      "nli": "INSUFFICIENT",
+      "gate": "INSUFFICIENT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-10093",
+      "cluster": "135",
+      "gold": "INSUFFICIENT",
+      "baseline": "INSUFFICIENT",
+      "nli": "INSUFFICIENT",
+      "gate": "INSUFFICIENT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-6381",
+      "cluster": "63",
+      "gold": "INSUFFICIENT",
+      "baseline": "INSUFFICIENT",
+      "nli": "INSUFFICIENT",
+      "gate": "INSUFFICIENT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-3131",
+      "cluster": "30",
+      "gold": "CONTRADICT",
+      "baseline": "INSUFFICIENT",
+      "nli": "INSUFFICIENT",
+      "gate": "INSUFFICIENT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-6228",
+      "cluster": "60",
+      "gold": "SUPPORT",
+      "baseline": "INSUFFICIENT",
+      "nli": "INSUFFICIENT",
+      "gate": "INSUFFICIENT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-1625",
+      "cluster": "4",
+      "gold": "INSUFFICIENT",
+      "baseline": "INSUFFICIENT",
+      "nli": "INSUFFICIENT",
+      "gate": "INSUFFICIENT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-5402",
+      "cluster": "53",
+      "gold": "SUPPORT",
+      "baseline": "SUPPORT",
+      "nli": "INSUFFICIENT",
+      "gate": "INSUFFICIENT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-7049",
+      "cluster": "67",
+      "gold": "CONTRADICT",
+      "baseline": "INSUFFICIENT",
+      "nli": "INSUFFICIENT",
+      "gate": "INSUFFICIENT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-5286",
+      "cluster": "52",
+      "gold": "CONTRADICT",
+      "baseline": "INSUFFICIENT",
+      "nli": "INSUFFICIENT",
+      "gate": "INSUFFICIENT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-4834",
+      "cluster": "51",
+      "gold": "INSUFFICIENT",
+      "baseline": "INSUFFICIENT",
+      "nli": "INSUFFICIENT",
+      "gate": "INSUFFICIENT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-7563",
+      "cluster": "69",
+      "gold": "SUPPORT",
+      "baseline": "SUPPORT",
+      "nli": "INSUFFICIENT",
+      "gate": "INSUFFICIENT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-11343",
+      "cluster": "19",
+      "gold": "INSUFFICIENT",
+      "baseline": "INSUFFICIENT",
+      "nli": "INSUFFICIENT",
+      "gate": "INSUFFICIENT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-11572",
+      "cluster": "20",
+      "gold": "SUPPORT",
+      "baseline": "SUPPORT",
+      "nli": "SUPPORT",
+      "gate": "SUPPORT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-4542",
+      "cluster": "47",
+      "gold": "INSUFFICIENT",
+      "baseline": "CONTRADICT",
+      "nli": "INSUFFICIENT",
+      "gate": "INSUFFICIENT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-11752",
+      "cluster": "20",
+      "gold": "INSUFFICIENT",
+      "baseline": "INSUFFICIENT",
+      "nli": "CONTRADICT",
+      "gate": "INSUFFICIENT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-4506",
+      "cluster": "46",
+      "gold": "CONTRADICT",
+      "baseline": "INSUFFICIENT",
+      "nli": "INSUFFICIENT",
+      "gate": "INSUFFICIENT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-8404",
+      "cluster": "82",
+      "gold": "SUPPORT",
+      "baseline": "SUPPORT",
+      "nli": "INSUFFICIENT",
+      "gate": "INSUFFICIENT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-501",
+      "cluster": "1",
+      "gold": "INSUFFICIENT",
+      "baseline": "INSUFFICIENT",
+      "nli": "INSUFFICIENT",
+      "gate": "INSUFFICIENT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-2367",
+      "cluster": "10",
+      "gold": "INSUFFICIENT",
+      "baseline": "INSUFFICIENT",
+      "nli": "INSUFFICIENT",
+      "gate": "INSUFFICIENT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-6979",
+      "cluster": "67",
+      "gold": "INSUFFICIENT",
+      "baseline": "INSUFFICIENT",
+      "nli": "INSUFFICIENT",
+      "gate": "INSUFFICIENT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-9212",
+      "cluster": "97",
+      "gold": "SUPPORT",
+      "baseline": "SUPPORT",
+      "nli": "SUPPORT",
+      "gate": "SUPPORT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-11546",
+      "cluster": "19",
+      "gold": "INSUFFICIENT",
+      "baseline": "SUPPORT",
+      "nli": "INSUFFICIENT",
+      "gate": "INSUFFICIENT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-6540",
+      "cluster": "63",
+      "gold": "CONTRADICT",
+      "baseline": "INSUFFICIENT",
+      "nli": "INSUFFICIENT",
+      "gate": "INSUFFICIENT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-6261",
+      "cluster": "60",
+      "gold": "CONTRADICT",
+      "baseline": "INSUFFICIENT",
+      "nli": "INSUFFICIENT",
+      "gate": "INSUFFICIENT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-1552",
+      "cluster": "4",
+      "gold": "INSUFFICIENT",
+      "baseline": "INSUFFICIENT",
+      "nli": "INSUFFICIENT",
+      "gate": "INSUFFICIENT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-4006",
+      "cluster": "42",
+      "gold": "CONTRADICT",
+      "baseline": "INSUFFICIENT",
+      "nli": "INSUFFICIENT",
+      "gate": "INSUFFICIENT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-7904",
+      "cluster": "75",
+      "gold": "SUPPORT",
+      "baseline": "INSUFFICIENT",
+      "nli": "INSUFFICIENT",
+      "gate": "INSUFFICIENT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-9746",
+      "cluster": "117",
+      "gold": "SUPPORT",
+      "baseline": "SUPPORT",
+      "nli": "SUPPORT",
+      "gate": "SUPPORT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-8876",
+      "cluster": "92",
+      "gold": "INSUFFICIENT",
+      "baseline": "INSUFFICIENT",
+      "nli": "INSUFFICIENT",
+      "gate": "INSUFFICIENT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-7507",
+      "cluster": "69",
+      "gold": "CONTRADICT",
+      "baseline": "INSUFFICIENT",
+      "nli": "INSUFFICIENT",
+      "gate": "INSUFFICIENT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-9303",
+      "cluster": "103",
+      "gold": "INSUFFICIENT",
+      "baseline": "SUPPORT",
+      "nli": "INSUFFICIENT",
+      "gate": "INSUFFICIENT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-8026",
+      "cluster": "80",
+      "gold": "CONTRADICT",
+      "baseline": "INSUFFICIENT",
+      "nli": "INSUFFICIENT",
+      "gate": "INSUFFICIENT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-1590",
+      "cluster": "4",
+      "gold": "CONTRADICT",
+      "baseline": "INSUFFICIENT",
+      "nli": "INSUFFICIENT",
+      "gate": "INSUFFICIENT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-8358",
+      "cluster": "82",
+      "gold": "INSUFFICIENT",
+      "baseline": "CONTRADICT",
+      "nli": "INSUFFICIENT",
+      "gate": "INSUFFICIENT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-4796",
+      "cluster": "51",
+      "gold": "INSUFFICIENT",
+      "baseline": "INSUFFICIENT",
+      "nli": "INSUFFICIENT",
+      "gate": "INSUFFICIENT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-7724",
+      "cluster": "73",
+      "gold": "CONTRADICT",
+      "baseline": "INSUFFICIENT",
+      "nli": "CONTRADICT",
+      "gate": "INSUFFICIENT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-6829",
+      "cluster": "67",
+      "gold": "CONTRADICT",
+      "baseline": "INSUFFICIENT",
+      "nli": "INSUFFICIENT",
+      "gate": "INSUFFICIENT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-11823",
+      "cluster": "21",
+      "gold": "INSUFFICIENT",
+      "baseline": "INSUFFICIENT",
+      "nli": "INSUFFICIENT",
+      "gate": "INSUFFICIENT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-11810",
+      "cluster": "21",
+      "gold": "SUPPORT",
+      "baseline": "SUPPORT",
+      "nli": "INSUFFICIENT",
+      "gate": "INSUFFICIENT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-6746",
+      "cluster": "67",
+      "gold": "SUPPORT",
+      "baseline": "INSUFFICIENT",
+      "nli": "INSUFFICIENT",
+      "gate": "INSUFFICIENT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-6394",
+      "cluster": "63",
+      "gold": "INSUFFICIENT",
+      "baseline": "INSUFFICIENT",
+      "nli": "INSUFFICIENT",
+      "gate": "INSUFFICIENT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-13503",
+      "cluster": "3",
+      "gold": "INSUFFICIENT",
+      "baseline": "INSUFFICIENT",
+      "nli": "INSUFFICIENT",
+      "gate": "INSUFFICIENT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-12322",
+      "cluster": "24",
+      "gold": "SUPPORT",
+      "baseline": "SUPPORT",
+      "nli": "INSUFFICIENT",
+      "gate": "INSUFFICIENT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-2484",
+      "cluster": "26",
+      "gold": "INSUFFICIENT",
+      "baseline": "INSUFFICIENT",
+      "nli": "INSUFFICIENT",
+      "gate": "INSUFFICIENT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-8422",
+      "cluster": "82",
+      "gold": "SUPPORT",
+      "baseline": "SUPPORT",
+      "nli": "INSUFFICIENT",
+      "gate": "INSUFFICIENT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-9216",
+      "cluster": "97",
+      "gold": "INSUFFICIENT",
+      "baseline": "INSUFFICIENT",
+      "nli": "CONTRADICT",
+      "gate": "INSUFFICIENT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-3964",
+      "cluster": "42",
+      "gold": "SUPPORT",
+      "baseline": "INSUFFICIENT",
+      "nli": "INSUFFICIENT",
+      "gate": "INSUFFICIENT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-11872",
+      "cluster": "21",
+      "gold": "INSUFFICIENT",
+      "baseline": "CONTRADICT",
+      "nli": "INSUFFICIENT",
+      "gate": "INSUFFICIENT",
+      "generator_valid": true,
+      "nli_overlength": false
+    },
+    {
+      "case_id": "E057-5855",
+      "cluster": "55",
+      "gold": "SUPPORT",
+      "baseline": "CONTRADICT",
+      "nli": "INSUFFICIENT",
+      "gate": "INSUFFICIENT",
+      "generator_valid": true,
+      "nli_overlength": false
+    }
+  ],
+  "resources": {
+    "generator_calls": 204,
+    "nli_forward_passes": 204,
+    "generator_seconds": 114.81383804162033,
+    "nli_seconds": 27.731877910206094,
+    "generator_input_tokens": 49368,
+    "generator_output_tokens": 4776,
+    "nli_input_tokens": 14015,
+    "peak_MLX_process_memory_GB": 4.707870868
+  },
+  "overlength_nli_cases": [],
+  "limitations": "Selected HealthVer test subset; supplied evidence only; no retrieval or source truth test; not a general hallucination-rate measurement. Test data now spent.",
+  "raw_sha256": {
+    "results/raw/exp057/generator.jsonl": "43d15c69695d64678c260e8f78f1feb8bf2d6a191f1026ac17d2f952faa32f6d",
+    "results/raw/exp057/generator_attempts.jsonl": "2ace09e8af4ff912718eee007fdc6aa366863b0841ca15963260b74728feba23",
+    "results/raw/exp057/manifest.json": "d7af3281202309d831439a42884aea9d22b6dee2be6672bd0e343367d191cb77",
+    "results/raw/exp057/nli.jsonl": "732b8f002280a5d6a557acf4a9dcad9bb687cee1fd90db8e32189ff78a042c91",
+    "results/raw/exp057/nli_attempts.jsonl": "0c53919728ad278ec4c9ff3be827a0e922e515ecc0c6293f376b6a7b356978b4",
+    "results/raw/exp057/runtime.json": "633e8c89d92542057a743c46a319001b4bf72c2d58fb1442682a005d13f87938"
+  }
+}

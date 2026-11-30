@@ -1828,3 +1828,60 @@ and EXP-046 remains NOT_PASS. Report: `docs/exp056_results.md`; raw:
 `results/figures/exp056_context_tradeoff.png`. Next evaluation must use a
 frozen candidate and new predeclared data, including an explicit policy for
 overlength sources.
+
+## EXP-057 — Frozen external HealthVer agreement-gate transfer (2026-11-30)
+
+Objective: test the complete-evidence independent-NLI agreement policy on
+previously unused natural claims after the train-only context diagnosis.
+The author requested verification until a result permits moving forward;
+the bounded local budget and stopping rule were explained before execution.
+Protocol, code, data and preflight were committed at `f7bc858`, tag
+`exp057-healthver-freeze-2026-11-30`, before inference. No model, threshold
+or prompt changes followed the observed result.
+
+HealthVer official test was pinned to authors' repository revision
+`b5feab16b849e78164ef30ea4f41972ebebc42c8`, with CC BY 4.0 attribution and
+source hashes. Label-blind SHA-256 ordering and greedy exact-content
+de-duplication selected 204 claim/evidence pairs across 55 question clusters
+from 1,823 source rows. No exact overlap with prior SciFact fixtures was
+found. This is a selected external subset, not the complete benchmark.
+The prompt explicitly adapts SciFact sentence index 0 to denote the entire
+HealthVer evidence passage. Mistral and NLI revisions, generation settings,
+CPU precision and agreement policy match the frozen protocol. All passages
+fit within 512 paired NLI tokens; none was truncated or dropped.
+
+All 204 constrained Mistral calls and 204 separate NLI passes completed.
+Baseline: 56 correct decisive, 25 incorrect decisive, 123 INSUFFICIENT.
+Agreement gate: 20 correct decisive, one incorrect decisive, 183
+INSUFFICIENT. Thus it blocked 24/25 wrong verdicts but retained only 20/56
+correct ones (35.71%), failing the prospectively retained 80% threshold.
+Three-way label agreement fell from 114/204 to 94/204. Utility (+1 correct
+decisive, -1 wrong decisive, 0 abstention) changed by -12/204 = -0.05882;
+the paired question-cluster bootstrap 95% interval was [-0.13171, +0.01734]
+over 10,000 resamples, seed 57019. The screen is **NOT_PASS** based on
+retention; the interval does not establish a population utility decrease.
+
+Standalone NLI, a prespecified diagnostic, produced 30 correct decisive,
+13 incorrect decisive and 161 INSUFFICIENT verdicts (98/204 label matches).
+Post-result ledger diagnosis: of 36 correct baseline decisions lost by the
+gate, 34 were NLI-neutral and two were NLI-CONTRADICT. Complete context and
+model independence therefore did not resolve over-abstention in this
+transfer. Domain/training or annotation mismatch is a hypothesis, not an
+isolated causal finding. Zero JSON errors separate syntax reliability from
+semantic usefulness. Source truth and general hallucination reduction remain
+unestablished; this does not replace historical S0–S4 comparisons.
+
+Summed generator/NLI call times were 114.814/27.732 seconds; total model
+phases took 144.743 seconds including loads. All raw hashes and frozen-source
+replay passed. Ten targeted non-inference tests passed, including selection
+independence, over-abstention rejection, replay and corrupted-score rejection.
+Report: `docs/exp057_results.md`; raw: `results/raw/exp057/`; processed:
+`results/processed/exp057_summary.json`; PNG/PDF figure:
+`results/figures/exp057_healthver_transfer.*`.
+
+Decision: end this candidate's present validation cycle and document the
+measured error/coverage tradeoff. HealthVer test is now spent, as is SciFact
+dev. Proceed to manuscript/demonstrator reporting with explicit limitations;
+do not tune on this test until the screen passes. A different method requires
+separate development and genuinely fresh evaluation. The approved thesis
+direction and title are not changed by this experiment.

@@ -10,6 +10,18 @@ their upstream CC BY-NC-SA 4.0 license; see [third-party materials](THIRD_PARTY.
 and [dataset provenance](docs/dataset_manifest.md).
 
 **Latest research update (2026-11-30):**
+[EXP-057](docs/exp057_results.md) completed a prospectively frozen external
+HealthVer transfer check on 204 unique claim/evidence pairs across 55
+question clusters. The independent complete-evidence NLI agreement gate
+blocked 24/25 incorrect decisive Mistral verdicts but retained only 20/56
+correct ones (35.7%, below the frozen 80% target). Its screen is **NOT_PASS**;
+paired mean utility changed by -0.0588, with a 95% question-cluster bootstrap
+interval [-0.1317, +0.0173]. All 408 calls and raw replay completed. See the
+[counts and uncertainty figure](results/figures/exp057_healthver_transfer.png).
+This ends the current candidate's validation cycle; HealthVer test is spent
+evaluation data. Lower observed released-answer error accompanies severe
+coverage loss and does not establish general hallucination reduction.
+
 [EXP-056](docs/exp056_results.md) completed a controlled, train-only NLI
 context study. On 20 matched primary cases, complete-abstract verification
 retained 8/11 correct Mistral verdicts versus 2/11 for sentence-only

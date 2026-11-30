@@ -1,10 +1,23 @@
 # Supervisor Action Tracker
 
-**Updated:** 2026-11-26. This tracks the P0 items in Róbert Lakatos's
+**Updated:** 2026-11-30. This tracks the P0 items in Róbert Lakatos's
 improvement plan against the actual repository and current supervisor draft.
 "Done" means the specified artifact or analysis exists and was locally
 checked; it does not mean the TDK paper is ready to submit. P1 and P2 remain
 separate research scope.
+
+**New evidence, EXP-051–057:** finite-choice schema-constrained generation is
+implemented and measured for the compact evidence task. A separate pinned
+DeBERTa verifier is implemented and evaluated in EXP-055/056 and the frozen
+external EXP-057 HealthVer study. Thus the distinct-verifier row below is now
+Partial, not Open: the component exists, while historical S3 integration and
+manuscript reporting still need updating. EXP-057 retained 20/56 correct
+decisive Mistral verdicts and blocked 24/25 wrong ones; its predefined screen
+is NOT_PASS. This does not close broad effectiveness, independent human
+hallucination validation, or the title question. Both SciFact dev and
+HealthVer test are spent evaluation data. See `docs/exp057_results.md`.
+Counts later in this file remain explicitly dated snapshots, not a current
+whole-thesis readiness percentage.
 
 The full 98-checkbox audit is now in
 `docs/supervisor_plan_completion_audit_2026-11-17.md`. It supersedes earlier
@@ -87,8 +100,8 @@ telemetry, or comparative model uncertainty.
 | Label 80%-noise RGB as development | Done | v6 and README label all intervention results at 80% noise as development evidence. |
 | Freeze method with tagged commit before new test | Done for completed frozen studies | EXP-029 retains its original freeze. EXP-046 used commit `8bb0d0f` and tag `exp046-freeze-2026-11-18`, verified before its approved 2026-11-26 inference. Future tests need separate freezes; this is not a public release. |
 | Dataset versions, sizes, licences, hashes in paper table | Done for local RGB subsets | v8 Appendix B records file counts, SHA-256 digests, roles, upstream commit and CC BY-NC-SA 4.0, following `docs/dataset_manifest.md`. Historical model revision uncertainty remains explicit. |
-| State S3 assessor model and use distinct verifier model | Open | Existing S3 assessor uses the generator model. A distinct verifier requires a new design and controlled evaluation. The new symbolic rule prototype does not replace the neural assessor. |
-| JSON-schema-constrained outputs and parse-failure reporting | Partial | EXP-032 implements strict post-generation JSON/type/provenance checks and visible UNKNOWN/error records. Decoding is not schema constrained; historical text-prefix parsers are unchanged. |
+| State S3 assessor model and use distinct verifier model | Partial | EXP-055/056 implement and measure a pinned DeBERTa-v3-base MNLI/FEVER/ANLI verifier distinct from Mistral; EXP-057 completes external HealthVer component evaluation. Its retention screen fails. Historical S3 still uses the generator, and the manuscript/component integration must be updated; no general verifier effectiveness is established. |
+| JSON-schema-constrained outputs and parse-failure reporting | Partial | EXP-051–057 implement and measure finite-choice constrained decoding for compact label/source/index outputs; EXP-057 has 204/204 valid outputs. This does not constrain every historical assessor, router or open-ended extractor schema. |
 | RGB-compatible score plus EM and token F1 | Done for documented single-answer subset | v10 Section 5.13 and Table 11 report replay-verified EXP-030 EM/F1 on 288 single-answer-group questions per condition, normalization and alias handling. All four EM counts are 0/288. The 12 multi-group questions are explicitly excluded from these supplemental metrics and retained in RGB's 300-question denominator; no full-300 EM/F1 or hallucination-rate claim is made. |
 | Hardware, p50/p95 latency, calls, tokens, peak memory | Partial | v8 Table 8 and surrounding text report EXP-044 hardware, mean/p50/p95 latency, calls, aggregate tokens and peak process MLX allocation. Historical runs lack full measurements and per-system memory is not isolated. |
 | Paired exact McNemar, bootstrap interval, effect sizes | Done for existing paired score comparisons | EXP-026 and EXP-028 report paired transitions, percentage-point effects, exact p-values, and bootstrap intervals. |
@@ -105,6 +118,14 @@ telemetry, or comparative model uncertainty.
 | IEEE references with DOIs and peer-reviewed versions | Partial | v9 has nine cited references numbered by first appearance. Five additions were verified against primary publisher metadata and papers, including four DOIs. The retained CRAG citation is still a preprint; the literature review is broader but not exhaustive. |
 
 ## Immediate critical path
+
+As of 2026-11-30, the one-shot external verification step is completed in
+EXP-057 with NOT_PASS. End this candidate's current validation cycle and
+update the manuscript with the error/coverage tradeoff, the train-only
+context result, and the independent-verifier implementation. Do not rerun
+adjusted candidates on consumed SciFact dev or HealthVer test as if they
+were fresh evaluation. The following historical steps retain their stated
+limits; scientific effectiveness remains open.
 
 1. Freeze the evaluation protocol and repository state before any new model
    result; do not tune on new questions.

@@ -1,0 +1,5 @@
+{
+  "total_phase_seconds": 144.74348345794715,
+  "whole_process_peak_rss_bytes_macos": 4999888896,
+  "memory_scope": "cumulative process high-water mark, not incremental verifier memory"
+}

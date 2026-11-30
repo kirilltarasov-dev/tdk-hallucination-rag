@@ -1,0 +1,11 @@
+{
+  "sha256": {
+    "results/raw/exp057/generator.jsonl": "43d15c69695d64678c260e8f78f1feb8bf2d6a191f1026ac17d2f952faa32f6d",
+    "results/raw/exp057/generator_attempts.jsonl": "2ace09e8af4ff912718eee007fdc6aa366863b0841ca15963260b74728feba23",
+    "results/raw/exp057/manifest.json": "d7af3281202309d831439a42884aea9d22b6dee2be6672bd0e343367d191cb77",
+    "results/raw/exp057/nli.jsonl": "732b8f002280a5d6a557acf4a9dcad9bb687cee1fd90db8e32189ff78a042c91",
+    "results/raw/exp057/nli_attempts.jsonl": "0c53919728ad278ec4c9ff3be827a0e922e515ecc0c6293f376b6a7b356978b4",
+    "results/raw/exp057/runtime.json": "633e8c89d92542057a743c46a319001b4bf72c2d58fb1442682a005d13f87938",
+    "results/processed/exp057_summary.json": "87f61e14d8dd33dcdb37d43b562ed14f281558b058847b62f295d16971ebd438"
+  }
+}
