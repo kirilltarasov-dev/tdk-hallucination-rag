@@ -1,0 +1,1402 @@
+{
+  "experiment_id": "EXP-054",
+  "status": "heldout_dev_prepared_no_inference",
+  "selection_rule": "seeded uniform sample after citation/length eligibility; gold annotations absent",
+  "cases": [
+    {
+      "case_id": "E054-1019",
+      "source_split": "SciFact dev",
+      "claim_id": 1019,
+      "claim": "Rapid phosphotransfer rates govern fidelity in two component systems",
+      "documents": {
+        "11603066": [
+          "Two-component signal transduction pathways comprising histidine protein kinases (HPKs) and their response regulators (RRs) are widely used to control bacterial responses to environmental challenges.",
+          "Some bacteria have over 150 different two-component pathways, and the specificity of the phosphotransfer reactions within these systems is tightly controlled to prevent unwanted crosstalk.",
+          "One of the best understood two-component signalling pathways is the chemotaxis pathway.",
+          "Here, we present the 1.40 A crystal structure of the histidine-containing phosphotransfer domain of the chemotaxis HPK, CheA(3), in complex with its cognate RR, CheY(6).",
+          "A methionine finger on CheY(6) that nestles in a hydrophobic pocket in CheA(3) was shown to be important for the interaction and was found to only occur in the cognate RRs of CheA(3), CheY(6), and CheB(2).",
+          "Site-directed mutagenesis of this methionine in combination with two adjacent residues abolished binding, as shown by surface plasmon resonance studies, and phosphotransfer from CheA(3)-P to CheY(6).",
+          "Introduction of this methionine and an adjacent alanine residue into a range of noncognate CheYs, dramatically changed their specificity, allowing protein interaction and rapid phosphotransfer from CheA(3)-P. The structure presented here has allowed us to identify specificity determinants for the CheA-CheY interaction and subsequently to successfully reengineer phosphotransfer signalling.",
+          "In summary, our results provide valuable insight into how cells mediate specificity in one of the most abundant signalling pathways in biology, two-component signal transduction."
+        ]
+      },
+      "cited_doc_ids": [
+        11603066
+      ]
+    },
+    {
+      "case_id": "E054-1150",
+      "source_split": "SciFact dev",
+      "claim_id": 1150,
+      "claim": "Tetraspanin-3 is a causative factor in the development of acute myelogenous leukemia",
+      "documents": {
+        "11369420": [
+          "Acute Myelogenous Leukemia (AML) is an aggressive cancer that strikes both adults and children and is frequently resistant to therapy.",
+          "Thus, identifying signals needed for AML propagation is a critical step toward developing new approaches for treating this disease.",
+          "Here, we show that Tetraspanin 3 is a target of the RNA binding protein Musashi 2, which plays a key role in AML.",
+          "We generated Tspan3 knockout mice that were born without overt defects.",
+          "However, Tspan3 deletion impaired leukemia stem cell self-renewal and disease propagation and markedly improved survival in mouse models of AML.",
+          "Additionally, Tspan3 inhibition blocked growth of AML patient samples, suggesting that Tspan3 is also important in human disease.",
+          "As part of the mechanism, we show that Tspan3 deficiency disabled responses to CXCL12/SDF-1 and led to defects in AML localization within the niche.",
+          "These identify Tspan3 as an important regulator of aggressive leukemias and highlight a role for Tspan3 in oncogenesis."
+        ]
+      },
+      "cited_doc_ids": [
+        11369420
+      ]
+    },
+    {
+      "case_id": "E054-399",
+      "source_split": "SciFact dev",
+      "claim_id": 399,
+      "claim": "Exposure to fine particulate air pollution is relate to anxiety prevalence.",
+      "documents": {
+        "791050": [
+          "OBJECTIVE To determine whether higher past exposure to particulate air pollution is associated with prevalent high symptoms of anxiety.   \n",
+          "DESIGN Observational cohort study.   \n",
+          "SETTING Nurses' Health Study.   \n",
+          "PARTICIPANTS 71,271 women enrolled in the Nurses' Health Study residing throughout the contiguous United States who had valid estimates on exposure to particulate matter for at least one exposure period of interest and data on anxiety symptoms.   \n",
+          "MAIN OUTCOME MEASURES Meaningfully high symptoms of anxiety, defined as a score of 6 points or greater on the phobic anxiety subscale of the Crown-Crisp index, administered in 2004.   \n",
+          "RESULTS The 71,271 eligible women were aged between 57 and 85 years (mean 70 years) at the time of assessment of anxiety symptoms, with a prevalence of high anxiety symptoms of 15%.",
+          "Exposure to particulate matter was characterized using estimated average exposure to particulate matter <2.5 μm in diameter (PM2.5) and 2.5 to 10 μm in diameter (PM2.5-10) in the one month, three months, six months, one year, and 15 years prior to assessment of anxiety symptoms, and residential distance to the nearest major road two years prior to assessment.",
+          "Significantly increased odds of high anxiety symptoms were observed with higher exposure to PM2.5 for multiple averaging periods (for example, odds ratio per 10 µg/m(3) increase in prior one month average PM2.5: 1.12, 95% confidence interval 1.06 to 1.19; in prior 12 month average PM2.5: 1.15, 1.06 to 1.26).",
+          "Models including multiple exposure windows suggested short term averaging periods were more relevant than long term averaging periods.",
+          "There was no association between anxiety and exposure to PM2.5-10.",
+          "Residential proximity to major roads was not related to anxiety symptoms in a dose dependent manner.   \n",
+          "CONCLUSIONS Exposure to fine particulate matter (PM2.5) was associated with high symptoms of anxiety, with more recent exposures potentially more relevant than more distant exposures.",
+          "Research evaluating whether reductions in exposure to ambient PM2.5 would reduce the population level burden of clinically relevant symptoms of anxiety is warranted."
+        ]
+      },
+      "cited_doc_ids": [
+        791050
+      ]
+    },
+    {
+      "case_id": "E054-1395",
+      "source_split": "SciFact dev",
+      "claim_id": 1395,
+      "claim": "p16INK4A accumulation is  linked to an abnormal wound response caused by the microinvasive step of advanced Oral Potentially Malignant Lesions (OPMLs).",
+      "documents": {
+        "17717391": [
+          "Monitoring cancer and aging in vivo remains experimentally challenging.",
+          "Here, we describe a luciferase knockin mouse (p16(LUC)), which faithfully reports expression of p16(INK4a), a tumor suppressor and aging biomarker.",
+          "Lifelong assessment of luminescence in p16(+/LUC) mice revealed an exponential increase with aging, which was highly variable in a cohort of contemporaneously housed, syngeneic mice.",
+          "Expression of p16(INK4a) with aging did not predict cancer development, suggesting that the accumulation of senescent cells is not a principal determinant of cancer-related death.",
+          "In 14 of 14 tested tumor models, expression of p16(LUC) was focally activated by early neoplastic events, enabling visualization of tumors with sensitivity exceeding other imaging modalities.",
+          "Activation of p16(INK4a) was noted in the emerging neoplasm and surrounding stromal cells.",
+          "This work suggests that p16(INK4a) activation is a characteristic of all emerging cancers, making the p16(LUC) allele a sensitive, unbiased reporter of neoplastic transformation."
+        ]
+      },
+      "cited_doc_ids": [
+        17717391
+      ]
+    },
+    {
+      "case_id": "E054-1271",
+      "source_split": "SciFact dev",
+      "claim_id": 1271,
+      "claim": "The severity of cardiac involvement in amyloidosis can be described by the degree of transmurality of late gadolinium enhancement in MRI.",
+      "documents": {
+        "13768432": [
+          "BACKGROUND The prognosis and treatment of the 2 main types of cardiac amyloidosis, immunoglobulin light chain (AL) and transthyretin (ATTR) amyloidosis, are substantially influenced by cardiac involvement.",
+          "Cardiovascular magnetic resonance with late gadolinium enhancement (LGE) is a reference standard for the diagnosis of cardiac amyloidosis, but its potential for stratifying risk is unknown.   \n",
+          "METHODS AND RESULTS Two hundred fifty prospectively recruited subjects, 122 patients with ATTR amyloid, 9 asymptomatic mutation carriers, and 119 patients with AL amyloidosis, underwent LGE cardiovascular magnetic resonance.",
+          "Subjects were followed up for a mean of 24±13 months.",
+          "LGE was performed with phase-sensitive inversion recovery (PSIR) and without (magnitude only).",
+          "These were compared with extracellular volume measured with T1 mapping.",
+          "PSIR was superior to magnitude-only inversion recovery LGE because PSIR always nulled the tissue (blood or myocardium) with the longest T1 (least gadolinium).",
+          "LGE was classified into 3 patterns: none, subendocardial, and transmural, which were associated with increasing amyloid burden as defined by extracellular volume (P<0.0001), with transitions from none to subendocardial LGE at an extracellular volume of 0.40 to 0.43 (AL) and 0.39 to 0.40 (ATTR) and to transmural at 0.48 to 0.55 (AL) and 0.47 to 0.59 (ATTR).",
+          "Sixty-seven patients (27%) died.",
+          "Transmural LGE predicted death (hazard ratio, 5.4; 95% confidence interval, 2.1-13.7; P<0.0001) and remained independent after adjustment for N-terminal pro-brain natriuretic peptide, ejection fraction, stroke volume index, E/E', and left ventricular mass index (hazard ratio, 4.1; 95% confidence interval, 1.3-13.1; P<0.05).   \n",
+          "CONCLUSIONS There is a continuum of cardiac involvement in systemic AL and ATTR amyloidosis.",
+          "Transmural LGE is determined reliably by PSIR and represents advanced cardiac amyloidosis.",
+          "The PSIR technique provides incremental information on outcome even after adjustment for known prognostic factors."
+        ]
+      },
+      "cited_doc_ids": [
+        13768432
+      ]
+    },
+    {
+      "case_id": "E054-613",
+      "source_split": "SciFact dev",
+      "claim_id": 613,
+      "claim": "Increased microtubule acetylation repairs LRRK2 Roc-COR domain mutation induced locomotor deficits.",
+      "documents": {
+        "9638032": [
+          "Leucine-rich repeat kinase 2 (LRRK2) mutations are the most common genetic cause of Parkinson's disease.",
+          "LRRK2 is a multifunctional protein affecting many cellular processes and has been described to bind microtubules.",
+          "Defective microtubule-based axonal transport is hypothesized to contribute to Parkinson's disease, but whether LRRK2 mutations affect this process to mediate pathogenesis is not known.",
+          "Here we find that LRRK2 containing pathogenic Roc-COR domain mutations (R1441C, Y1699C) preferentially associates with deacetylated microtubules, and inhibits axonal transport in primary neurons and in Drosophila, causing locomotor deficits in vivo.",
+          "In vitro, increasing microtubule acetylation using deacetylase inhibitors or the tubulin acetylase αTAT1 prevents association of mutant LRRK2 with microtubules, and the deacetylase inhibitor trichostatin A (TSA) restores axonal transport.",
+          "In vivo knockdown of the deacetylases HDAC6 and Sirt2, or administration of TSA rescues both axonal transport and locomotor behavior.",
+          "Thus, this study reveals a pathogenic mechanism and a potential intervention for Parkinson's disease."
+        ]
+      },
+      "cited_doc_ids": [
+        9638032
+      ]
+    },
+    {
+      "case_id": "E054-507",
+      "source_split": "SciFact dev",
+      "claim_id": 507,
+      "claim": "Helminths interfere with immune system control of macrophages activated by IL-4 favor Mycobacterium tuberculosis replication.",
+      "documents": {
+        "30774694": [
+          "Autophagy is a recently recognized immune effector mechanism against intracellular pathogens.",
+          "The role of autophagy in innate immunity has been well established, but the extent of its regulation by the adaptive immune response is less well understood.",
+          "The T helper 1 (Th1) cell cytokine IFN-gamma induces autophagy in macrophages to eliminate Mycobacterium tuberculosis.",
+          "Here, we report that Th2 cytokines affect autophagy in macrophages and their ability to control intracellular M. tuberculosis.",
+          "IL-4 and IL-13 abrogated autophagy and autophagy-mediated killing of intracellular mycobacteria in murine and human macrophages.",
+          "Inhibition of starvation-induced autophagy by IL-4 and IL-13 was dependent on Akt signaling, whereas the inhibition of IFN-gamma-induced autophagy was Akt independent and signal transducer and activator of transcription 6 (STAT6) dependent.",
+          "These findings establish a mechanism through which Th1-Th2 polarization differentially affects the immune control of intracellular pathogens."
+        ]
+      },
+      "cited_doc_ids": [
+        30774694
+      ]
+    },
+    {
+      "case_id": "E054-690",
+      "source_split": "SciFact dev",
+      "claim_id": 690,
+      "claim": "Less than 10% of the gabonese children with Schimmelpenning-Feuerstein-Mims syndrome (SFM) had a plasma lactate of more than 5mmol/L.",
+      "documents": {
+        "18750453": [
+          "Background The degree of volume depletion in severe malaria is currently unknown, although knowledge of fluid compartment volumes can guide therapy.",
+          "To assist management of severely ill children, and to test the hypothesis that volume changes in fluid compartments reflect disease severity, we measured body compartment volumes in Gabonese children with malaria.",
+          "Methods and Findings Total body water volume (TBW) and extracellular water volume (ECW) were estimated in children with severe or moderate malaria and in convalescence by tracer dilution with heavy water and bromide, respectively.",
+          "Intracellular water volume (ICW) was derived from these parameters.",
+          "Bioelectrical impedance analysis estimates of TBW and ECW were calibrated against dilution methods, and bioelectrical impedance analysis measurements were taken daily until discharge.",
+          "Sixteen children had severe and 19 moderate malaria.",
+          "Severe childhood malaria was associated with depletion of TBW (mean [SD] of 37 [33] ml/kg, or 6.7% [6.0%]) relative to measurement at discharge.",
+          "This is defined as mild dehydration in other conditions.",
+          "ECW measurements were normal on admission in children with severe malaria and did not rise in the first few days of admission.",
+          "Volumes in different compartments (TBW, ECW, and ICW) were not related to hyperlactataemia or other clinical and laboratory markers of disease severity.",
+          "Moderate malaria was not associated with a depletion of TBW."
+        ]
+      },
+      "cited_doc_ids": [
+        18750453
+      ]
+    },
+    {
+      "case_id": "E054-743",
+      "source_split": "SciFact dev",
+      "claim_id": 743,
+      "claim": "Macrolides protect against myocardial infarction.",
+      "documents": {
+        "32159283": [
+          "CONTEXT Increasing evidence supports the hypothesis of a causal association between certain bacterial infections and increased risk of developing acute myocardial infarction.",
+          "If such a causal association exists, subjects who used antibiotics active against the bacteria, regardless of indication, might be at lower risk of developing acute myocardial infarction than nonusers.   \n",
+          "OBJECTIVE To determine whether previous use of antibiotics decreases the risk of developing a first-time acute myocardial infarction.   \n",
+          "DESIGN Population-based case-control analysis.   \n",
+          "SETTING The United Kingdom-based General Practice Research Database comprising 350 general practices.   \n",
+          "PATIENTS A total of 3315 case patients aged 75 years or younger with a diagnosis of first-time acute myocardial infarction between 1992 and 1997 and 13139 controls without myocardial infarction matched to cases for age, sex, general practice attended, and calendar time.   \n",
+          "MAIN OUTCOME MEASURES Use of antibiotics among those who did or did not have a first-time acute myocardial infarction.   \n",
+          "RESULTS Cases were significantly less likely to have used tetracycline antibiotics (adjusted odds ratio [OR], 0.70; 95% confidence interval [CI], 0.55-0.90) or quinolones (adjusted OR, 0.45; 95% CI, 0.21-0.95).",
+          "No effect was found for previous use of macrolides (primarily erythromycin), sulfonamides, penicillins, or cephalosporins.   \n",
+          "CONCLUSIONS The findings from this large case-control analysis provide further, albeit indirect, evidence for an association between bacterial infections with organisms susceptible to tetracycline or quinolone antibiotics and the risk of acute myocardial infarction.",
+          "These results of preliminary nature should stimulate more research to further explore the role of infections in the etiology of acute myocardial infarction."
+        ]
+      },
+      "cited_doc_ids": [
+        32159283
+      ]
+    },
+    {
+      "case_id": "E054-324",
+      "source_split": "SciFact dev",
+      "claim_id": 324,
+      "claim": "Deleting Raptor reduces G-CSF levels.",
+      "documents": {
+        "2014909": [
+          "Myeloid-derived suppressor cells (MDSCs) play critical roles in primary and metastatic cancer progression.",
+          "MDSC regulation is widely variable even among patients harbouring the same type of malignancy, and the mechanisms governing such heterogeneity are largely unknown.",
+          "Here, integrating human tumour genomics and syngeneic mammary tumour models, we demonstrate that mTOR signalling in cancer cells dictates a mammary tumour's ability to stimulate MDSC accumulation through regulating G-CSF.",
+          "Inhibiting this pathway or its activators (for example, FGFR) impairs tumour progression, which is partially rescued by restoring MDSCs or G-CSF.",
+          "Tumour-initiating cells (TICs) exhibit elevated G-CSF.",
+          "MDSCs reciprocally increase TIC frequency through activating Notch in tumour cells, forming a feedforward loop.",
+          "Analyses of primary breast cancers and patient-derived xenografts corroborate these mechanisms in patients.",
+          "These findings establish a non-canonical oncogenic role of mTOR signalling in recruiting pro-tumorigenic MDSCs and show how defined cancer subsets may evolve to promote and depend on a distinct immune microenvironment."
+        ]
+      },
+      "cited_doc_ids": [
+        2014909
+      ]
+    },
+    {
+      "case_id": "E054-598",
+      "source_split": "SciFact dev",
+      "claim_id": 598,
+      "claim": "Incidence rates of cervical cancer have increased due to nationwide screening programs based primarily on cytology to detect uterine cervical cancer.",
+      "documents": {
+        "25742130": [
+          "With respect to cervical cancer management, Finland and the Netherlands are comparable in relevant characteristics, e.g., fertility rate, age-of-mother at first birth and a national screening programme for several years.",
+          "The aim of this study is to compare trends in incidence of and mortality from cervical cancer in Finland and the Netherlands in relation to the introduction and intensity of the screening programmes.",
+          "Therefore, incidence and mortality rates were calculated using the Cancer Registries of Finland and the Netherlands.",
+          "Data on screening intensity were obtained from the Finnish Cancer Registry and the Dutch evaluation centre at ErasmusMC-Rotterdam.",
+          "Women aged 30-60 have been screened every 5 years, in Finland since 1992 and in the Netherlands since 1996.",
+          "Screening protocols for smear taking and referral to the gynaecologist are comparable.",
+          "Incidence and mortality rates have declined more in Finland.",
+          "In 2003, age-adjusted incidence and mortality in Finland were 4.0 and 0.9 and in the Netherlands 4.9 and 1.4 per 100,000 woman-years, respectively.",
+          "Excess smear use in the Netherlands was estimated to be 24 per 1,000 women during a 5-year interval compared to 121 in Finland.",
+          "The decline in mortality in Finland seems to be almost completely related to the screening programme whereas in the Netherlands it was initially considered to be a natural decline.",
+          "Differences in risk factors might also play a role: the Netherlands has higher population density and higher percentages of immigrants and (female) smokers.",
+          "The greater excess smear use in Finland might also have affected incidence."
+        ]
+      },
+      "cited_doc_ids": [
+        25742130
+      ]
+    },
+    {
+      "case_id": "E054-578",
+      "source_split": "SciFact dev",
+      "claim_id": 578,
+      "claim": "In mouse models, the loss of CSF1R facilitates MOZ-TIF2-induced leuekmogenesis.",
+      "documents": {
+        "8764879": [
+          "Leukemias and other cancers possess self-renewing stem cells that help to maintain the cancer.",
+          "Cancer stem cell eradication is thought to be crucial for successful anticancer therapy.",
+          "Using an acute myeloid leukemia (AML) model induced by the leukemia-associated monocytic leukemia zinc finger (MOZ)-TIF2 fusion protein, we show here that AML can be cured by the ablation of leukemia stem cells.",
+          "The MOZ fusion proteins MOZ-TIF2 and MOZ-CBP interacted with the transcription factor PU.1 to stimulate the expression of macrophage colony–stimulating factor receptor (CSF1R, also known as M-CSFR, c-FMS or CD115).",
+          "Studies using PU.1-deficient mice showed that PU.1 is essential for the ability of MOZ-TIF2 to establish and maintain AML stem cells.",
+          "Cells expressing high amounts of CSF1R (CSF1Rhigh cells), but not those expressing low amounts of CSF1R (CSF1Rlow cells), showed potent leukemia-initiating activity.",
+          "Using transgenic mice expressing a drug-inducible suicide gene controlled by the CSF1R promoter, we cured AML by ablation of CSF1Rhigh cells.",
+          "Moreover, induction of AML was suppressed in CSF1R-deficient mice and CSF1R inhibitors slowed the progression of MOZ-TIF2–induced leukemia.",
+          "Thus, in this subtype of AML, leukemia stem cells are contained within the CSF1Rhigh cell population, and we suggest that targeting of PU.1-mediated upregulation of CSF1R expression might be a useful therapeutic approach."
+        ]
+      },
+      "cited_doc_ids": [
+        8764879
+      ]
+    },
+    {
+      "case_id": "E054-551",
+      "source_split": "SciFact dev",
+      "claim_id": 551,
+      "claim": "ITAM phosphorylation prevents the transfer of the T cell receptor (TCR) signal from the echo-domain to the cytoplasmic tail of the T cell receptor (TCR).",
+      "documents": {
+        "33499189": [
+          "T cell receptor (TCR-CD3) triggering involves both receptor clustering and conformational changes at the cytoplasmic tails of the CD3 subunits.",
+          "The mechanism by which TCRalphabeta ligand binding confers conformational changes to CD3 is unknown.",
+          "By using well-defined ligands, we showed that induction of the conformational change requires both multivalent engagement and the mobility restriction of the TCR-CD3 imposed by the plasma membrane.",
+          "The conformational change is elicited by cooperative rearrangements of two TCR-CD3 complexes and does not require accompanying changes in the structure of the TCRalphabeta ectodomains.",
+          "This conformational change at CD3 reverts upon ligand dissociation and is required for T cell activation.",
+          "Thus, our permissive geometry model provides a molecular mechanism that rationalizes how the information of ligand binding to TCRalphabeta is transmitted to the CD3 subunits and to the intracellular signaling machinery."
+        ]
+      },
+      "cited_doc_ids": [
+        33499189
+      ]
+    },
+    {
+      "case_id": "E054-702",
+      "source_split": "SciFact dev",
+      "claim_id": 702,
+      "claim": "Localization of PIN1 in the roots of Arabidopsis does not require VPS9a",
+      "documents": {
+        "4350400": [
+          "Dynamically polarized membrane proteins define different cell boundaries and have an important role in intercellular communication—a vital feature of multicellular development.",
+          "Efflux carriers for the signalling molecule auxin from the PIN family are landmarks of cell polarity in plants and have a crucial involvement in auxin distribution-dependent development including embryo patterning, organogenesis and tropisms.",
+          "Polar PIN localization determines the direction of intercellular auxin flow, yet the mechanisms generating PIN polarity remain unclear.",
+          "Here we identify an endocytosis-dependent mechanism of PIN polarity generation and analyse its developmental implications.",
+          "Real-time PIN tracking showed that after synthesis, PINs are initially delivered to the plasma membrane in a non-polar manner and their polarity is established by subsequent endocytic recycling.",
+          "Interference with PIN endocytosis either by auxin or by manipulation of the Arabidopsis Rab5 GTPase pathway prevents PIN polarization.",
+          "Failure of PIN polarization transiently alters asymmetric auxin distribution during embryogenesis and increases the local auxin response in apical embryo regions.",
+          "This results in ectopic expression of auxin pathway-associated root-forming master regulators in embryonic leaves and promotes homeotic transformation of leaves to roots.",
+          "Our results indicate a two-step mechanism for the generation of PIN polar localization and the essential role of endocytosis in this process.",
+          "It also highlights the link between endocytosis-dependent polarity of individual cells and auxin distribution-dependent cell fate establishment for multicellular patterning."
+        ]
+      },
+      "cited_doc_ids": [
+        4350400
+      ]
+    },
+    {
+      "case_id": "E054-674",
+      "source_split": "SciFact dev",
+      "claim_id": 674,
+      "claim": "LDL cholesterol has no involvement in the development of cardiovascular disease.",
+      "documents": {
+        "2095573": [
+          "BACKGROUND LDL cholesterol has a causal role in the development of cardiovascular disease.",
+          "Improved understanding of the biological mechanisms that underlie the metabolism and regulation of LDL cholesterol might help to identify novel therapeutic targets.",
+          "We therefore did a genome-wide association study of LDL-cholesterol concentrations.   \n",
+          "METHODS We used genome-wide association data from up to 11,685 participants with measures of circulating LDL-cholesterol concentrations across five studies, including data for 293 461 autosomal single nucleotide polymorphisms (SNPs) with a minor allele frequency of 5% or more that passed our quality control criteria.",
+          "We also used data from a second genome-wide array in up to 4337 participants from three of these five studies, with data for 290,140 SNPs.",
+          "We did replication studies in two independent populations consisting of up to 4979 participants.",
+          "Statistical approaches, including meta-analysis and linkage disequilibrium plots, were used to refine association signals; we analysed pooled data from all seven populations to determine the effect of each SNP on variations in circulating LDL-cholesterol concentrations.   \n",
+          "FINDINGS In our initial scan, we found two SNPs (rs599839 [p=1.7x10(-15)] and rs4970834 [p=3.0x10(-11)]) that showed genome-wide statistical association with LDL cholesterol at chromosomal locus 1p13.3.",
+          "The second genome screen found a third statistically associated SNP at the same locus (rs646776 [p=4.3x10(-9)]).",
+          "Meta-analysis of data from all studies showed an association of SNPs rs599839 (combined p=1.2x10(-33)) and rs646776 (p=4.8x10(-20)) with LDL-cholesterol concentrations.",
+          "SNPs rs599839 and rs646776 both explained around 1% of the variation in circulating LDL-cholesterol concentrations and were associated with about 15% of an SD change in LDL cholesterol per allele, assuming an SD of 1 mmol/L.   INTERPRETATION We found evidence for a novel locus for LDL cholesterol on chromosome 1p13.3.",
+          "These results potentially provide insight into the biological mechanisms that underlie the regulation of LDL cholesterol and might help in the discovery of novel therapeutic targets for cardiovascular disease."
+        ]
+      },
+      "cited_doc_ids": [
+        2095573
+      ]
+    },
+    {
+      "case_id": "E054-544",
+      "source_split": "SciFact dev",
+      "claim_id": 544,
+      "claim": "IFIT1 restricts viral replication by sequestrating mis-capped viral RNAs.",
+      "documents": {
+        "24221369": [
+          "The cytosolic helicase retinoic acid-inducible gene-I (RIG-I) initiates immune responses to most RNA viruses by detecting viral 5'-triphosphorylated RNA (pppRNA).",
+          "Although endogenous mRNA is also 5'-triphosphorylated, backbone modifications and the 5'-ppp-linked methylguanosine ((m7)G) cap prevent immunorecognition.",
+          "Here we show that the methylation status of endogenous capped mRNA at the 5'-terminal nucleotide (N1) was crucial to prevent RIG-I activation.",
+          "Moreover, we identified a single conserved amino acid (H830) in the RIG-I RNA binding pocket as the mediator of steric exclusion of N1-2'O-methylated RNA.",
+          "H830A alteration (RIG-I(H830A)) restored binding of N1-2'O-methylated pppRNA.",
+          "Consequently, endogenous mRNA activated the RIG-I(H830A) mutant but not wild-type RIG-I. Similarly, knockdown of the endogenous N1-2'O-methyltransferase led to considerable RIG-I stimulation in the absence of exogenous stimuli.",
+          "Studies involving yellow-fever-virus-encoded 2'O-methyltransferase and RIG-I(H830A) revealed that viruses exploit this mechanism to escape RIG-I. Our data reveal a new role for cap N1-2'O-methylation in RIG-I tolerance of self-RNA."
+        ]
+      },
+      "cited_doc_ids": [
+        24221369
+      ]
+    },
+    {
+      "case_id": "E054-502",
+      "source_split": "SciFact dev",
+      "claim_id": 502,
+      "claim": "Healthcare delivery efficiency in crowded delivery centers is impaired by improving structural, logistical, and interpersonal elements.",
+      "documents": {
+        "13071728": [
+          "BACKGROUND The World Health Organization (WHO) released revised guidelines in 2015 recommending that all people living with HIV, regardless of CD4 count, initiate antiretroviral therapy (ART) upon diagnosis.",
+          "However, few studies have projected the global resources needed for rapid scale-up of ART.",
+          "Under the Health Policy Project, we conducted modeling analyses for 97 countries to estimate eligibility for and numbers on ART from 2015 to 2020, along with the facility-level financial resources required.",
+          "We compared the estimated financial requirements to estimated funding available.   \n",
+          "METHODS AND FINDINGS Current coverage levels and future need for treatment were based on country-specific epidemiological and demographic data.",
+          "Simulated annual numbers of individuals on treatment were derived from three scenarios: (1) continuation of countries' current policies of eligibility for ART, (2) universal adoption of aspects of the WHO 2013 eligibility guidelines, and (3) expanded eligibility as per the WHO 2015 guidelines and meeting the Joint United Nations Programme on HIV/AIDS \"90-90-90\" ART targets.",
+          "We modeled uncertainty in the annual resource requirements for antiretroviral drugs, laboratory tests, and facility-level personnel and overhead.",
+          "We estimate that 25.7 (95% CI 25.5, 26.0) million adults and 1.57 (95% CI 1.55, 1.60) million children could receive ART by 2020 if countries maintain current eligibility plans and increase coverage based on historical rates, which may be ambitious.",
+          "If countries uniformly adopt aspects of the WHO 2013 guidelines, 26.5 (95% CI 26.0 27.0) million adults and 1.53 (95% CI 1.52, 1.55) million children could be on ART by 2020.",
+          "Under the 90-90-90 scenario, 30.4 (95% CI 30.1, 30.7) million adults and 1.68 (95% CI 1.63, 1.73) million children could receive treatment by 2020.",
+          "The facility-level financial resources needed for scaling up ART in these countries from 2015 to 2020 are estimated to be US$45.8 (95% CI 45.4, 46.2) billion under the current scenario, US$48.7 (95% CI 47.8, 49.6) billion under the WHO 2013 scenario, and US$52.5 (95% CI 51.4, 53.6) billion under the 90-90-90 scenario.",
+          "After projecting recent external and domestic funding trends, the estimated 6-y financing gap ranges from US$19.8 billion to US$25.0 billion, depending on the costing scenario and the U.S. President's Emergency Plan for AIDS Relief contribution level, with the gap for ART commodities alone ranging from US$14.0 to US$16.8 billion.",
+          "The study is limited by excluding above-facility and other costs essential to ART service delivery and by the availability and quality of country- and region-specific data.   \n",
+          "CONCLUSIONS The projected number of people receiving ART across three scenarios suggests that countries are unlikely to meet the 90-90-90 treatment target (81% of people living with HIV on ART by 2020) unless they adopt a test-and-offer approach and increase ART coverage.",
+          "Our results suggest that future resource needs for ART scale-up are smaller than stated elsewhere but still significantly threaten the sustainability of the global HIV response without additional resource mobilization from domestic or innovative financing sources or efficiency gains.",
+          "As the world moves towards adopting the WHO 2015 guidelines, advances in technology, including the introduction of lower-cost, highly effective antiretroviral regimens, whose value are assessed here, may prove to be \"game changers\" that allow more people to be on ART with the resources available."
+        ]
+      },
+      "cited_doc_ids": [
+        13071728
+      ]
+    },
+    {
+      "case_id": "E054-232",
+      "source_split": "SciFact dev",
+      "claim_id": 232,
+      "claim": "Cataract and trachoma are the primary cause of blindness in Southern Sudan.",
+      "documents": {
+        "10536636": [
+          "Background Blindness and low vision are thought to be common in southern Sudan.",
+          "However, the magnitude and geographical distribution are largely unknown.",
+          "We aimed to estimate the prevalence of blindness and low vision, identify the main causes of blindness and low vision, and estimate targets for blindness prevention programs in Mankien payam (district), southern Sudan."
+        ]
+      },
+      "cited_doc_ids": [
+        10536636
+      ]
+    },
+    {
+      "case_id": "E054-338",
+      "source_split": "SciFact dev",
+      "claim_id": 338,
+      "claim": "Dexamethasone decreases risk of postoperative bleeding.",
+      "documents": {
+        "23349986": [
+          "CONTEXT Dexamethasone is widely used to prevent postoperative nausea and vomiting (PONV) in pediatric tonsillectomy.   \n",
+          "OBJECTIVE To assess whether dexamethasone dose-dependently reduces the risk of PONV at 24 hours after tonsillectomy.   \n",
+          "DESIGN, SETTING, AND PATIENTS Randomized placebo-controlled trial conducted among 215 children undergoing elective tonsillectomy at a major public teaching hospital in Switzerland from February 2005 to December 2007.   \n",
+          "INTERVENTIONS Children were randomly assigned to receive dexamethasone (0.05, 0.15, or 0.5 mg/kg) or placebo intravenously after induction of anesthesia.",
+          "Acetaminophen-codeine and ibuprofen were given as postoperative analgesia.",
+          "Follow-up continued until the 10th postoperative day.   \n",
+          "MAIN OUTCOME MEASURES The primary end point was prevention of PONV at 24 hours; secondary end points were decrease in the need for ibuprofen at 24 hours and evaluation of adverse effects.   \n",
+          "RESULTS At 24 hours, 24 of 54 participants who received placebo (44%; 95% confidence interval [CI], 31%-59%) had experienced PONV compared with 20 of 53 (38%; 95% CI, 25%-52%), 13 of 54 (24%; 95% CI, 13%-38%), and 6 of 52 (12%; 95% CI, 4%-23%) who received dexamethasone at 0.05, 0.15, and 0.5 mg/kg, respectively (P<.001 for linear trend).",
+          "Children who received dexamethasone received significantly less ibuprofen.",
+          "There were 26 postoperative bleeding episodes in 22 children.",
+          "Two of 53 (4%; 95% CI, 0.5%-13%)",
+          "children who received placebo had bleeding compared with 6 of 53 (11%; 95% CI, 4%-23%), 2 of 51 (4%; 95% CI, 0.5%-13%), and 12 of 50 (24%; 95% CI, 13%-38%) who received dexamethasone at 0.05, 0.15, and 0.5 mg/kg, respectively (P = .003).",
+          "Dexamethasone, 0.5 mg/kg, was associated with the highest bleeding risk (adjusted relative risk, 6.80; 95% CI, 1.77-16.5).",
+          "Eight children had to undergo emergency reoperation because of bleeding, all of whom had received dexamethasone.",
+          "The trial was stopped early for safety reasons.   \n",
+          "CONCLUSION In this study of children undergoing tonsillectomy, dexamethasone decreased the risk of PONV dose dependently but was associated with an increased risk of postoperative bleeding.   \n",
+          "TRIAL REGISTRATION clinicaltrials.gov Identifier: NCT00403806."
+        ]
+      },
+      "cited_doc_ids": [
+        23349986
+      ]
+    },
+    {
+      "case_id": "E054-124",
+      "source_split": "SciFact dev",
+      "claim_id": 124,
+      "claim": "Antiretroviral therapy reduces rates of tuberculosis across a broad range of CD4 strata.",
+      "documents": {
+        "4883040": [
+          "BACKGROUND Human immunodeficiency virus (HIV) infection is the strongest risk factor for developing tuberculosis and has fuelled its resurgence, especially in sub-Saharan Africa.",
+          "In 2010, there were an estimated 1.1 million incident cases of tuberculosis among the 34 million people living with HIV worldwide.",
+          "Antiretroviral therapy has substantial potential to prevent HIV-associated tuberculosis.",
+          "We conducted a systematic review of studies that analysed the impact of antiretroviral therapy on the incidence of tuberculosis in adults with HIV infection.   \n",
+          "METHODS AND FINDINGS PubMed, Embase, African Index Medicus, LILACS, and clinical trial registries were systematically searched.",
+          "Randomised controlled trials, prospective cohort studies, and retrospective cohort studies were included if they compared tuberculosis incidence by antiretroviral therapy status in HIV-infected adults for a median of over 6 mo in developing countries.",
+          "For the meta-analyses there were four categories based on CD4 counts at antiretroviral therapy initiation: (1) less than 200 cells/µl, (2) 200 to 350 cells/µl, (3) greater than 350 cells/µl, and (4) any CD4 count.",
+          "Eleven studies met the inclusion criteria.",
+          "Antiretroviral therapy is strongly associated with a reduction in the incidence of tuberculosis in all baseline CD4 count categories: (1) less than 200 cells/µl (hazard ratio [HR] 0.16, 95% confidence interval [CI] 0.07 to 0.36), (2) 200 to 350 cells/µl (HR 0.34, 95% CI 0.19 to 0.60), (3) greater than 350 cells/µl (HR 0.43, 95% CI 0.30 to 0.63), and (4) any CD4 count (HR 0.35, 95% CI 0.28 to 0.44).",
+          "There was no evidence of hazard ratio modification with respect to baseline CD4 count category (p = 0.20).   \n",
+          "CONCLUSIONS Antiretroviral therapy is strongly associated with a reduction in the incidence of tuberculosis across all CD4 count strata.",
+          "Earlier initiation of antiretroviral therapy may be a key component of global and national strategies to control the HIV-associated tuberculosis syndemic.   ",
+          "REVIEW REGISTRATION International Prospective Register of Systematic Reviews CRD42011001209 Please see later in the article for the Editors' Summary."
+        ]
+      },
+      "cited_doc_ids": [
+        4883040
+      ]
+    },
+    {
+      "case_id": "E054-142",
+      "source_split": "SciFact dev",
+      "claim_id": 142,
+      "claim": "Autologous transplantation of mesenchymal stem cells causes a higher rate of opportunistic infections than induction therapy with anti-interleukin-2 receptor antibodies.",
+      "documents": {
+        "10582939": [
+          "CONTEXT Antibody-based induction therapy plus calcineurin inhibitors (CNIs) reduce acute rejection rates in kidney recipients; however, opportunistic infections and toxic CNI effects remain challenging.",
+          "Reportedly, mesenchymal stem cells (MSCs) have successfully treated graft-vs-host disease.   \n",
+          "OBJECTIVE To assess autologous MSCs as replacement of antibody induction for patients with end-stage renal disease who undergo ABO-compatible, cross-match-negative kidney transplants from a living-related donor.   \n",
+          "DESIGN, SETTING, AND PATIENTS One hundred fifty-nine patients were enrolled in this single-site, prospective, open-label, randomized study from February 2008-May 2009, when recruitment was completed.   \n",
+          "INTERVENTION Patients were inoculated with marrow-derived autologous MSC (1-2 x 10(6)/kg) at kidney reperfusion and two weeks later.",
+          "Fifty-three patients received standard-dose and 52 patients received low-dose CNIs (80% of standard); 51 patients in the control group received anti-IL-2 receptor antibody plus standard-dose CNIs.   \n",
+          "MAIN OUTCOME MEASURES The primary measure was 1-year incidence of acute rejection and renal function (estimated glomerular filtration rate [eGFR]); the secondary measure was patient and graft survival and incidence of adverse events.   \n",
+          "RESULTS Patient and graft survival at 13 to 30 months was similar in all groups.",
+          "After 6 months, 4 of 53 patients (7.5%) in the autologous MSC plus standard-dose CNI group (95% CI, 0.4%-14.7%; P = .04) and 4 of 52 patients (7.7%) in the low-dose group (95% CI, 0.5%-14.9%; P = .046) compared with 11 of 51 controls (21.6%; 95% CI, 10.5%-32.6%) had biopsy-confirmed acute rejection.",
+          "None of the patients in either autologous MSC group had glucorticoid-resistant rejection, whereas 4 patients (7.8%) in the control group did (95% CI, 0.6%-15.1%; overall P = .02).",
+          "Renal function recovered faster among both MSC groups showing increased eGFR levels during the first month after surgery than the control group.",
+          "Patients receiving standard-dose CNI had a mean difference of 6.2 mL/min per 1.73 m(2) (95% CI, 0.4-11.9; P=.04) and those in the low-dose CNI of 10.0 mL/min per 1.73 m(2) (95% CI, 3.8-16.2; P=.002).",
+          "Also, during the 1-year follow-up, combined analysis of MSC-treated groups revealed significantly decreased risk of opportunistic infections than the control group (hazard ratio, 0.42; 95% CI, 0.20-0.85, P=.02)   CONCLUSION Among patients undergoing renal transplant, the use of autologous MSCs compared with anti-IL-2 receptor antibody induction therapy resulted in lower incidence of acute rejection, decreased risk of opportunistic infection, and better estimated renal function at 1 year.   \n",
+          "TRIAL REGISTRATION clinicaltrials.gov Identifier: NCT00658073."
+        ]
+      },
+      "cited_doc_ids": [
+        10582939
+      ]
+    },
+    {
+      "case_id": "E054-437",
+      "source_split": "SciFact dev",
+      "claim_id": 437,
+      "claim": "Functional consequences of genomic alterations due to Myelodysplastic syndrome (MDS) are poorly understood due to the lack of an animal model.",
+      "documents": {
+        "18399038": [
+          "Glioma tumour-initiating cells (GTICs) can originate upon the transformation of neural progenitor cells (NPCs).",
+          "Studies on GTICs have focused on primary tumours from which GTICs could be isolated and the use of human embryonic material.",
+          "Recently, the somatic genomic landscape of human gliomas has been reported.",
+          "RTK (receptor tyrosine kinase) and p53 signalling were found dysregulated in ∼90% and 86% of all primary tumours analysed, respectively.",
+          "Here we report on the use of human-induced pluripotent stem cells (hiPSCs) for modelling gliomagenesis.",
+          "Dysregulation of RTK and p53 signalling in hiPSC-derived NPCs (iNPCs) recapitulates GTIC properties in vitro.",
+          "In vivo transplantation of transformed iNPCs leads to highly aggressive tumours containing undifferentiated stem cells and their differentiated derivatives.",
+          "Metabolic modulation compromises GTIC viability.",
+          "Last, screening of 101 anti-cancer compounds identifies three molecules specifically targeting transformed iNPCs and primary GTICs.",
+          "Together, our results highlight the potential of hiPSCs for studying human tumourigenesis."
+        ]
+      },
+      "cited_doc_ids": [
+        18399038
+      ]
+    },
+    {
+      "case_id": "E054-728",
+      "source_split": "SciFact dev",
+      "claim_id": 728,
+      "claim": "Ly6C hi monocytes have a lower inflammatory capacity than Ly6C lo monocytes.",
+      "documents": {
+        "7521113": [
+          "Mononuclear phagocytes, including monocytes, macrophages, and dendritic cells, contribute to tissue integrity as well as to innate and adaptive immune defense.",
+          "Emerging evidence for labor division indicates that manipulation of these cells could bear therapeutic potential.",
+          "However, specific ontogenies of individual populations and the overall functional organization of this cellular network are not well defined.",
+          "Here we report a fate-mapping study of the murine monocyte and macrophage compartment taking advantage of constitutive and conditional CX(3)CR1 promoter-driven Cre recombinase expression.",
+          "We have demonstrated that major tissue-resident macrophage populations, including liver Kupffer cells and lung alveolar, splenic, and peritoneal macrophages, are established prior to birth and maintain themselves subsequently during adulthood independent of replenishment by blood monocytes.",
+          "Furthermore, we have established that short-lived Ly6C(+) monocytes constitute obligatory steady-state precursors of blood-resident Ly6C(-) cells and that the abundance of Ly6C(+) blood monocytes dynamically controls the circulation lifespan of their progeny."
+        ],
+        "36444198": [
+          "Blood monocytes are well-characterized precursors for macrophages and dendritic cells.",
+          "Subsets of human monocytes with differential representation in various disease states are well known.",
+          "In contrast, mouse monocyte subsets have been characterized minimally.",
+          "In this study we identify three subpopulations of mouse monocytes that can be distinguished by differential expression of Ly-6C, CD43, CD11c, MBR, and CD62L.",
+          "The subsets share the characteristics of extensive phagocytosis, similar expression of M-CSF receptor (CD115), and development into macrophages upon M-CSF stimulation.",
+          "By eliminating blood monocytes with dichloromethylene-bisphosphonate-loaded liposomes and monitoring their repopulation, we showed a developmental relationship between the subsets.",
+          "Monocytes were maximally depleted 18 h after liposome application and subsequently reappeared in the circulation.",
+          "These cells were exclusively of the Ly-6C(high) subset, resembling bone marrow monocytes.",
+          "Serial flow cytometric analyses of newly released Ly-6C(high) monocytes showed that Ly-6C expression on these cells was down-regulated while in circulation.",
+          "Under inflammatory conditions elicited either by acute infection with Listeria monocytogenes or chronic infection with Leishmania major, there was a significant increase in immature Ly-6C(high) monocytes, resembling the inflammatory left shift of granulocytes.",
+          "In addition, acute peritoneal inflammation recruited preferentially Ly-6C(med-high) monocytes.",
+          "Taken together, these data identify distinct subpopulations of mouse blood monocytes that differ in maturation stage and capacity to become recruited to inflammatory sites."
+        ]
+      },
+      "cited_doc_ids": [
+        7521113,
+        36444198
+      ]
+    },
+    {
+      "case_id": "E054-1062",
+      "source_split": "SciFact dev",
+      "claim_id": 1062,
+      "claim": "S-nitrosylated GAPDH physiologically transnitrosylates histone deacetylases.",
+      "documents": {
+        "20381484": [
+          "S-nitrosylation of proteins by nitric oxide is a major mode of signalling in cells.",
+          "S-nitrosylation can mediate the regulation of a range of proteins, including prominent nuclear proteins, such as HDAC2 (ref.",
+          "2) and PARP1 (ref.",
+          "3).",
+          "The high reactivity of the nitric oxide group with protein thiols, but the selective nature of nitrosylation within the cell, implies the existence of targeting mechanisms.",
+          "Specificity of nitric oxide signalling is often achieved by the binding of nitric oxide synthase (NOS) to target proteins, either directly or through scaffolding proteins such as PSD-95 (ref.",
+          "5) and CAPON.",
+          "As the three principal isoforms of NOS--neuronal NOS (nNOS), endothelial NOS (eNOS) and inducible NOS (iNOS)--are primarily non-nuclear, the mechanisms by which nuclear proteins are selectively nitrosylated have been elusive.",
+          "Glyceraldehyde-3-phosphate dehydrogenase (GAPDH) is physiologically nitrosylated at its Cys 150 residue.",
+          "Nitrosylated GAPDH (SNO-GAPDH) binds to Siah1, which possesses a nuclear localization signal, and is transported to the nucleus.",
+          "Here, we show that SNO-GAPDH physiologically transnitrosylates nuclear proteins, including the deacetylating enzyme sirtuin-1 (SIRT1), histone deacetylase-2 (HDAC2) and DNA-activated protein kinase (DNA-PK).",
+          "Our findings reveal a novel mechanism for targeted nitrosylation of nuclear proteins and suggest that protein-protein transfer of nitric oxide groups may be a general mechanism in cellular signal transduction."
+        ]
+      },
+      "cited_doc_ids": [
+        20381484
+      ]
+    },
+    {
+      "case_id": "E054-517",
+      "source_split": "SciFact dev",
+      "claim_id": 517,
+      "claim": "High levels of copeptin decrease risk of diabetes.",
+      "documents": {
+        "15663829": [
+          "BACKGROUND Genetic and epidemiological evidence suggests an inverse association between B-type natriuretic peptide (BNP) levels in blood and risk of type 2 diabetes (T2D), but the prospective association of BNP with T2D is uncertain, and it is unclear whether the association is confounded.   \n",
+          "METHODS AND FINDINGS We analysed the association between levels of the N-terminal fragment of pro-BNP (NT-pro-BNP) in blood and risk of incident T2D in a prospective case-cohort study and genotyped the variant rs198389 within the BNP locus in three T2D case-control studies.",
+          "We combined our results with existing data in a meta-analysis of 11 case-control studies.",
+          "Using a Mendelian randomization approach, we compared the observed association between rs198389 and T2D to that expected from the NT-pro-BNP level to T2D association and the NT-pro-BNP difference per C allele of rs198389.",
+          "In participants of our case-cohort study who were free of T2D and cardiovascular disease at baseline, we observed a 21% (95% CI 3%-36%) decreased risk of incident T2D per one standard deviation (SD) higher log-transformed NT-pro-BNP levels in analysis adjusted for age, sex, body mass index, systolic blood pressure, smoking, family history of T2D, history of hypertension, and levels of triglycerides, high-density lipoprotein cholesterol, and low-density lipoprotein cholesterol.",
+          "The association between rs198389 and T2D observed in case-control studies (odds ratio = 0.94 per C allele, 95% CI 0.91-0.97) was similar to that expected (0.96, 0.93-0.98) based on the pooled estimate for the log-NT-pro-BNP level to T2D association derived from a meta-analysis of our study and published data (hazard ratio = 0.82 per SD, 0.74-0.90) and the difference in NT-pro-BNP levels (0.22 SD, 0.15-0.29) per C allele of rs198389.",
+          "No significant associations were observed between the rs198389 genotype and potential confounders.   \n",
+          "CONCLUSIONS Our results provide evidence for a potential causal role of the BNP system in the aetiology of T2D.",
+          "Further studies are needed to investigate the mechanisms underlying this association and possibilities for preventive interventions.",
+          "Please see later in the article for the Editors' Summary."
+        ]
+      },
+      "cited_doc_ids": [
+        15663829
+      ]
+    },
+    {
+      "case_id": "E054-535",
+      "source_split": "SciFact dev",
+      "claim_id": 535,
+      "claim": "Hypertension is frequently observed in type 1 diabetes patients.",
+      "documents": {
+        "39368721": [
+          "OBJECTIVE to investigate the role of glucose tolerance in the development of hypertension.   \n",
+          "DESIGN Retrospective analysis of the results of a health check up in a group of clinically healthy middle aged men in the late 1960s (median year 1968).",
+          "The subjects were invited to enter into a primary prevention trial for cardiovascular disease in 1974, when they underwent clinical examination for risk factors.",
+          "The trial was completed in 1979, when the men were re-examined.",
+          "Follow up was in 1986.   \n",
+          "SETTING Institute of Occupational Health, Helsinki, Finland and second department of medicine, University of Helsinki.   ",
+          "SUBJECTS In all, 3490 men born during 1919-34 participated in a health check up in the late 1960s.",
+          "In 1974, 1815 of these men who were clinically healthy were entered into a primary prevention trial for cardiovascular disease.",
+          "On clinical examination 1222 of the men were considered at high risk of cardiovascular disease.",
+          "Of these, 612 received an intervention and were excluded from the study.",
+          "A total of 593 men were without risk factors.",
+          "The study comprised all of the men who did not have an intervention (n = 1203).",
+          "In 1979, 1120 men were re-examined, and in 1986 945 men attended follow up.",
+          "There were two groups for analysis: one comprising all subjects and the other comprising only men who were normotensive in 1968 and for whom complete information was available.   \n",
+          "INTERVENTIONS By 1979, 103 men were taking antihypertensive drugs, and by 1986, 131 were taking antihypertensive drugs and 12 were taking drugs for hyperglycaemia.   \n",
+          "MAIN OUTCOME MEASURES Blood glucose concentration one hour after a glucose load, blood pressure, and body weight were measured in 1968, 1974, and 1979.",
+          "In 1986 blood pressure and body weight were recorded.   \n",
+          "RESULTS Men who were hypertensive in 1986 had significantly higher blood pressures (p less than 0.0001) and (after adjustment for body mass index and alcohol intake) significantly higher blood glucose concentrations one hour after a glucose load at all examinations than those who were normotensive in 1986.",
+          "Regression analysis showed that the higher the blood glucose concentration after a glucose load in 1968 the higher the blood pressure during the following years.",
+          "Those men between the second and third tertiles of blood glucose concentration in 1968 had a significantly higher risk of developing hypertension (odds ratio 1.71, 95% confidence interval 1.05 to 2.77) compared with those below the first tertile.   \n",
+          "CONCLUSION In this study men who developed hypertension tended to have shown an increased intolerance to glucose up to 18 years before the clinical manifestation of their disorder.",
+          "Blood glucose concentration one hour after a glucose load was an independent predictor of future hypertension."
+        ]
+      },
+      "cited_doc_ids": [
+        39368721
+      ]
+    },
+    {
+      "case_id": "E054-99",
+      "source_split": "SciFact dev",
+      "claim_id": 99,
+      "claim": "Alizarin forms hydrogen bonds with residues involved in PGAM1 substrate binding.",
+      "documents": {
+        "18810195": [
+          "How oncogenic signalling coordinates glycolysis and anabolic biosynthesis in cancer cells remains unclear.",
+          "We recently reported that the glycolytic enzyme phosphoglycerate mutase 1 (PGAM1) regulates anabolic biosynthesis by controlling intracellular levels of its substrate 3-phosphoglycerate and product 2-phosphoglycerate.",
+          "Here we report a novel mechanism in which Y26 phosphorylation enhances PGAM1 activation through release of inhibitory E19 that blocks the active site, stabilising cofactor 2,3-bisphosphoglycerate binding and H11 phosphorylation.",
+          "We also report the crystal structure of H11-phosphorylated PGAM1 and find that phospho-H11 activates PGAM1 at least in part by promoting substrate 3-phosphoglycerate binding.",
+          "Moreover, Y26 phosphorylation of PGAM1 is common in human cancer cells and contributes to regulation of 3-phosphoglycerate and 2-phosphoglycerate levels, promoting cancer cell proliferation and tumour growth.",
+          "As PGAM1 is a negative transcriptional target of TP53, and is therefore commonly upregulated in human cancers, these findings suggest that Y26 phosphorylation represents an additional acute mechanism underlying phosphoglycerate mutase 1 upregulation."
+        ]
+      },
+      "cited_doc_ids": [
+        18810195
+      ]
+    },
+    {
+      "case_id": "E054-1290",
+      "source_split": "SciFact dev",
+      "claim_id": 1290,
+      "claim": "There is an inverse relationship between hip fractures and statin use.",
+      "documents": {
+        "4687948": [
+          "CONTEXT Recent animal studies have found that 3-hydroxy-3-methylglutaryl coenzyme A (HMG-CoA) lipid-lowering drugs (statins) substantially increase bone formation, but whether statin use in humans results in clinically meaningful bone formation or a reduction in the risk of osteoporotic fractures is not known.   \n",
+          "OBJECTIVE To determine whether the use of statins is associated with reduced hip fracture risk.   \n",
+          "DESIGN Case-control study.   \n",
+          "SETTING AND PATIENTS A total of 6110 New Jersey residents aged 65 years or older and enrolled in Medicare and either Medicaid or the Pharmacy Assistance for the Aged and Disabled program.",
+          "Case patients (n=1222) underwent surgical repair of a hip fracture in 1994.",
+          "Control patients (n=4888) were identified at a ratio of 4:1 and frequency-matched to case patients for age and sex.   \n",
+          "MAIN OUTCOME MEASURE Adjusted odds ratio (OR) of hip fracture by statin use in the 180 days and 3 years prior to the index date (the earliest date of admission for surgery), adjusted for demographic and clinical characteristics and health care utilization.   \n",
+          "RESULTS Use of statins in either the prior 180 days (adjusted OR, 0.50; 95% confidence interval [CI], 0.33-0.76) or prior 3 years (adjusted OR, 0.57; 95% CI, 0.40-0.82) was associated with a significant reduction in the risk of hip fracture, even after controlling for variables such as race, insurance status, psychoactive medications, estrogen and thiazide use, ischemic heart disease, cancer, and diabetes mellitus.",
+          "No significant relationship was observed between use of nonstatin lipid-lowering agents and hip fracture risk.",
+          "Clear relationships were observed between the degree of reduction in hip fracture risk and the extent of statin use; there was no evidence of such relationships with nonstatin lipid-lowering agents.",
+          "After adjusting for extent of statin use in the prior 3 years, current use (on the index date) was associated with a 71% reduction in risk (adjusted OR, 0.29; 95% CI, 0.10-0.81).",
+          "The relationship between statin use and hip fracture risk persisted after controlling for variables such as the number of medications, the Charlson comorbidity index score, and hospitalization or nursing home stay in the last 180 days, as well as after excluding patients who were in a nursing home prior to their index date or who died in the year after their index date.",
+          "Use of nonstatin lipid-lowering agents was not observed to be associated with reduction in hip fracture risk in any of these alternative models or analyses.   \n",
+          "CONCLUSIONS These findings support an association between statin use by elderly patients and reduction in the risk of hip fracture.",
+          "Controlled trials are needed to exclude the possibility of unmeasured confounders.",
+          "JAMA.",
+          "2000;283:3211-3216"
+        ]
+      },
+      "cited_doc_ids": [
+        4687948
+      ]
+    },
+    {
+      "case_id": "E054-880",
+      "source_split": "SciFact dev",
+      "claim_id": 880,
+      "claim": "Occupancy of ribosomes by IncRNAs mirror 5 0-UTRs",
+      "documents": {
+        "8426046": [
+          "Large noncoding RNAs are emerging as an important component in cellular regulation.",
+          "Considerable evidence indicates that these transcripts act directly as functional RNAs rather than through an encoded protein product.",
+          "However, a recent study of ribosome occupancy reported that many large intergenic ncRNAs (lincRNAs) are bound by ribosomes, raising the possibility that they are translated into proteins.",
+          "Here, we show that classical noncoding RNAs and 5' UTRs show the same ribosome occupancy as lincRNAs, demonstrating that ribosome occupancy alone is not sufficient to classify transcripts as coding or noncoding.",
+          "Instead, we define a metric based on the known property of translation whereby translating ribosomes are released upon encountering a bona fide stop codon.",
+          "We show that this metric accurately discriminates between protein-coding transcripts and all classes of known noncoding transcripts, including lincRNAs.",
+          "Taken together, these results argue that the large majority of lincRNAs do not function through encoded proteins."
+        ]
+      },
+      "cited_doc_ids": [
+        8426046
+      ]
+    },
+    {
+      "case_id": "E054-1024",
+      "source_split": "SciFact dev",
+      "claim_id": 1024,
+      "claim": "Recurrent mutations occur frequently within CTCF anchor sites adjacent to oncogenes.",
+      "documents": {
+        "5373138": [
+          "In this study, we describe the 3D chromosome regulatory landscape of human naive and primed embryonic stem cells.",
+          "To devise this map, we identified transcriptional enhancers and insulators in these cells and placed them within the context of cohesin-associated CTCF-CTCF loops using cohesin ChIA-PET data.",
+          "The CTCF-CTCF loops we identified form a chromosomal framework of insulated neighborhoods, which in turn form topologically associating domains (TADs) that are largely preserved during the transition between the naive and primed states.",
+          "Regulatory changes in enhancer-promoter interactions occur within insulated neighborhoods during cell state transition.",
+          "The CTCF anchor regions we identified are conserved across species, influence gene expression, and are a frequent site of mutations in cancer cells, underscoring their functional importance in cellular regulation.",
+          "These 3D regulatory maps of human pluripotent cells therefore provide a foundation for future interrogation of the relationships between chromosome structure and gene control in development and disease."
+        ]
+      },
+      "cited_doc_ids": [
+        5373138
+      ]
+    },
+    {
+      "case_id": "E054-219",
+      "source_split": "SciFact dev",
+      "claim_id": 219,
+      "claim": "CX3CR1 on the Th2 cells suppresses airway inflammation.",
+      "documents": {
+        "21366394": [
+          "Allergic asthma is a T helper type 2 (T(H)2)-dominated disease of the lung.",
+          "In people with asthma, a fraction of CD4(+) T cells express the CX3CL1 receptor, CX3CR1, and CX3CL1 expression is increased in airway smooth muscle, lung endothelium and epithelium upon allergen challenge.",
+          "Here we found that untreated CX3CR1-deficient mice or wild-type (WT) mice treated with CX3CR1-blocking reagents show reduced lung disease upon allergen sensitization and challenge.",
+          "Transfer of WT CD4(+) T cells into CX3CR1-deficient mice restored the cardinal features of asthma, and CX3CR1-blocking reagents prevented airway inflammation in CX3CR1-deficient recipients injected with WT T(H)2 cells.",
+          "We found that CX3CR1 signaling promoted T(H)2 survival in the inflamed lungs, and injection of B cell leukemia/lymphoma-2 protein (BCl-2)-transduced CX3CR1-deficient T(H)2 cells into CX3CR1-deficient mice restored asthma.",
+          "CX3CR1-induced survival was also observed for T(H)1 cells upon airway inflammation but not under homeostatic conditions or upon peripheral inflammation.",
+          "Therefore, CX3CR1 and CX3CL1 may represent attractive therapeutic targets in asthma."
+        ]
+      },
+      "cited_doc_ids": [
+        21366394
+      ]
+    },
+    {
+      "case_id": "E054-1163",
+      "source_split": "SciFact dev",
+      "claim_id": 1163,
+      "claim": "The DdrB protein from Deinococcus radiodurans is an alternative SSB.",
+      "documents": {
+        "15305881": [
+          "Deinococcus spp. are renowned for their amazing ability to recover rapidly from severe genomic fragmentation as a result of exposure to extreme levels of ionizing radiation or desiccation.",
+          "Despite having been originally characterized over 50 years ago, the mechanism underlying this remarkable repair process is still poorly understood.",
+          "Here, we report the 2.8 A structure of DdrB, a single-stranded DNA (ssDNA) binding protein unique to Deinococcus spp.",
+          "that is crucial for recovery following DNA damage.",
+          "DdrB forms a pentameric ring capable of binding single-stranded but not double-stranded DNA.",
+          "Unexpectedly, the crystal structure reveals that DdrB comprises a novel fold that is structurally and topologically distinct from all other single-stranded binding (SSB) proteins characterized to date.",
+          "The need for a unique ssDNA binding function in response to severe damage, suggests a distinct role for DdrB which may encompass not only standard SSB protein function in protection of ssDNA, but also more specialized roles in protein recruitment or DNA architecture maintenance.",
+          "Possible mechanisms of DdrB action in damage recovery are discussed."
+        ]
+      },
+      "cited_doc_ids": [
+        15305881
+      ]
+    },
+    {
+      "case_id": "E054-384",
+      "source_split": "SciFact dev",
+      "claim_id": 384,
+      "claim": "Epidemiological disease burden from noncommunicable diseases is more prevalent in low economic settings.",
+      "documents": {
+        "13770184": [
+          "BACKGROUND The Global Burden of Diseases, Injuries, and Risk Factors Study 2015 provides an up-to-date synthesis of the evidence for risk factor exposure and the attributable burden of disease.",
+          "By providing national and subnational assessments spanning the past 25 years, this study can inform debates on the importance of addressing risks in context.   \n",
+          "METHODS We used the comparative risk assessment framework developed for previous iterations of the Global Burden of Disease Study to estimate attributable deaths, disability-adjusted life-years (DALYs), and trends in exposure by age group, sex, year, and geography for 79 behavioural, environmental and occupational, and metabolic risks or clusters of risks from 1990 to 2015.",
+          "This study included 388 risk-outcome pairs that met World Cancer Research Fund-defined criteria for convincing or probable evidence.",
+          "We extracted relative risk and exposure estimates from randomised controlled trials, cohorts, pooled cohorts, household surveys, census data, satellite data, and other sources.",
+          "We used statistical models to pool data, adjust for bias, and incorporate covariates.",
+          "We developed a metric that allows comparisons of exposure across risk factors-the summary exposure value.",
+          "Using the counterfactual scenario of theoretical minimum risk level, we estimated the portion of deaths and DALYs that could be attributed to a given risk.",
+          "We decomposed trends in attributable burden into contributions from population growth, population age structure, risk exposure, and risk-deleted cause-specific DALY rates.",
+          "We characterised risk exposure in relation to a Socio-demographic Index (SDI).   \n",
+          "FINDINGS Between 1990 and 2015, global exposure to unsafe sanitation, household air pollution, childhood underweight, childhood stunting, and smoking each decreased by more than 25%.",
+          "Global exposure for several occupational risks, high body-mass index (BMI), and drug use increased by more than 25% over the same period.",
+          "All risks jointly evaluated in 2015 accounted for 57·8% (95% CI 56·6-58·8) of global deaths and 41·2% (39·8-42·8) of DALYs.",
+          "In 2015, the ten largest contributors to global DALYs among Level 3 risks were high systolic blood pressure (211·8 million [192·7 million to 231·1 million] global DALYs), smoking (148·6 million [134·2 million to 163·1 million]), high fasting plasma glucose (143·1 million [125·1 million to 163·5 million]), high BMI (120·1 million [83·8 million to 158·4 million]), childhood undernutrition (113·3 million [103·9 million to 123·4 million]), ambient particulate matter (103·1 million [90·8 million to 115·1 million]), high total cholesterol (88·7 million [74·6 million to 105·7 million]), household air pollution (85·6 million [66·7 million to 106·1 million]), alcohol use (85·0 million [77·2 million to 93·0 million]), and diets high in sodium (83·0 million [49·3 million to 127·5 million]).",
+          "From 1990 to 2015, attributable DALYs declined for micronutrient deficiencies, childhood undernutrition, unsafe sanitation and water, and household air pollution; reductions in risk-deleted DALY rates rather than reductions in exposure drove these declines.",
+          "Rising exposure contributed to notable increases in attributable DALYs from high BMI, high fasting plasma glucose, occupational carcinogens, and drug use.",
+          "Environmental risks and childhood undernutrition declined steadily with SDI; low physical activity, high BMI, and high fasting plasma glucose increased with SDI.",
+          "In 119 countries, metabolic risks, such as high BMI and fasting plasma glucose, contributed the most attributable DALYs in 2015.",
+          "Regionally, smoking still ranked among the leading five risk factors for attributable DALYs in 109 countries; childhood underweight and unsafe sex remained primary drivers of early death and disability in much of sub-Saharan Africa.   \n",
+          "INTERPRETATION Declines in some key environmental risks have contributed to declines in critical infectious diseases.",
+          "Some risks appear to be invariant to SDI.",
+          "Increasing risks, including high BMI, high fasting plasma glucose, drug use, and some occupational exposures, contribute to rising burden from some conditions, but also provide opportunities for intervention.",
+          "Some highly preventable risks, such as smoking, remain major causes of attributable DALYs, even as exposure is declining.",
+          "Public policy makers need to pay attention to the risks that are increasingly major contributors to global burden.   \n",
+          "FUNDING Bill & Melinda Gates Foundation."
+        ]
+      },
+      "cited_doc_ids": [
+        13770184
+      ]
+    },
+    {
+      "case_id": "E054-1385",
+      "source_split": "SciFact dev",
+      "claim_id": 1385,
+      "claim": "cSMAC formation enhances weak ligand signalling.",
+      "documents": {
+        "306006": [
+          "T cell activation is predicated on the interaction between the T cell receptor and peptide-major histocompatibility (pMHC) ligands.",
+          "The factors that determine the stimulatory potency of a pMHC molecule remain unclear.",
+          "We describe results showing that a peptide exhibiting many hallmarks of a weak agonist stimulates T cells to proliferate more than the wild-type agonist ligand.",
+          "An in silico approach suggested that the inability to form the central supramolecular activation cluster (cSMAC) could underlie the increased proliferation.",
+          "This conclusion was supported by experiments that showed that enhancing cSMAC formation reduced stimulatory capacity of the weak peptide.",
+          "Our studies highlight the fact that a complex interplay of factors determines the quality of a T cell antigen."
+        ]
+      },
+      "cited_doc_ids": [
+        306006
+      ]
+    },
+    {
+      "case_id": "E054-814",
+      "source_split": "SciFact dev",
+      "claim_id": 814,
+      "claim": "Mutations in G-Beta protein GNB2 are present in many cancers, resulting in loss of interaction with G-alpha subunits and concomitant activation of AKT pathway.",
+      "documents": {
+        "33387953": [
+          "Activating mutations in genes encoding G protein α (Gα) subunits occur in 4-5% of all human cancers, but oncogenic alterations in Gβ subunits have not been defined.",
+          "Here we demonstrate that recurrent mutations in the Gβ proteins GNB1 and GNB2 confer cytokine-independent growth and activate canonical G protein signaling.",
+          "Multiple mutations in GNB1 affect the protein interface that binds Gα subunits as well as downstream effectors and disrupt Gα interactions with the Gβγ dimer.",
+          "Different mutations in Gβ proteins clustered partly on the basis of lineage; for example, all 11 GNB1 K57 mutations were in myeloid neoplasms, and seven of eight GNB1 I80 mutations were in B cell neoplasms.",
+          "Expression of patient-derived GNB1 variants in Cdkn2a-deficient mouse bone marrow followed by transplantation resulted in either myeloid or B cell malignancies.",
+          "In vivo treatment with the dual PI3K-mTOR inhibitor BEZ235 suppressed GNB1-induced signaling and markedly increased survival.",
+          "In several human tumors, mutations in the gene encoding GNB1 co-occurred with oncogenic kinase alterations, including the BCR-ABL fusion protein, the V617F substitution in JAK2 and the V600K substitution in BRAF.",
+          "Coexpression of patient-derived GNB1 variants with these mutant kinases resulted in inhibitor resistance in each context.",
+          "Thus, GNB1 and GNB2 alterations confer transformed and resistance phenotypes across a range of human tumors and may be targetable with inhibitors of G protein signaling."
+        ]
+      },
+      "cited_doc_ids": [
+        33387953
+      ]
+    },
+    {
+      "case_id": "E054-770",
+      "source_split": "SciFact dev",
+      "claim_id": 770,
+      "claim": "Metastatic colorectal cancer treated with a single agent fluoropyrimidines resulted in reduced efficacy and lower quality of life when compared with oxaliplatin-based chemotherapy in elderly patients.",
+      "documents": {
+        "15476777": [
+          "BACKGROUND Elderly and frail patients with cancer, although often treated with chemotherapy, are under-represented in clinical trials.",
+          "We designed FOCUS2 to investigate reduced-dose chemotherapy options and to seek objective predictors of outcome in frail patients with advanced colorectal cancer.   \n",
+          "METHODS We undertook an open, 2 × 2 factorial trial in 61 UK centres for patients with previously untreated advanced colorectal cancer who were considered unfit for full-dose chemotherapy.",
+          "After comprehensive health assessment (CHA), patients were randomly assigned by minimisation to: 48-h intravenous fluorouracil with levofolinate (group A); oxaliplatin and fluorouracil (group B); capecitabine (group C); or oxaliplatin and capecitabine (group D).",
+          "Treatment allocation was not masked.",
+          "Starting doses were 80% of standard doses, with discretionary escalation to full dose after 6 weeks.",
+          "The two primary outcome measures were: addition of oxaliplatin ([A vs B] + [C vs D]), assessed with progression-free survival (PFS); and substitution of fluorouracil with capecitabine ([A vs C] + [B vs D]), assessed by change from baseline to 12 weeks in global quality of life (QoL).",
+          "Analysis was by intention to treat.",
+          "Baseline clinical and CHA data were modelled against outcomes with a novel composite measure, overall treatment utility (OTU).",
+          "This study is registered, number ISRCTN21221452.   \n",
+          "FINDINGS 459 patients were randomly assigned (115 to each of groups A-C, 114 to group D).",
+          "Factorial comparison of addition of oxaliplatin versus no addition suggested some improvement in PFS, but the finding was not significant (median 5·8 months [IQR 3·3-7·5] vs 4·5 months [2·8-6·4]; hazard ratio 0·84, 95% CI 0·69-1·01, p=0·07).",
+          "Replacement of fluorouracil with capecitabine did not improve global QoL: 69 of 124 (56%) patients receiving fluorouracil reported improvement in global QoL compared with 69 of 123 (56%) receiving capecitabine.",
+          "The risk of having any grade 3 or worse toxic effect was not significantly increased with oxaliplatin (83/219 [38%] vs 70/221 [32%]; p=0·17), but was higher with capecitabine than with fluorouracil (88/222 [40%] vs 65/218 [30%]; p=0·03).",
+          "In multivariable analysis, fewer baseline symptoms (odds ratio 1·32, 95% CI 1·14-1·52), less widespread disease (1·51, 1·05-2·19), and use of oxaliplatin (0·57, 0·39-0·82) were predictive of better OTU.   \n",
+          "INTERPRETATION FOCUS2 shows that with an appropriate design, including reduced starting doses of chemotherapy, frail and elderly patients can participate in a randomised controlled trial.",
+          "On balance, a combination including oxaliplatin was preferable to single-agent fluoropyrimidines, although the primary endpoint of PFS was not met.",
+          "Capecitabine did not improve QoL compared with fluorouracil.",
+          "Comprehensive baseline assessment holds promise as an objective predictor of treatment benefit.   \n",
+          "FUNDING Cancer Research UK and the Medical Research Council."
+        ]
+      },
+      "cited_doc_ids": [
+        15476777
+      ]
+    },
+    {
+      "case_id": "E054-577",
+      "source_split": "SciFact dev",
+      "claim_id": 577,
+      "claim": "In mice, P. chabaudi parasites are able to proliferate faster early in infection when inoculated at lower numbers than when inoculated at high numbers.",
+      "documents": {
+        "5289038": [
+          "Immune clearance and resource limitation (via red blood cell depletion) shape the peaks and troughs of malaria parasitemia, which in turn affect disease severity and transmission.",
+          "Quantitatively partitioning the relative roles of these effects through time is challenging.",
+          "Using data from rodent malaria, we estimated the effective propagation number, which reflects the relative importance of contrasting within-host control mechanisms through time and is sensitive to the inoculating parasite dose.",
+          "Our analysis showed that the capacity of innate responses to restrict initial parasite growth saturates with parasite dose and that experimentally enhanced innate immunity can affect parasite density indirectly via resource depletion.",
+          "Such a statistical approach offers a tool to improve targeting of drugs or vaccines for human therapy by revealing the dynamics and interactions of within-host regulatory mechanisms."
+        ]
+      },
+      "cited_doc_ids": [
+        5289038
+      ]
+    },
+    {
+      "case_id": "E054-385",
+      "source_split": "SciFact dev",
+      "claim_id": 385,
+      "claim": "Epigenetic modulating agents (EMAs) modulate antitumor immune response in a cancer model system.",
+      "documents": {
+        "9955779": [
+          "Combining DNA-demethylating agents (DNA methyltransferase inhibitors [DNMTis]) with histone deacetylase inhibitors (HDACis) holds promise for enhancing cancer immune therapy.",
+          "Herein, pharmacologic and isoform specificity of HDACis are investigated to guide their addition to a DNMTi, thus devising a new, low-dose, sequential regimen that imparts a robust anti-tumor effect for non-small-cell lung cancer (NSCLC).",
+          "Using in-vitro-treated NSCLC cell lines, we elucidate an interferon α/β-based transcriptional program with accompanying upregulation of antigen presentation machinery, mediated in part through double-stranded RNA (dsRNA) induction.",
+          "This is accompanied by suppression of MYC signaling and an increase in the T cell chemoattractant CCL5.",
+          "Use of this combination treatment schema in mouse models of NSCLC reverses tumor immune evasion and modulates T cell exhaustion state towards memory and effector T cell phenotypes.",
+          "Key correlative science metrics emerge for an upcoming clinical trial, testing enhancement of immune checkpoint therapy for NSCLC."
+        ],
+        "9767444": [
+          "Ovarian cancer is the most lethal of all gynecological cancers, and there is an urgent unmet need to develop new therapies.",
+          "Epithelial ovarian cancer (EOC) is characterized by an immune suppressive microenvironment, and response of ovarian cancers to immune therapies has thus far been disappointing.",
+          "We now find, in a mouse model of EOC, that clinically relevant doses of DNA methyltransferase and histone deacetylase inhibitors (DNMTi and HDACi, respectively) reduce the immune suppressive microenvironment through type I IFN signaling and improve response to immune checkpoint therapy.",
+          "These data indicate that the type I IFN response is required for effective in vivo antitumorigenic actions of the DNMTi 5-azacytidine (AZA).",
+          "Through type I IFN signaling, AZA increases the numbers of CD45+ immune cells and the percentage of active CD8+ T and natural killer (NK) cells in the tumor microenvironment, while reducing tumor burden and extending survival.",
+          "AZA also increases viral defense gene expression in both tumor and immune cells, and reduces the percentage of macrophages and myeloid-derived suppressor cells in the tumor microenvironment.",
+          "The addition of an HDACi to AZA enhances the modulation of the immune microenvironment, specifically increasing T and NK cell activation and reducing macrophages over AZA treatment alone, while further increasing the survival of the mice.",
+          "Finally, a triple combination of DNMTi/HDACi plus the immune checkpoint inhibitor α-PD-1 provides the best antitumor effect and longest overall survival, and may be an attractive candidate for future clinical trials in ovarian cancer."
+        ]
+      },
+      "cited_doc_ids": [
+        9955779,
+        9767444
+      ]
+    },
+    {
+      "case_id": "E054-560",
+      "source_split": "SciFact dev",
+      "claim_id": 560,
+      "claim": "Immune responses result in the development of inflammatory Th17 cells and anti-inflammatory iTregs.",
+      "documents": {
+        "40096222": [
+          "Mice lacking junctional adhesion molecule A (JAM-A, encoded by F11r) exhibit enhanced intestinal epithelial permeability, bacterial translocation, and elevated colonic lymphocyte numbers, yet do not develop colitis.",
+          "To investigate the contribution of adaptive immune compensation in response to increased intestinal epithelial permeability, we examined the susceptibility of F11r(-/-)Rag1(-/-) mice to acute colitis.",
+          "Although negligible contributions of adaptive immunity in F11r(+/+)Rag1(-/-) mice were observed, F11r(-/-)Rag1(-/-) mice exhibited increased microflora-dependent colitis.",
+          "Elimination of T cell subsets and cytokine analyses revealed a protective role for TGF-β-producing CD4(+) T cells in F11r(-/-) mice.",
+          "Additionally, loss of JAM-A resulted in elevated mucosal and serum IgA that was dependent upon CD4(+) T cells and TGF-β.",
+          "Absence of IgA in F11r(+/+)Igha(-/-) mice did not affect disease, whereas F11r(-/-)Igha(-/-) mice displayed markedly increased susceptibility to acute injury-induced colitis.",
+          "These data establish a role for adaptive immune-mediated protection from acute colitis under conditions of intestinal epithelial barrier compromise."
+        ]
+      },
+      "cited_doc_ids": [
+        40096222
+      ]
+    },
+    {
+      "case_id": "E054-298",
+      "source_split": "SciFact dev",
+      "claim_id": 298,
+      "claim": "Cytochrome c is released from the mitochondrial intermembrane space to cytosol during apoptosis.",
+      "documents": {
+        "39381118": [
+          "Apoptosis that proceeds via the mitochondrial pathway involves mitochondrial outer membrane permeabilization (MOMP), responsible for the release of cytochrome c and other proteins of the mitochondrial intermembrane space.",
+          "This essential step is controlled and mediated by proteins of the Bcl-2 family.",
+          "The proapoptotic proteins Bax and Bak are required for MOMP, while the antiapoptotic Bcl-2 proteins, including Bcl-2, Bcl-xL, Mcl-1, and others, prevent MOMP.",
+          "Different proapoptotic BH3-only proteins act to interfere with the function of the antiapoptotic Bcl-2 members and/or activate Bax and Bak.",
+          "Here, we discuss an emerging view, proposed by Certo et al. in this issue of Cancer Cell, on how these interactions result in MOMP and apoptosis."
+        ]
+      },
+      "cited_doc_ids": [
+        39381118
+      ]
+    },
+    {
+      "case_id": "E054-1196",
+      "source_split": "SciFact dev",
+      "claim_id": 1196,
+      "claim": "The availability of safe places to study is effective at decreasing homelessness.",
+      "documents": {
+        "25649714": [
+          "OBJECTIVE To establish the mental health needs of homeless children and families before and after rehousing.   \n",
+          "DESIGN Cross sectional, longitudinal study.   \n",
+          "SETTING City of Birmingham.   ",
+          "SUBJECTS 58 rehoused families with 103 children aged 2-16 years and 21 comparison families of low socioeconomic status in stable housing, with 54 children.   \n",
+          "MAIN OUTCOME MEASURES Children's mental health problems and level of communication; mothers' mental health problems and social support one year after rehousing.   \n",
+          "RESULTS Mental health problems remained significantly higher in rehoused mothers and their children than in the comparison group (mothers 26% v 5%, P = 0.04; children 39% v 11%, P = 0.0003).",
+          "Homeless mothers continued to have significantly less social support at follow up.",
+          "Mothers with a history of abuse and poor social integration were more likely to have children with persistent mental health problems.   \n",
+          "CONCLUSIONS Homeless families have a high level of complex needs that cannot be met by conventional health services and arrangements.",
+          "Local strategies for rapid rehousing into permanent accommodation, effective social support and health care for parents and children, and protection from violence and intimidation should be developed and implemented."
+        ]
+      },
+      "cited_doc_ids": [
+        25649714
+      ]
+    },
+    {
+      "case_id": "E054-1146",
+      "source_split": "SciFact dev",
+      "claim_id": 1146,
+      "claim": "Teaching hospitals do not provide better care than non-teaching hospitals.",
+      "documents": {
+        "13906581": [
+          "Background  Extensive debate exists in the healthcare community over whether outcomes of medical care at teaching hospitals and other healthcare units are better or worse than those at the respective nonteaching ones.",
+          "Thus, our goal was to systematically evaluate the evidence pertaining to this question.      ",
+          "Methods and Findings  We reviewed all studies that compared teaching versus nonteaching healthcare structures for mortality or any other patient outcome, regardless of health condition.",
+          "Studies were retrieved from PubMed, contact with experts, and literature cross-referencing.",
+          "Data were extracted on setting, patients, data sources, author affiliations, definition of compared groups, types of diagnoses considered, adjusting covariates, and estimates of effect for mortality and for each other outcome.",
+          "Overall, 132 eligible studies were identified, including 93 on mortality and 61 on other eligible outcomes (22 addressed both).",
+          "Synthesis of the available adjusted estimates on mortality yielded a summary relative risk of 0.96 (95% confidence interval [CI], 0.93–1.00) for teaching versus nonteaching healthcare structures and 1.04 (95% CI, 0.99–1.10) for minor teaching versus nonteaching ones.",
+          "There was considerable heterogeneity between studies (I2 = 72% for the main analysis).",
+          "Results were similar in studies using clinical and those using administrative databases.",
+          "No differences were seen in the 14 studies fully adjusting for volume/experience, severity, and comorbidity (relative risk 1.01).",
+          "Smaller studies did not differ in their results from larger studies.",
+          "Differences were seen for some diagnoses (e.g., significantly better survival for breast cancer and cerebrovascular accidents in teaching hospitals and significantly better survival from cholecystectomy in nonteaching hospitals), but these were small in magnitude.",
+          "Other outcomes were diverse, but typically teaching healthcare structures did not do better than nonteaching ones.      ",
+          "Conclusions  The available data are limited by their nonrandomized design, but overall they do not suggest that a healthcare facility's teaching status on its own markedly improves or worsens patient outcomes.",
+          "Differences for specific diseases cannot be excluded, but are likely to be small."
+        ]
+      },
+      "cited_doc_ids": [
+        13906581
+      ]
+    },
+    {
+      "case_id": "E054-684",
+      "source_split": "SciFact dev",
+      "claim_id": 684,
+      "claim": "Lack of clpC does not affect sporulation efficiency in Bacillus subtilis cells.",
+      "documents": {
+        "4942718": [
+          "The differentiation of the bacterium Bacillus subtilis into a dormant spore is among the most well-characterized developmental pathways in biology.",
+          "Classical genetic screens performed over the past half century identified scores of factors involved in every step of this morphological process.",
+          "More recently, transcriptional profiling uncovered additional sporulation-induced genes required for successful spore development.",
+          "Here, we used transposon-sequencing (Tn-seq) to assess whether there were any sporulation genes left to be discovered.",
+          "Our screen identified 133 out of the 148 genes with known sporulation defects.",
+          "Surprisingly, we discovered 24 additional genes that had not been previously implicated in spore formation.",
+          "To investigate their functions, we used fluorescence microscopy to survey early, middle, and late stages of differentiation of null mutants from the B. subtilis ordered knockout collection.",
+          "This analysis identified mutants that are delayed in the initiation of sporulation, defective in membrane remodeling, and impaired in spore maturation.",
+          "Several mutants had novel sporulation phenotypes.",
+          "We performed in-depth characterization of two new factors that participate in cell-cell signaling pathways during sporulation.",
+          "One (SpoIIT) functions in the activation of σE in the mother cell; the other (SpoIIIL) is required for σG activity in the forespore.",
+          "Our analysis also revealed that as many as 36 sporulation-induced genes with no previously reported mutant phenotypes are required for timely spore maturation.",
+          "Finally, we discovered a large set of transposon insertions that trigger premature initiation of sporulation.",
+          "Our results highlight the power of Tn-seq for the discovery of new genes and novel pathways in sporulation and, combined with the recently completed null mutant collection, open the door for similar screens in other, less well-characterized processes."
+        ]
+      },
+      "cited_doc_ids": [
+        4942718
+      ]
+    },
+    {
+      "case_id": "E054-163",
+      "source_split": "SciFact dev",
+      "claim_id": 163,
+      "claim": "Bariatric surgery has a positive impact on mental health.",
+      "documents": {
+        "18872233": [
+          "IMPORTANCE Bariatric surgery is associated with sustained weight loss and improved physical health status for severely obese individuals.",
+          "Mental health conditions may be common among patients seeking bariatric surgery; however, the prevalence of these conditions and whether they are associated with postoperative outcomes remains unknown.   \n",
+          "OBJECTIVE To determine the prevalence of mental health conditions among bariatric surgery candidates and recipients, to evaluate the association between preoperative mental health conditions and health outcomes following bariatric surgery, and to evaluate the association between surgery and the clinical course of mental health conditions.   \n",
+          "DATA SOURCES We searched PubMed, MEDLINE on OVID, and PsycINFO for studies published between January 1988 and November 2015.",
+          "Study quality was assessed using an adapted tool for risk of bias; quality of evidence was rated based on GRADE (Grading of Recommendations Assessment, Development and Evaluation) criteria.   \n",
+          "FINDINGS We identified 68 publications meeting inclusion criteria: 59 reporting the prevalence of preoperative mental health conditions (65,363 patients) and 27 reporting associations between preoperative mental health conditions and postoperative outcomes (50,182 patients).",
+          "Among patients seeking and undergoing bariatric surgery, the most common mental health conditions, based on random-effects estimates of prevalence, were depression (19% [95% CI, 14%-25%]) and binge eating disorder (17% [95% CI, 13%-21%]).",
+          "There was conflicting evidence regarding the association between preoperative mental health conditions and postoperative weight loss.",
+          "Neither depression nor binge eating disorder was consistently associated with differences in weight outcomes.",
+          "Bariatric surgery was, however, consistently associated with postoperative decreases in the prevalence of depression (7 studies; 8%-74% decrease) and the severity of depressive symptoms (6 studies; 40%-70% decrease).   \n",
+          "CONCLUSIONS AND RELEVANCE Mental health conditions are common among bariatric surgery patients-in particular, depression and binge eating disorder.",
+          "There is inconsistent evidence regarding the association between preoperative mental health conditions and postoperative weight loss.",
+          "Moderate-quality evidence supports an association between bariatric surgery and lower rates of depression postoperatively."
+        ]
+      },
+      "cited_doc_ids": [
+        18872233
+      ]
+    },
+    {
+      "case_id": "E054-216",
+      "source_split": "SciFact dev",
+      "claim_id": 216,
+      "claim": "CX3CR1 on the Th2 cells impairs T cell survival",
+      "documents": {
+        "21366394": [
+          "Allergic asthma is a T helper type 2 (T(H)2)-dominated disease of the lung.",
+          "In people with asthma, a fraction of CD4(+) T cells express the CX3CL1 receptor, CX3CR1, and CX3CL1 expression is increased in airway smooth muscle, lung endothelium and epithelium upon allergen challenge.",
+          "Here we found that untreated CX3CR1-deficient mice or wild-type (WT) mice treated with CX3CR1-blocking reagents show reduced lung disease upon allergen sensitization and challenge.",
+          "Transfer of WT CD4(+) T cells into CX3CR1-deficient mice restored the cardinal features of asthma, and CX3CR1-blocking reagents prevented airway inflammation in CX3CR1-deficient recipients injected with WT T(H)2 cells.",
+          "We found that CX3CR1 signaling promoted T(H)2 survival in the inflamed lungs, and injection of B cell leukemia/lymphoma-2 protein (BCl-2)-transduced CX3CR1-deficient T(H)2 cells into CX3CR1-deficient mice restored asthma.",
+          "CX3CR1-induced survival was also observed for T(H)1 cells upon airway inflammation but not under homeostatic conditions or upon peripheral inflammation.",
+          "Therefore, CX3CR1 and CX3CL1 may represent attractive therapeutic targets in asthma."
+        ]
+      },
+      "cited_doc_ids": [
+        21366394
+      ]
+    },
+    {
+      "case_id": "E054-249",
+      "source_split": "SciFact dev",
+      "claim_id": 249,
+      "claim": "Chenodeosycholic acid treatment reduces whole-body energy expenditure.",
+      "documents": {
+        "1568684": [
+          "The interest in brown adipose tissue (BAT) as a target to combat metabolic disease has recently been renewed with the discovery of functional BAT in humans.",
+          "In rodents, BAT can be activated by bile acids, which activate type 2 iodothyronine deiodinase (D2) in BAT via the G-coupled protein receptor TGR5, resulting in increased oxygen consumption and energy expenditure.",
+          "Here we examined the effects of oral supplementation of the bile acid chenodeoxycholic acid (CDCA) on human BAT activity.",
+          "Treatment of 12 healthy female subjects with CDCA for 2 days resulted in increased BAT activity.",
+          "Whole-body energy expenditure was also increased upon CDCA treatment.",
+          "In vitro treatment of primary human brown adipocytes derived with CDCA or specific TGR5 agonists increased mitochondrial uncoupling and D2 expression, an effect that was absent in human primary white adipocytes.",
+          "These findings identify bile acids as a target to activate BAT in humans."
+        ]
+      },
+      "cited_doc_ids": [
+        1568684
+      ]
+    },
+    {
+      "case_id": "E054-554",
+      "source_split": "SciFact dev",
+      "claim_id": 554,
+      "claim": "Immune complex triggered cell death leads to extracellular release of neutrophil protein HMGB1.",
+      "documents": {
+        "1049501": [
+          "Neutrophil extracellular traps (NETs) are implicated in autoimmunity, but how they are generated and their roles in sterile inflammation remain unclear.",
+          "Ribonucleoprotein immune complexes (RNP ICs), inducers of NETosis, require mitochondrial reactive oxygen species (ROS) for maximal NET stimulation.",
+          "After RNP IC stimulation of neutrophils, mitochondria become hypopolarized and translocate to the cell surface.",
+          "Extracellular release of oxidized mitochondrial DNA is proinflammatory in vitro, and when this DNA is injected into mice, it stimulates type I interferon (IFN) signaling through a pathway dependent on the DNA sensor STING.",
+          "Mitochondrial ROS are also necessary for spontaneous NETosis of low-density granulocytes from individuals with systemic lupus erythematosus.",
+          "This was also observed in individuals with chronic granulomatous disease, who lack NADPH oxidase activity but still develop autoimmunity and type I IFN signatures.",
+          "Mitochondrial ROS inhibition in vivo reduces disease severity and type I IFN responses in a mouse model of lupus.",
+          "Together, these findings highlight a role for mitochondria in the generation not only of NETs but also of pro-inflammatory oxidized mitochondrial DNA in autoimmune diseases."
+        ]
+      },
+      "cited_doc_ids": [
+        1049501
+      ]
+    },
+    {
+      "case_id": "E054-887",
+      "source_split": "SciFact dev",
+      "claim_id": 887,
+      "claim": "Only a minority of cells survive development after differentiation into stress-resistant spores.",
+      "documents": {
+        "18855191": [
+          "Social organisms that cooperate with some members of their own species, such as close relatives, may fail to cooperate with other genotypes of the same species.",
+          "Such noncooperation may take the form of outright antagonism or social exploitation.",
+          "Myxococcus xanthus is a highly social prokaryote that cooperatively develops into spore-bearing, multicellular fruiting bodies in response to starvation.",
+          "Here we have characterized the nature of social interactions among nine developmentally proficient strains of M. xanthus isolated from spatially distant locations.",
+          "Strains were competed against one another in all possible pairwise combinations during starvation-induced development.",
+          "In most pairings, at least one competitor exhibited strong antagonism toward its partner and a majority of mixes showed bidirectional antagonism that decreased total spore production, even to the point of driving whole populations to extinction.",
+          "Differential response to mixing was the primary determinant of competitive superiority rather than the sporulation efficiencies of unmixed populations.",
+          "In some competitive pairings, the dominant partner sporulated more efficiently in mixed populations than in clonal isolation.",
+          "This finding represents a novel form of exploitation in bacteria carried out by socially competent genotypes and is the first documentation of social exploitation among natural bacterial isolates.",
+          "Patterns of antagonistic superiority among these strains form a highly linear dominance hierarchy.",
+          "At least some competition pairs construct chimeric, rather than segregated, fruiting bodies.",
+          "The cooperative prokaryote M. xanthus has diverged into a large number of distinct social types that cooperate with clone-mates but exhibit intense antagonism toward distinct social types of the same species.",
+          "Most lengthy migration events in nature may thus result in strong antagonism between migratory and resident populations, and this antagonism may have large effects on local population sizes and dynamics.",
+          "Intense mutual antagonism appears to be more prevalent in this prokaryotic social species than has been observed in the eukaryotic social slime mold Dictyostelium discoideum, which also exhibits multicellular development.",
+          "The finding of several cases of facultative social exploitation among these natural isolates suggests that such exploitation may occur frequently in nature in many prokaryotes with cooperative traits."
+        ]
+      },
+      "cited_doc_ids": [
+        18855191
+      ]
+    },
+    {
+      "case_id": "E054-42",
+      "source_split": "SciFact dev",
+      "claim_id": 42,
+      "claim": "A high microerythrocyte count raises vulnerability to severe anemia in homozygous alpha (+)- thalassemia trait subjects.",
+      "documents": {
+        "18174210": [
+          "BACKGROUND The heritable haemoglobinopathy alpha(+)-thalassaemia is caused by the reduced synthesis of alpha-globin chains that form part of normal adult haemoglobin (Hb).",
+          "Individuals homozygous for alpha(+)-thalassaemia have microcytosis and an increased erythrocyte count.",
+          "Alpha(+)-thalassaemia homozygosity confers considerable protection against severe malaria, including severe malarial anaemia (SMA) (Hb concentration < 50 g/l), but does not influence parasite count.",
+          "We tested the hypothesis that the erythrocyte indices associated with alpha(+)-thalassaemia homozygosity provide a haematological benefit during acute malaria.   \n",
+          "METHODS AND FINDINGS Data from children living on the north coast of Papua New Guinea who had participated in a case-control study of the protection afforded by alpha(+)-thalassaemia against severe malaria were reanalysed to assess the genotype-specific reduction in erythrocyte count and Hb levels associated with acute malarial disease.",
+          "We observed a reduction in median erythrocyte count of approximately 1.5 x 10(12)/l in all children with acute falciparum malaria relative to values in community children (p < 0.001).",
+          "We developed a simple mathematical model of the linear relationship between Hb concentration and erythrocyte count.",
+          "This model predicted that children homozygous for alpha(+)-thalassaemia lose less Hb than children of normal genotype for a reduction in erythrocyte count of >1.1 x 10(12)/l as a result of the reduced mean cell Hb in homozygous alpha(+)-thalassaemia.",
+          "In addition, children homozygous for alpha(+)-thalassaemia require a 10% greater reduction in erythrocyte count than children of normal genotype (p = 0.02) for Hb concentration to fall to 50 g/l, the cutoff for SMA.",
+          "We estimated that the haematological profile in children homozygous for alpha(+)-thalassaemia reduces the risk of SMA during acute malaria compared to children of normal genotype (relative risk 0.52; 95% confidence interval [CI] 0.24-1.12, p = 0.09).   \n",
+          "CONCLUSIONS The increased erythrocyte count and microcytosis in children homozygous for alpha(+)-thalassaemia may contribute substantially to their protection against SMA.",
+          "A lower concentration of Hb per erythrocyte and a larger population of erythrocytes may be a biologically advantageous strategy against the significant reduction in erythrocyte count that occurs during acute infection with the malaria parasite Plasmodium falciparum.",
+          "This haematological profile may reduce the risk of anaemia by other Plasmodium species, as well as other causes of anaemia.",
+          "Other host polymorphisms that induce an increased erythrocyte count and microcytosis may confer a similar advantage."
+        ]
+      },
+      "cited_doc_ids": [
+        18174210
+      ]
+    },
+    {
+      "case_id": "E054-113",
+      "source_split": "SciFact dev",
+      "claim_id": 113,
+      "claim": "Angiotensin converting enzyme inhibitors are associated with increased risk for functional renal insufficiency.",
+      "documents": {
+        "6157837": [
+          "Angiotensin converting enzyme (ACE) inhibitors are now one of the most frequently used classes of antihypertensive drugs.",
+          "Beyond their utility in the management of hypertension, their use has been extended to the long-term management of patients with congestive heart failure (CHF), as well as diabetic and nondiabetic nephropathies.",
+          "Although ACE inhibitor therapy usually improves renal blood flow (RBF) and sodium excretion rates in CHF and reduces the rate of progressive renal injury in chronic renal disease, its use can also be associated with a syndrome of “functional renal insufficiency” and/or hyperkalemia.",
+          "This form of acute renal failure (ARF) most commonly develops shortly after initiation of ACE inhibitor therapy but can be observed after months or years of therapy, even in the absence of prior ill effects.",
+          "ARF is most likely to occur when renal perfusion pressure cannot be sustained because of substantial decreases in mean arterial pressure (MAP) or when glomerular filtration rate (GFR) is highly angiotensin II (Ang II) dependent.",
+          "Conditions that predict an adverse hemodynamic effect of ACE inhibitors in patients with CHF are preexisting hypotension and low cardiac filling pressures.",
+          "The GFR is especially dependent on Ang II during extracellular fluid (ECF) volume depletion, high-grade bilateral renal artery stenosis, or stenosis of a dominant or single kidney, as in a renal transplant recipient.",
+          "Understanding the pathophysiological mechanisms and the common risk factors for ACE inhibitor–induced functional ARF is critical, because preventive strategies for ARF exist, and if effectively used, they may permit use of these compounds in a less restricted fashion.  ",
+          "Under normal physiological conditions, renal autoregulation adjusts renal vascular resistance, so that RBF and GFR remain constant over a wide range of MAPs.1 The intrinsic renal autoregulation mechanism is adjusted by Ang II and the sympathetic nervous system.",
+          "When renal perfusion pressure falls (as in …"
+        ]
+      },
+      "cited_doc_ids": [
+        6157837
+      ]
+    },
+    {
+      "case_id": "E054-1389",
+      "source_split": "SciFact dev",
+      "claim_id": 1389,
+      "claim": "mTORC2 regulates intracellular cysteine levels through xCT inhibition.",
+      "documents": {
+        "23895668": [
+          "Mutations in cancer reprogram amino acid metabolism to drive tumor growth, but the molecular mechanisms are not well understood.",
+          "Using an unbiased proteomic screen, we identified mTORC2 as a critical regulator of amino acid metabolism in cancer via phosphorylation of the cystine-glutamate antiporter xCT.",
+          "mTORC2 phosphorylates serine 26 at the cytosolic N terminus of xCT, inhibiting its activity.",
+          "Genetic inhibition of mTORC2, or pharmacologic inhibition of the mammalian target of rapamycin (mTOR) kinase, promotes glutamate secretion, cystine uptake, and incorporation into glutathione, linking growth factor receptor signaling with amino acid uptake and utilization.",
+          "These results identify an unanticipated mechanism regulating amino acid metabolism in cancer, enabling tumor cells to adapt to changing environmental conditions."
+        ]
+      },
+      "cited_doc_ids": [
+        23895668
+      ]
+    },
+    {
+      "case_id": "E054-528",
+      "source_split": "SciFact dev",
+      "claim_id": 528,
+      "claim": "Human T-lymphotropic virus type-I-associated myelopathy / tropical spastic paraparesis (HAM/TSP) patients produce Immunoglobulin G (IgG) antibodies which cross-react with an immunodominant epitope in Tax.",
+      "documents": {
+        "5476778": [
+          "One hypothesis that couples infection with autoimmune disease is molecular mimicry.",
+          "Molecular mimicry is characterized by an immune response to an environmental agent that cross-reacts with a host antigen, resulting in disease.",
+          "This hypothesis has been implicated in the pathogenesis of diabetes, lupus and multiple sclerosis (MS).",
+          "There is limited direct evidence linking causative agents with pathogenic immune reactions in these diseases.",
+          "Our study establishes a clear link between viral infection, autoimmunity and neurological disease in humans.",
+          "As a model for molecular mimicry, we studied patients with human T-lymphotropic virus type 1 (HTLV-1)-associated myelopathy/tropical spastic paraparesis (HAM/TSP), a disease that can be indistinguishable from MS (refs.",
+          "5,6,7).",
+          "HAM/TSP patients develop antibodies to neurons.",
+          "We hypothesized these antibodies would identify a central nervous system (CNS) autoantigen.",
+          "Immunoglobulin G isolated from HAM/TSP patients identified heterogeneous nuclear ribonuclear protein-A1 (hnRNP-A1) as the autoantigen.",
+          "Antibodies to hnRNP-A1 cross-reacted with HTLV-1-tax, the immune response to which is associated with HAM/TSP (refs.",
+          "5,9).",
+          "Immunoglobulin G specifically stained human Betz cells, whose axons are preferentially damaged.",
+          "Infusion of autoantibodies in brain sections inhibited neuronal firing, indicative of their pathogenic nature.",
+          "These data demonstrate the importance of molecular mimicry between an infecting agent and hnRNP-A1 in autoimmune disease of the CNS."
+        ]
+      },
+      "cited_doc_ids": [
+        5476778
+      ]
+    },
+    {
+      "case_id": "E054-1344",
+      "source_split": "SciFact dev",
+      "claim_id": 1344,
+      "claim": "Up-regulation of the p53 pathway and related molecular events casues cancer resistance and results in a significantly shortened lifespan marked by senescent cells and accelerated organismal aging.",
+      "documents": {
+        "9559146": [
+          "Cells from organisms with renewable tissues can permanently withdraw from the cell cycle in response to diverse stress, including dysfunctional telomeres, DNA damage, strong mitogenic signals, and disrupted chromatin.",
+          "This response, termed cellular senescence, is controlled by the p53 and RB tumor suppressor proteins and constitutes a potent anticancer mechanism.",
+          "Nonetheless, senescent cells acquire phenotypic changes that may contribute to aging and certain age-related diseases, including late-life cancer.",
+          "Thus, the senescence response may be antagonistically pleiotropic, promoting early-life survival by curtailing the development of cancer but eventually limiting longevity as dysfunctional senescent cells accumulate."
+        ]
+      },
+      "cited_doc_ids": [
+        9559146
+      ]
+    },
+    {
+      "case_id": "E054-294",
+      "source_split": "SciFact dev",
+      "claim_id": 294,
+      "claim": "Crossover hot spots are not found within gene promoters in Saccharomyces cerevisiae.",
+      "documents": {
+        "10874408": [
+          "DNA double-strand breaks (DSBs), which are formed by the Spo11 protein, initiate meiotic recombination.",
+          "Previous DSB-mapping studies have used rad50S or sae2Δ mutants, which are defective in break processing, to accumulate Spo11-linked DSBs, and report large (≥ 50 kb) “DSB-hot” regions that are separated by “DSB-cold” domains of similar size.",
+          "Substantial recombination occurs in some DSB-cold regions, suggesting that DSB patterns are not normal in rad50S or sae2Δ mutants.",
+          "We therefore developed a novel method to map genome-wide, single-strand DNA (ssDNA)–associated DSBs that accumulate in processing-capable, repair-defective dmc1Δ and dmc1Δ rad51Δ mutants.",
+          "DSBs were observed at known hot spots, but also in most previously identified “DSB-cold” regions, including near centromeres and telomeres.",
+          "Although approximately 40% of the genome is DSB-cold in rad50S mutants, analysis of meiotic ssDNA from dmc1Δ shows that most of these regions have substantial DSB activity.",
+          "Southern blot assays of DSBs in selected regions in dmc1Δ, rad50S, and wild-type cells confirm these findings.",
+          "Thus, DSBs are distributed much more uniformly than was previously believed.",
+          "Comparisons of DSB signals in dmc1, dmc1 rad51, and dmc1 spo11 mutant strains identify Dmc1 as a critical strand-exchange activity genome-wide, and confirm previous conclusions that Spo11-induced lesions initiate all meiotic recombination."
+        ]
+      },
+      "cited_doc_ids": [
+        10874408
+      ]
+    },
+    {
+      "case_id": "E054-587",
+      "source_split": "SciFact dev",
+      "claim_id": 587,
+      "claim": "In transgenic mice harboring green florescent protein under the control of the Sox2 promoter, less than ten percent of the cells with green florescent colocalize with cell proliferation markers.",
+      "documents": {
+        "16999023": [
+          "To characterize the properties of adult neural stem cells (NSCs), we generated and analyzed Sox2-GFP transgenic mice.",
+          "Sox2-GFP cells in the subgranular zone (SGZ) express markers specific for progenitors, but they represent two morphologically distinct populations that differ in proliferation levels.",
+          "Lentivirus- and retrovirus-mediated fate-tracing studies showed that Sox2+ cells in the SGZ have potential to give rise to neurons and astrocytes, revealing their multipotency at the population as well as at a single-cell level.",
+          "A subpopulation of Sox2+ cells gives rise to cells that retain Sox2, highlighting Sox2+ cells as a primary source for adult NSCs.",
+          "In response to mitotic signals, increased proliferation of Sox2+ cells is coupled with the generation of Sox2+ NSCs as well as neuronal precursors.",
+          "An asymmetric contribution of Sox2+ NSCs may play an important role in maintaining the constant size of the NSC pool and producing newly born neurons during adult neurogenesis."
+        ]
+      },
+      "cited_doc_ids": [
+        16999023
+      ]
+    },
+    {
+      "case_id": "E054-549",
+      "source_split": "SciFact dev",
+      "claim_id": 549,
+      "claim": "IRG1 has antiviral effects against neurotropic viruses.",
+      "documents": {
+        "9433958": [
+          "Although susceptibility of neurons in the brain to microbial infection is a major determinant of clinical outcome, little is known about the molecular factors governing this vulnerability.",
+          "Here we show that two types of neurons from distinct brain regions showed differential permissivity to replication of several positive-stranded RNA viruses.",
+          "Granule cell neurons of the cerebellum and cortical neurons from the cerebral cortex have unique innate immune programs that confer differential susceptibility to viral infection ex vivo and in vivo.",
+          "By transducing cortical neurons with genes that were expressed more highly in granule cell neurons, we identified three interferon-stimulated genes (ISGs; Ifi27, Irg1 and Rsad2 (also known as Viperin)) that mediated the antiviral effects against different neurotropic viruses.",
+          "Moreover, we found that the epigenetic state and microRNA (miRNA)-mediated regulation of ISGs correlates with enhanced antiviral response in granule cell neurons.",
+          "Thus, neurons from evolutionarily distinct brain regions have unique innate immune signatures, which probably contribute to their relative permissiveness to infection."
+        ]
+      },
+      "cited_doc_ids": [
+        9433958
+      ]
+    },
+    {
+      "case_id": "E054-57",
+      "source_split": "SciFact dev",
+      "claim_id": 57,
+      "claim": "APOE4 expression in iPSC-derived neurons increases AlphaBeta production and tau phosphorylation, delaying GABA neuron degeneration.",
+      "documents": {
+        "4709641": [
+          "Efforts to develop drugs for Alzheimer's disease (AD) have shown promise in animal studies, only to fail in human trials, suggesting a pressing need to study AD in human model systems.",
+          "Using human neurons derived from induced pluripotent stem cells that expressed apolipoprotein E4 (ApoE4), a variant of the APOE gene product and the major genetic risk factor for AD, we demonstrated that ApoE4-expressing neurons had higher levels of tau phosphorylation, unrelated to their increased production of amyloid-β (Aβ) peptides, and that they displayed GABAergic neuron degeneration.",
+          "ApoE4 increased Aβ production in human, but not in mouse, neurons.",
+          "Converting ApoE4 to ApoE3 by gene editing rescued these phenotypes, indicating the specific effects of ApoE4.",
+          "Neurons that lacked APOE behaved similarly to those expressing ApoE3, and the introduction of ApoE4 expression recapitulated the pathological phenotypes, suggesting a gain of toxic effects from ApoE4.",
+          "Treatment of ApoE4-expressing neurons with a small-molecule structure corrector ameliorated the detrimental effects, thus showing that correcting the pathogenic conformation of ApoE4 is a viable therapeutic approach for ApoE4-related AD."
+        ]
+      },
+      "cited_doc_ids": [
+        4709641
+      ]
+    },
+    {
+      "case_id": "E054-744",
+      "source_split": "SciFact dev",
+      "claim_id": 744,
+      "claim": "Macropinocytosis contributes to a cell's supply of amino acids via the intracellular uptake of protein.",
+      "documents": {
+        "8460275": [
+          "Despite being surrounded by diverse nutrients, mammalian cells preferentially metabolize glucose and free amino acids.",
+          "Recently, Ras-induced macropinocytosis of extracellular proteins was shown to reduce a transformed cell's dependence on extracellular glutamine.",
+          "Here, we demonstrate that protein macropinocytosis can also serve as an essential amino acid source.",
+          "Lysosomal degradation of extracellular proteins can sustain cell survival and induce activation of mTORC1 but fails to elicit significant cell accumulation.",
+          "Unlike its growth-promoting activity under amino-acid-replete conditions, we discovered that mTORC1 activation suppresses proliferation when cells rely on extracellular proteins as an amino acid source.",
+          "Inhibiting mTORC1 results in increased catabolism of endocytosed proteins and enhances cell proliferation during nutrient-depleted conditions in vitro and within vascularly compromised tumors in vivo.",
+          "Thus, by preventing nutritional consumption of extracellular proteins, mTORC1 couples growth to availability of free amino acids.",
+          "These results may have important implications for the use of mTOR inhibitors as therapeutics."
+        ]
+      },
+      "cited_doc_ids": [
+        8460275
+      ]
+    },
+    {
+      "case_id": "E054-171",
+      "source_split": "SciFact dev",
+      "claim_id": 171,
+      "claim": "Basophils counteract disease development in patients with systemic lupus erythematosus (SLE).",
+      "documents": {
+        "12670680": [
+          "In systemic lupus erythematosus (SLE), self-reactive antibodies can target the kidney (lupus nephritis), leading to functional failure and possible mortality.",
+          "We report that activation of basophils by autoreactive IgE causes their homing to lymph nodes, promoting T helper type 2 (T(H)2) cell differentiation and enhancing the production of self-reactive antibodies that cause lupus-like nephritis in mice lacking the Src family protein tyrosine kinase Lyn (Lyn(-/-) mice).",
+          "Individuals with SLE also have elevated serum IgE, self-reactive IgEs and activated basophils that express CD62 ligand (CD62L) and the major histocompatibility complex (MHC) class II molecule human leukocyte antigen-DR (HLA-DR), parameters that are associated with increased disease activity and active lupus nephritis.",
+          "Basophils were also present in the lymph nodes and spleen of subjects with SLE.",
+          "Thus, in Lyn(-/-) mice, basophils and IgE autoantibodies amplify autoantibody production that leads to lupus nephritis, and in individuals with SLE IgE autoantibodies and activated basophils are factors associated with disease activity and nephritis."
+        ]
+      },
+      "cited_doc_ids": [
+        12670680
+      ]
+    },
+    {
+      "case_id": "E054-793",
+      "source_split": "SciFact dev",
+      "claim_id": 793,
+      "claim": "Mitochondria are uninvolved in apoptosis.",
+      "documents": {
+        "8551160": [
+          "Mitochondria are the primary energy-generating system in most eukaryotic cells.",
+          "Additionally, they participate in intermediary metabolism, calcium signaling, and apoptosis.",
+          "Given these well-established functions, it might be expected that mitochondrial dysfunction would give rise to a simple and predictable set of defects in all tissues.",
+          "However, mitochondrial dysfunction has pleiotropic effects in multicellular organisms.",
+          "Clearly, much about the basic biology of mitochondria remains to be understood.",
+          "Here we discuss recent work that suggests that the dynamics (fusion and fission) of these organelles is important in development and disease."
+        ]
+      },
+      "cited_doc_ids": [
+        8551160
+      ]
+    }
+  ]
+}
