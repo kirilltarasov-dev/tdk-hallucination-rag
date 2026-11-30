@@ -1,0 +1,19 @@
+{
+  "experiment_id": "EXP-053",
+  "analysis": "posthoc_offline_prefix_adapter_simulation",
+  "model_calls": 0,
+  "changes_predeclared_score": false,
+  "n": 30,
+  "schema_valid": 30,
+  "label_correct": 18,
+  "gold_single_sentence_rationale_hits": 14,
+  "gold_single_sentence_rationale_eligible": 20,
+  "recovered_predeclared_invalid_outputs": 1,
+  "failed_cases": [],
+  "input_sha256": {
+    "data/scifact/exp053_train_prompt_control_cases.json": "b00b5a8f9546684cda0c79db67d7f911bc45774c417f78b97f5e36da26481be5",
+    "results/raw/exp053/cases.jsonl": "00e068853c7611ac08eb47e105f6ee8c036e34750bfe9587a63e615dd59bbae1",
+    "results/processed/exp053_summary.json": "e2b61310ec0456eb4b96491958d5b62573a93beefd2d15ccc0e2e5bc7a5dce32"
+  },
+  "limitations": "Adapter was designed after inspecting EXP-053 outputs; this is an offline development simulation, not a prospective experiment or an independently validated hallucination metric."
+}

@@ -1,0 +1,135 @@
+{
+  "experiment_id": "EXP-053",
+  "kind": "train_only_prompt_control",
+  "n": 30,
+  "arms": {
+    "free_compact": {
+      "n": 30,
+      "json_parseable": 29,
+      "schema_valid": 29,
+      "exact_choice": 0,
+      "citation_valid": 29,
+      "correct_labels": 18,
+      "invalid_outputs": 1,
+      "gold_single_sentence_rationale_hits": 14,
+      "gold_single_sentence_rationale_eligible": 20,
+      "unknown_predictions": 7,
+      "constrained_sequence_complete": 0,
+      "by_gold_label": {
+        "SUPPORT": {
+          "n": 10,
+          "correct_labels": 9
+        },
+        "CONTRADICT": {
+          "n": 10,
+          "correct_labels": 3
+        },
+        "INSUFFICIENT": {
+          "n": 10,
+          "correct_labels": 6
+        }
+      },
+      "input_tokens": 23407,
+      "output_tokens": 1088,
+      "call_seconds": 31.104248959803954,
+      "peak_MLX_process_memory_GB": 5.102256216
+    },
+    "constrained_compact": {
+      "n": 30,
+      "json_parseable": 30,
+      "schema_valid": 30,
+      "exact_choice": 30,
+      "citation_valid": 30,
+      "correct_labels": 18,
+      "invalid_outputs": 0,
+      "gold_single_sentence_rationale_hits": 7,
+      "gold_single_sentence_rationale_eligible": 20,
+      "unknown_predictions": 8,
+      "constrained_sequence_complete": 30,
+      "by_gold_label": {
+        "SUPPORT": {
+          "n": 10,
+          "correct_labels": 9
+        },
+        "CONTRADICT": {
+          "n": 10,
+          "correct_labels": 3
+        },
+        "INSUFFICIENT": {
+          "n": 10,
+          "correct_labels": 6
+        }
+      },
+      "input_tokens": 23407,
+      "output_tokens": 764,
+      "call_seconds": 25.739926245529205,
+      "peak_MLX_process_memory_GB": 5.102256216
+    }
+  },
+  "paired_label_correct": [
+    {
+      "free": false,
+      "constrained": false,
+      "n": 10
+    },
+    {
+      "free": false,
+      "constrained": true,
+      "n": 1
+    },
+    {
+      "free": null,
+      "constrained": false,
+      "n": 1
+    },
+    {
+      "free": true,
+      "constrained": false,
+      "n": 1
+    },
+    {
+      "free": true,
+      "constrained": true,
+      "n": 17
+    }
+  ],
+  "paired_prediction_transitions": [
+    {
+      "free": "CONTRADICT",
+      "constrained": "CONTRADICT",
+      "n": 4
+    },
+    {
+      "free": "INSUFFICIENT",
+      "constrained": "INSUFFICIENT",
+      "n": 6
+    },
+    {
+      "free": "INSUFFICIENT",
+      "constrained": "SUPPORT",
+      "n": 1
+    },
+    {
+      "free": "SUPPORT",
+      "constrained": "INSUFFICIENT",
+      "n": 1
+    },
+    {
+      "free": "SUPPORT",
+      "constrained": "SUPPORT",
+      "n": 17
+    },
+    {
+      "free": null,
+      "constrained": "INSUFFICIENT",
+      "n": 1
+    }
+  ],
+  "model_calls": 60,
+  "limitations": "Train-only cited abstracts; no real retriever, independently validated source truth, or end-to-end hallucination rate.",
+  "input_sha256": {
+    "results/raw/exp053/manifest.json": "49d6f260ded0fd19c675c30612f912e4043e08f57aa796bb676a290ca9a76f2b",
+    "results/raw/exp053/cases.jsonl": "00e068853c7611ac08eb47e105f6ee8c036e34750bfe9587a63e615dd59bbae1",
+    "results/raw/exp053/calls.jsonl": "27b85c7a3ace596384db4d2f3455c6c7e11f970661378071c5a3ce8e2fc5833a"
+  }
+}

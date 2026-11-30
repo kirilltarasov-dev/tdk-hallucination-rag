@@ -1667,3 +1667,49 @@ summary: `results/processed/exp052_summary.json`; exploratory diagnostic:
 `results/processed/exp052_posthoc_diagnostic.json`. The next control must
 give both arms explicit enum/null instructions on fresh disjoint train cases
 before any held-out SciFact dev evaluation.
+
+## EXP-053 — Exact-enum prompt control (2026-11-30)
+
+Objective: test whether EXP-052's ordinary-arm schema failure came from the
+shared prompt omitting exact label strings and the null-citation rule. The
+author approved the prepared 60-call control. Protocol, code and 30 fresh
+SciFact train cases (10 per label, disjoint from earlier development cases and
+SciFact dev claims/citations) were frozen at `72755b5`, tag
+`exp053-explicit-prompt-freeze-2026-11-30`. Both arms used the same explicit
+prompt, pinned Mistral and 64-token cap, with alternating call order. All 60
+calls completed without retries; raw-to-summary replay passed.
+
+Ordinary decoding produced 29/30 schema-valid outputs; finite-choice
+produced 30/30. Both agreed with SciFact labels in 18/30 cases, including
+9/10 SUPPORT, 3/10 CONTRADICT and 6/10 INSUFFICIENT each. Ordinary cited a
+single-sentence gold rationale in 14/20 evidence cases; finite-choice in
+7/20. Seven paired cases had an ordinary-only rationale hit, with both arms
+choosing the same abstract but different sentence indices. The sole invalid
+ordinary output appended an explanation and reached the token cap. The exact
+prompt therefore largely repaired EXP-052's format failure, while the hard
+constraint showed no label benefit and a worse rationale result in this small
+development sample. A prefix-selection bias is a hypothesis requiring
+separate investigation, not an established explanation.
+
+Interpretation: syntactic enforcement is demonstrated for the tested finite
+choice, but semantic and end-to-end hallucination reduction are not. SciFact
+provides cited abstracts; literal citation and gold rationale matches do not
+prove source truth. EXP-046 remains NOT_PASS. Raw artifacts:
+`results/raw/exp053/`; processed summary:
+`results/processed/exp053_summary.json`; full report:
+`docs/exp053_results.md`. Next step is non-inference review of the seven
+paired rationale disagreements before designing a new intervention.
+
+Follow-up without model calls: `docs/exp053_rationale_diagnostic.md` reviews
+all seven disagreements against the pinned abstracts and annotations. The
+finite-choice citations were often related but less decisive; this is a
+non-independent qualitative reading, and SciFact annotations may omit
+acceptable alternative sentences. A newly implemented leading-JSON
+structural validator, applied **post hoc** to the frozen ordinary outputs,
+salvaged the one valid JSON prefix followed by extra explanation. Its offline
+simulation reached 30/30 structurally valid outputs while retaining 18/30
+label agreements and 14/20 gold-rationale hits. This does not change the
+predeclared EXP-053 metrics and is not prospective evidence. Source:
+`src/verification/validated_json_prefix.py`; replay:
+`experiments/exp053_prefix_posthoc.py`; output:
+`results/processed/exp053_prefix_posthoc.json`.
