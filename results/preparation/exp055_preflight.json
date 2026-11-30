@@ -1,0 +1,47 @@
+{
+  "experiment_id": "EXP-055",
+  "status": "prepared_not_executed",
+  "source_split": "SciFact train only",
+  "n_cases": 30,
+  "unique_nli_pairs": 34,
+  "maximum_forward_passes": 34,
+  "generator_calls": 0,
+  "max_input_tokens": 512,
+  "torch_threads": 4,
+  "device": "cpu",
+  "model": "MoritzLaurer/DeBERTa-v3-base-mnli-fever-anli",
+  "revision": "6f5cf0a2b59cabb106aca4c287eed12e357e90eb",
+  "label_map": {
+    "entailment": "SUPPORT",
+    "neutral": "INSUFFICIENT",
+    "contradiction": "CONTRADICT"
+  },
+  "torch_version": "2.14.1",
+  "transformers_version": "5.17.0",
+  "python_version": "3.12.14",
+  "model_file_sha256": {
+    "config.json": "a6c616d6dabeacf90fd0e776c741d3f0f30a05533ccf0bd3b5b62e94cfaa8d57",
+    "model.safetensors": "06d6fd89edd4f97816831626daafbdb0b029cf63bae8edc0bccab1d64e2e7707",
+    "spm.model": "c679fbf93643d19aab7ee10c0b99e460bdbc02fedf34b92b05af343b4af586fd",
+    "tokenizer.json": "05402ffae6dd382a8491b1d29bfc139bec5d332662e86a026f433ce54c25c202",
+    "tokenizer_config.json": "557b3d33d3f41b81ad769244e506549e98a1857d41dd58160aacd4d98d710b5a",
+    "special_tokens_map.json": "9463f61e1b109a8eb4688b829260d7c6b1e6dff04c98ff7269bb89e2b92369b9",
+    "added_tokens.json": "dc046d04c9b0ada7ae6f1dc89c465801799acdf0c9a6aab8c15a1b2d5ca4e91f"
+  },
+  "source_sha256": {
+    "data/scifact/exp055_nli_development_pairs.json": "885cb3e92ac68b9dd703dac1a453420ed3d298062cad448c924522ae9d5fdde8",
+    "data/scifact/exp053_train_prompt_control_cases.json": "b00b5a8f9546684cda0c79db67d7f911bc45774c417f78b97f5e36da26481be5",
+    "results/raw/exp053/cases.jsonl": "00e068853c7611ac08eb47e105f6ee8c036e34750bfe9587a63e615dd59bbae1",
+    "docs/exp055_independent_nli_protocol.md": "41ca408bd2f246d945a1b57577af9b281d4b2173715d76528f32671ab141c861",
+    "docs/exp055_nli_model_audit.md": "e523b74a340d7062acc090b26bd36c0257078b381ba96c9a2c4e2a42de678858",
+    "results/processed/exp053_summary.json": "e2b61310ec0456eb4b96491958d5b62573a93beefd2d15ccc0e2e5bc7a5dce32",
+    "experiments/exp055_prepare_nli.py": "6a62aacfa842c780c34b7a74b0f75a8fc44450ea7b0da42bf27770c735d78418",
+    "experiments/exp055_independent_nli.py": "1a72134ddd51624e5aadf3bd3a8c8c4466cce8d178c6cf6d3f3351ab5c05af1c",
+    "experiments/exp046_evaluation.py": "a129b55c8194df5cd337c02621bae1dd592fc8fed0231e30635fb3e317963114",
+    "src/verification/compact_evidence_choice.py": "5342cf90f450264f56a78fa1ca6d0c04110ba52d46770707d994f8ab3d623cb1",
+    "tests/test_exp055_preparation.py": "21f3476624e04a6e99a8326a51f039a725de8ae3226e61ce2ec6d9c670e2c209",
+    "requirements-nli-macos.lock": "5de25bbde6470588d23ebd573a5cf20dce56352ab72a3af16a9261c793b139b4"
+  },
+  "freeze_tag": "exp055-independent-nli-freeze-2026-11-30",
+  "approval": "REQUIRED_BEFORE_INFERENCE"
+}
