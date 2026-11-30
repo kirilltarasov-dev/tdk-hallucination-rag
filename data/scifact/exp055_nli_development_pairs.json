@@ -1,0 +1,642 @@
+{
+  "experiment_id": "EXP-055",
+  "status": "train_only_nli_pairs_prepared_no_inference",
+  "model": "MoritzLaurer/DeBERTa-v3-base-mnli-fever-anli",
+  "revision": "6f5cf0a2b59cabb106aca4c287eed12e357e90eb",
+  "pairs": [
+    {
+      "pair_id": "E055-E053-1003-14332945-2",
+      "case_id": "E053-1003",
+      "source_id": "14332945",
+      "sentence_index": 2,
+      "premise": "RAD52, a gene dispensable for normal development in mice, was among the top hits.",
+      "hypothesis": "RAD52 is involved in break-induced DNA replication (BIR)."
+    },
+    {
+      "pair_id": "E055-E053-1003-14332945-4",
+      "case_id": "E053-1003",
+      "source_id": "14332945",
+      "sentence_index": 4,
+      "premise": "Depletion of Rad52 by siRNA or knockout of the gene by CRISPR/Cas9 compromised restart of collapsed forks and led to DNA damage in cells experiencing DRS.",
+      "hypothesis": "RAD52 is involved in break-induced DNA replication (BIR)."
+    },
+    {
+      "pair_id": "E055-E053-1170-18956141-4",
+      "case_id": "E053-1170",
+      "source_id": "18956141",
+      "sentence_index": 4,
+      "premise": "Therefore, NEMO prevents intestinal inflammation by inhibiting RIPK1 kinase activity-mediated IEC death, suggesting that RIPK1 inhibitors could be effective in the treatment of colitis in patients with NEMO mutations and possibly in IBD.",
+      "hypothesis": "The NF-κB essential modulator gene induces intestinal inflammation by promoting receptor-interacting protein (RIP) kinase 1 kinase activity-mediated epithelial cell death."
+    },
+    {
+      "pair_id": "E055-E053-119-14606752-0",
+      "case_id": "E053-119",
+      "source_id": "14606752",
+      "sentence_index": 0,
+      "premise": "OBJECTIVE To evaluate the efficacy and relative adverse effects of tricyclic antidepressants in the treatment of migraine, tension-type, and mixed headaches.   \n",
+      "hypothesis": "Antidepressants increase the severity of migraines."
+    },
+    {
+      "pair_id": "E055-E053-119-14606752-6",
+      "case_id": "E053-119",
+      "source_id": "14606752",
+      "sentence_index": 6,
+      "premise": "Tricyclics significantly reduced the number of days with tension-type headache and number of headache attacks from migraine than placebo (average standardised mean difference -1.29, 95% confidence interval -2.18 to -0.39 and -0.70, -0.93 to -0.48) but not compared with selective serotonin reuptake inhibitors (-0.80, -2.63 to 0.02 and -0.20, -0.60 to 0.19).",
+      "hypothesis": "Antidepressants increase the severity of migraines."
+    },
+    {
+      "pair_id": "E055-E053-1208-10284593-2",
+      "case_id": "E053-1208",
+      "source_id": "10284593",
+      "sentence_index": 2,
+      "premise": "Here we provide experimental and clinical evidence for the mechanistic involvement of myeloperoxidase (MPO), a heme enzyme abundantly expressed by neutrophils, in the pathophysiology of atrial fibrillation.",
+      "hypothesis": "The cytokine receptor which regulates chemotaxis and formation of lymph nodes is involved in production of myeloperoxidase in the left atrium."
+    },
+    {
+      "pair_id": "E055-E053-1228-25641414-7",
+      "case_id": "E053-1228",
+      "source_id": "25641414",
+      "sentence_index": 7,
+      "premise": "The suicide rate associated with birth was significantly lower (5.9) and the rates associated with miscarriage (18.1) and induced abortion (34.7) were significantly higher than in the population.",
+      "hypothesis": "The mean suicide rate in women is lower after miscarriage than live birth."
+    },
+    {
+      "pair_id": "E055-E053-1235-17973161-4",
+      "case_id": "E053-1235",
+      "source_id": "17973161",
+      "sentence_index": 4,
+      "premise": "Adipocytes formed from these progenitors transform in response to adenylate cyclase activation from being UCP1 negative to being UCP1 positive, which is a defining feature of the beige/brite phenotype, while displaying uncoupled respiration.",
+      "hypothesis": "The morphology change from large white adipocytes to small brown adipocytes is a sign of decreased energy expenditure potential in white adipose tissue."
+    },
+    {
+      "pair_id": "E055-E053-1236-17973161-4",
+      "case_id": "E053-1236",
+      "source_id": "17973161",
+      "sentence_index": 4,
+      "premise": "Adipocytes formed from these progenitors transform in response to adenylate cyclase activation from being UCP1 negative to being UCP1 positive, which is a defining feature of the beige/brite phenotype, while displaying uncoupled respiration.",
+      "hypothesis": "The morphology change from large white adipocytes to small brown adipocytes is a sign of increased energy expenditure potential in white adipose tissue."
+    },
+    {
+      "pair_id": "E055-E053-1268-52072815-11",
+      "case_id": "E053-1268",
+      "source_id": "52072815",
+      "sentence_index": 11,
+      "premise": "We found that the risk of all-cause mortality, and of cancers specifically, rises with increasing levels of consumption, and the level of consumption that minimises health loss is zero.",
+      "hypothesis": "The risk of cancer rises with level of alcohol consumption."
+    },
+    {
+      "pair_id": "E055-E053-1355-5256564-4",
+      "case_id": "E053-1355",
+      "source_id": "5256564",
+      "sentence_index": 4,
+      "premise": "Pharmacological blockade of ASCT2 with V-9302 resulted in attenuated cancer cell growth and proliferation, increased cell death, and increased oxidative stress, which collectively contributed to antitumor responses in vitro and in vivo.",
+      "hypothesis": "V-9302 inhibits antitumor responses by decreasing cell death and oxidative stress."
+    },
+    {
+      "pair_id": "E055-E053-154-4702639-3",
+      "case_id": "E053-154",
+      "source_id": "4702639",
+      "sentence_index": 3,
+      "premise": "Mechanistically, αvβ3, in the unliganded state, recruits KRAS and RalB to the tumour cell plasma membrane, leading to the activation of TBK1 and NF-κB. In fact, αvβ3 expression and the resulting KRAS–RalB–NF-κB pathway were both necessary and sufficient for tumour initiation, anchorage independence, self-renewal and erlotinib resistance.",
+      "hypothesis": "B3-Galectin increases cell resistance to tyrosine kinase inhibitors (TKIs) by engaging the alternate KRAS-RalB signaling complex downstream of EGFR."
+    },
+    {
+      "pair_id": "E055-E053-203-9558539-0",
+      "case_id": "E053-203",
+      "source_id": "9558539",
+      "sentence_index": 0,
+      "premise": "Cancer stem cells drive tumor formation and metastasis, but how they acquire metastatic traits is not well understood.",
+      "hypothesis": "CD44v6 is not associated with constitutive and reprogrammed cancer stem cells driving cancer metastasis."
+    },
+    {
+      "pair_id": "E055-E053-203-9558539-1",
+      "case_id": "E053-203",
+      "source_id": "9558539",
+      "sentence_index": 1,
+      "premise": "Here, we show that all colorectal cancer stem cells (CR-CSCs) express CD44v6, which is required for their migration and generation of metastatic tumors.",
+      "hypothesis": "CD44v6 is not associated with constitutive and reprogrammed cancer stem cells driving cancer metastasis."
+    },
+    {
+      "pair_id": "E055-E053-281-4632921-2",
+      "case_id": "E053-281",
+      "source_id": "4632921",
+      "sentence_index": 2,
+      "premise": "We also identified copy-number variant (CNV) eQTLs, including some that appear to affect gene expression by altering the copy number of intergenic regulatory regions.",
+      "hypothesis": "Concentrations of SNV and CNV in stem-cell regulatory elements and binding sites of transcription factors in iPSC-lines are distinct from their founding cells."
+    },
+    {
+      "pair_id": "E055-E053-281-4632921-4",
+      "case_id": "E053-281",
+      "source_id": "4632921",
+      "sentence_index": 4,
+      "premise": "Our work highlights the value of iPSCs for genetic association analyses and provides a unique resource for investigating the genetic regulation of gene expression in pluripotent cells.",
+      "hypothesis": "Concentrations of SNV and CNV in stem-cell regulatory elements and binding sites of transcription factors in iPSC-lines are distinct from their founding cells."
+    },
+    {
+      "pair_id": "E055-E053-32-12428497-4",
+      "case_id": "E053-32",
+      "source_id": "12428497",
+      "sentence_index": 4,
+      "premise": "In multivariable models that control for Gross National Income, region, and burden of Hib disease, the receipt of GAVI support speeded the time to decision by a factor of 0.37 (95% CI 0.18-0.76), or 63%.",
+      "hypothesis": "A country's Vaccine Alliance (GAVI) eligibility is not indictivate of accelerated adoption of the Hub vaccine."
+    },
+    {
+      "pair_id": "E055-E053-32-12428497-8",
+      "case_id": "E053-32",
+      "source_id": "12428497",
+      "sentence_index": 8,
+      "premise": "CONCLUSIONS This study substantiates previous findings related to vaccine price and presents new evidence to suggest that GAVI eligibility is associated with accelerated decisions to adopt Hib vaccine.",
+      "hypothesis": "A country's Vaccine Alliance (GAVI) eligibility is not indictivate of accelerated adoption of the Hub vaccine."
+    },
+    {
+      "pair_id": "E055-E053-330-9505448-0",
+      "case_id": "E053-330",
+      "source_id": "9505448",
+      "sentence_index": 0,
+      "premise": "Activation of the mammalian Notch receptor after ligand binding relies on a succession of events including metalloprotease-cleavage, endocytosis, monoubiquitination, and eventually processing by the gamma-secretase, giving rise to a soluble, transcriptionally active molecule.",
+      "hypothesis": "Deltex has no known interactions with eIF3f."
+    },
+    {
+      "pair_id": "E055-E053-330-9505448-9",
+      "case_id": "E053-330",
+      "source_id": "9505448",
+      "sentence_index": 9,
+      "premise": "(2) The enzyme accounting for this deubiquitinase activity is eIF3f, known so far as a translation initiation factor.",
+      "hypothesis": "Deltex has no known interactions with eIF3f."
+    },
+    {
+      "pair_id": "E055-E053-331-9505448-6",
+      "case_id": "E053-331",
+      "source_id": "9505448",
+      "sentence_index": 6,
+      "premise": "We also show that eIF3f is recruited to activated Notch on endocytic vesicles by the putative E3 ubiquitin ligase Deltex1, which serves as a bridging factor.",
+      "hypothesis": "Deltex interacts with eIF3. There is no known interaction between Deltex and elF3"
+    },
+    {
+      "pair_id": "E055-E053-47-26996935-6",
+      "case_id": "E053-47",
+      "source_id": "26996935",
+      "sentence_index": 6,
+      "premise": "We detect a strong and reproducible bias in the phage genome locations from which spacers derive.",
+      "hypothesis": "A strong bias in the phage genome locations where the spacers were derived has been observed in many CRISPR subtypes that confer the immunity to phage."
+    },
+    {
+      "pair_id": "E055-E053-505-22703082-1",
+      "case_id": "E053-505",
+      "source_id": "22703082",
+      "sentence_index": 1,
+      "premise": "Here we show that infection of gastric epithelial cells with 'cag' pathogenicity island (cagPAI)-positive H. pylori induced aberrant expression of activation-induced cytidine deaminase (AID), a member of the cytidine-deaminase family that acts as a DNA- and RNA-editing enzyme, via the IκB kinase–dependent nuclear factor-κB activation pathway.",
+      "hypothesis": "Helicobacter pylori-induced aberrant NF-kB-dependent expression of activation-induced cytidine deaminase contributes to the mutagenesis of host DNA."
+    },
+    {
+      "pair_id": "E055-E053-505-22703082-2",
+      "case_id": "E053-505",
+      "source_id": "22703082",
+      "sentence_index": 2,
+      "premise": "H. pylori–mediated upregulation of AID resulted in the accumulation of nucleotide alterations in the TP53 tumor suppressor gene in gastric cells in vitro.",
+      "hypothesis": "Helicobacter pylori-induced aberrant NF-kB-dependent expression of activation-induced cytidine deaminase contributes to the mutagenesis of host DNA."
+    },
+    {
+      "pair_id": "E055-E053-548-18199839-1",
+      "case_id": "E053-548",
+      "source_id": "18199839",
+      "sentence_index": 1,
+      "premise": "Interleukin-6 receptor (IL6R) signalling propagates downstream inflammation cascades.",
+      "hypothesis": "IL-6 signaling plays a major role in atherosclerotic cardiovascular disease."
+    },
+    {
+      "pair_id": "E055-E053-548-18199839-11",
+      "case_id": "E053-548",
+      "source_id": "18199839",
+      "sentence_index": 11,
+      "premise": "INTERPRETATION Large-scale human genetic and biomarker data are consistent with a causal association between IL6R-related pathways and coronary heart disease.   \n",
+      "hypothesis": "IL-6 signaling plays a major role in atherosclerotic cardiovascular disease."
+    },
+    {
+      "pair_id": "E055-E053-631-5468807-4",
+      "case_id": "E053-631",
+      "source_id": "5468807",
+      "sentence_index": 4,
+      "premise": "Inhibition of HDAC6 activity using a clinically applicable small-molecule inhibitor significantly improved the survival of mice bearing ARID1A-mutated tumours.",
+      "hypothesis": "Inhibiting HDAC6 increases survival of mice with ARID1A mutated tumors."
+    },
+    {
+      "pair_id": "E055-E053-68-21295300-3",
+      "case_id": "E053-68",
+      "source_id": "21295300",
+      "sentence_index": 3,
+      "premise": "Here we show that Cdk5 (cyclin-dependent kinase 5), activated by DNA damage, directly phosphorylates ATM at Ser 794 in post-mitotic neurons.",
+      "hypothesis": "Activated Cdk5 regulates DNA damage-induced neuronal death."
+    },
+    {
+      "pair_id": "E055-E053-846-22696649-2",
+      "case_id": "E053-846",
+      "source_id": "22696649",
+      "sentence_index": 2,
+      "premise": "By sensing the differential localization of ROS generated in response to microbes of different size, neutrophils tuned their interleukin (IL)-1β expression via the selective oxidation of NF-κB, in order to implement distinct inflammatory programs.",
+      "hypothesis": "Neutrophils produce IL-1β in response to large particles."
+    },
+    {
+      "pair_id": "E055-E053-846-22696649-4",
+      "case_id": "E053-846",
+      "source_id": "22696649",
+      "sentence_index": 4,
+      "premise": "In contrast, large microbes triggered ROS extracellularly, amplifying IL-1β expression to recruit numerous neutrophils forming cooperative clusters.",
+      "hypothesis": "Neutrophils produce IL-1β in response to large particles."
+    },
+    {
+      "pair_id": "E055-E053-9-44265107-10",
+      "case_id": "E053-9",
+      "source_id": "44265107",
+      "sentence_index": 10,
+      "premise": "Patients receiving methadone maintenance are accepted by 56% of the responding programs.",
+      "hypothesis": "32% of liver transplantation programs required patients to discontinue methadone treatment in 2001."
+    },
+    {
+      "pair_id": "E055-E053-9-44265107-15",
+      "case_id": "E053-9",
+      "source_id": "44265107",
+      "sentence_index": 15,
+      "premise": "Policies requiring discontinuation of methadone in 32% of all programs contradict the evidence base for efficacy of long-term replacement therapies and potentially result in relapse of previously stable patients.",
+      "hypothesis": "32% of liver transplantation programs required patients to discontinue methadone treatment in 2001."
+    },
+    {
+      "pair_id": "E055-E053-926-16390264-1",
+      "case_id": "E053-926",
+      "source_id": "16390264",
+      "sentence_index": 1,
+      "premise": "DESIGN Repeated cross sectional study with data from individual patients, 1 April 1999 to 31 March 2006.   \n",
+      "hypothesis": "Patients with common epithelial cancers  are more likely to have an emergency event as their first hospital admission if they live in resource-deprived areas."
+    },
+    {
+      "pair_id": "E055-E053-926-16390264-5",
+      "case_id": "E053-926",
+      "source_id": "16390264",
+      "sentence_index": 5,
+      "premise": "RESULTS Patients from deprived areas, older people, and women were more likely to be admitted as emergencies.",
+      "hypothesis": "Patients with common epithelial cancers  are more likely to have an emergency event as their first hospital admission if they live in resource-deprived areas."
+    }
+  ],
+  "links": [
+    {
+      "case_id": "E053-1170",
+      "arm": "free_compact",
+      "pair_id": "E055-E053-1170-18956141-4",
+      "reason": "cited_sentence"
+    },
+    {
+      "case_id": "E053-1170",
+      "arm": "constrained_compact",
+      "pair_id": "E055-E053-1170-18956141-4",
+      "reason": "cited_sentence"
+    },
+    {
+      "case_id": "E053-203",
+      "arm": "free_compact",
+      "pair_id": "E055-E053-203-9558539-1",
+      "reason": "cited_sentence"
+    },
+    {
+      "case_id": "E053-203",
+      "arm": "constrained_compact",
+      "pair_id": "E055-E053-203-9558539-0",
+      "reason": "cited_sentence"
+    },
+    {
+      "case_id": "E053-846",
+      "arm": "free_compact",
+      "pair_id": "E055-E053-846-22696649-4",
+      "reason": "cited_sentence"
+    },
+    {
+      "case_id": "E053-846",
+      "arm": "constrained_compact",
+      "pair_id": "E055-E053-846-22696649-2",
+      "reason": "cited_sentence"
+    },
+    {
+      "case_id": "E053-473",
+      "arm": "free_compact",
+      "pair_id": null,
+      "reason": "no_cited_sentence"
+    },
+    {
+      "case_id": "E053-473",
+      "arm": "constrained_compact",
+      "pair_id": null,
+      "reason": "no_cited_sentence"
+    },
+    {
+      "case_id": "E053-1268",
+      "arm": "free_compact",
+      "pair_id": "E055-E053-1268-52072815-11",
+      "reason": "cited_sentence"
+    },
+    {
+      "case_id": "E053-1268",
+      "arm": "constrained_compact",
+      "pair_id": "E055-E053-1268-52072815-11",
+      "reason": "cited_sentence"
+    },
+    {
+      "case_id": "E053-1208",
+      "arm": "free_compact",
+      "pair_id": "E055-E053-1208-10284593-2",
+      "reason": "cited_sentence"
+    },
+    {
+      "case_id": "E053-1208",
+      "arm": "constrained_compact",
+      "pair_id": "E055-E053-1208-10284593-2",
+      "reason": "cited_sentence"
+    },
+    {
+      "case_id": "E053-1236",
+      "arm": "free_compact",
+      "pair_id": "E055-E053-1236-17973161-4",
+      "reason": "cited_sentence"
+    },
+    {
+      "case_id": "E053-1236",
+      "arm": "constrained_compact",
+      "pair_id": "E055-E053-1236-17973161-4",
+      "reason": "cited_sentence"
+    },
+    {
+      "case_id": "E053-969",
+      "arm": "free_compact",
+      "pair_id": null,
+      "reason": "no_cited_sentence"
+    },
+    {
+      "case_id": "E053-969",
+      "arm": "constrained_compact",
+      "pair_id": null,
+      "reason": "no_cited_sentence"
+    },
+    {
+      "case_id": "E053-330",
+      "arm": "free_compact",
+      "pair_id": "E055-E053-330-9505448-0",
+      "reason": "cited_sentence"
+    },
+    {
+      "case_id": "E053-330",
+      "arm": "constrained_compact",
+      "pair_id": "E055-E053-330-9505448-9",
+      "reason": "cited_sentence"
+    },
+    {
+      "case_id": "E053-9",
+      "arm": "free_compact",
+      "pair_id": "E055-E053-9-44265107-15",
+      "reason": "cited_sentence"
+    },
+    {
+      "case_id": "E053-9",
+      "arm": "constrained_compact",
+      "pair_id": "E055-E053-9-44265107-10",
+      "reason": "cited_sentence"
+    },
+    {
+      "case_id": "E053-472",
+      "arm": "free_compact",
+      "pair_id": null,
+      "reason": "no_cited_sentence"
+    },
+    {
+      "case_id": "E053-472",
+      "arm": "constrained_compact",
+      "pair_id": null,
+      "reason": "no_cited_sentence"
+    },
+    {
+      "case_id": "E053-505",
+      "arm": "free_compact",
+      "pair_id": "E055-E053-505-22703082-1",
+      "reason": "cited_sentence"
+    },
+    {
+      "case_id": "E053-505",
+      "arm": "constrained_compact",
+      "pair_id": "E055-E053-505-22703082-2",
+      "reason": "cited_sentence"
+    },
+    {
+      "case_id": "E053-1355",
+      "arm": "free_compact",
+      "pair_id": "E055-E053-1355-5256564-4",
+      "reason": "cited_sentence"
+    },
+    {
+      "case_id": "E053-1355",
+      "arm": "constrained_compact",
+      "pair_id": "E055-E053-1355-5256564-4",
+      "reason": "cited_sentence"
+    },
+    {
+      "case_id": "E053-68",
+      "arm": "free_compact",
+      "pair_id": "E055-E053-68-21295300-3",
+      "reason": "cited_sentence"
+    },
+    {
+      "case_id": "E053-68",
+      "arm": "constrained_compact",
+      "pair_id": "E055-E053-68-21295300-3",
+      "reason": "cited_sentence"
+    },
+    {
+      "case_id": "E053-631",
+      "arm": "free_compact",
+      "pair_id": "E055-E053-631-5468807-4",
+      "reason": "cited_sentence"
+    },
+    {
+      "case_id": "E053-631",
+      "arm": "constrained_compact",
+      "pair_id": "E055-E053-631-5468807-4",
+      "reason": "cited_sentence"
+    },
+    {
+      "case_id": "E053-894",
+      "arm": "free_compact",
+      "pair_id": null,
+      "reason": "no_cited_sentence"
+    },
+    {
+      "case_id": "E053-894",
+      "arm": "constrained_compact",
+      "pair_id": null,
+      "reason": "no_cited_sentence"
+    },
+    {
+      "case_id": "E053-927",
+      "arm": "free_compact",
+      "pair_id": null,
+      "reason": "invalid_saved_output"
+    },
+    {
+      "case_id": "E053-927",
+      "arm": "constrained_compact",
+      "pair_id": null,
+      "reason": "no_cited_sentence"
+    },
+    {
+      "case_id": "E053-1003",
+      "arm": "free_compact",
+      "pair_id": "E055-E053-1003-14332945-4",
+      "reason": "cited_sentence"
+    },
+    {
+      "case_id": "E053-1003",
+      "arm": "constrained_compact",
+      "pair_id": "E055-E053-1003-14332945-2",
+      "reason": "cited_sentence"
+    },
+    {
+      "case_id": "E053-548",
+      "arm": "free_compact",
+      "pair_id": "E055-E053-548-18199839-11",
+      "reason": "cited_sentence"
+    },
+    {
+      "case_id": "E053-548",
+      "arm": "constrained_compact",
+      "pair_id": "E055-E053-548-18199839-1",
+      "reason": "cited_sentence"
+    },
+    {
+      "case_id": "E053-281",
+      "arm": "free_compact",
+      "pair_id": "E055-E053-281-4632921-2",
+      "reason": "cited_sentence"
+    },
+    {
+      "case_id": "E053-281",
+      "arm": "constrained_compact",
+      "pair_id": "E055-E053-281-4632921-4",
+      "reason": "cited_sentence"
+    },
+    {
+      "case_id": "E053-154",
+      "arm": "free_compact",
+      "pair_id": "E055-E053-154-4702639-3",
+      "reason": "cited_sentence"
+    },
+    {
+      "case_id": "E053-154",
+      "arm": "constrained_compact",
+      "pair_id": null,
+      "reason": "no_cited_sentence"
+    },
+    {
+      "case_id": "E053-134",
+      "arm": "free_compact",
+      "pair_id": null,
+      "reason": "no_cited_sentence"
+    },
+    {
+      "case_id": "E053-134",
+      "arm": "constrained_compact",
+      "pair_id": null,
+      "reason": "no_cited_sentence"
+    },
+    {
+      "case_id": "E053-32",
+      "arm": "free_compact",
+      "pair_id": "E055-E053-32-12428497-8",
+      "reason": "cited_sentence"
+    },
+    {
+      "case_id": "E053-32",
+      "arm": "constrained_compact",
+      "pair_id": "E055-E053-32-12428497-4",
+      "reason": "cited_sentence"
+    },
+    {
+      "case_id": "E053-1228",
+      "arm": "free_compact",
+      "pair_id": "E055-E053-1228-25641414-7",
+      "reason": "cited_sentence"
+    },
+    {
+      "case_id": "E053-1228",
+      "arm": "constrained_compact",
+      "pair_id": "E055-E053-1228-25641414-7",
+      "reason": "cited_sentence"
+    },
+    {
+      "case_id": "E053-119",
+      "arm": "free_compact",
+      "pair_id": "E055-E053-119-14606752-6",
+      "reason": "cited_sentence"
+    },
+    {
+      "case_id": "E053-119",
+      "arm": "constrained_compact",
+      "pair_id": "E055-E053-119-14606752-0",
+      "reason": "cited_sentence"
+    },
+    {
+      "case_id": "E053-47",
+      "arm": "free_compact",
+      "pair_id": "E055-E053-47-26996935-6",
+      "reason": "cited_sentence"
+    },
+    {
+      "case_id": "E053-47",
+      "arm": "constrained_compact",
+      "pair_id": "E055-E053-47-26996935-6",
+      "reason": "cited_sentence"
+    },
+    {
+      "case_id": "E053-104",
+      "arm": "free_compact",
+      "pair_id": null,
+      "reason": "no_cited_sentence"
+    },
+    {
+      "case_id": "E053-104",
+      "arm": "constrained_compact",
+      "pair_id": null,
+      "reason": "no_cited_sentence"
+    },
+    {
+      "case_id": "E053-1235",
+      "arm": "free_compact",
+      "pair_id": null,
+      "reason": "no_cited_sentence"
+    },
+    {
+      "case_id": "E053-1235",
+      "arm": "constrained_compact",
+      "pair_id": "E055-E053-1235-17973161-4",
+      "reason": "cited_sentence"
+    },
+    {
+      "case_id": "E053-331",
+      "arm": "free_compact",
+      "pair_id": "E055-E053-331-9505448-6",
+      "reason": "cited_sentence"
+    },
+    {
+      "case_id": "E053-331",
+      "arm": "constrained_compact",
+      "pair_id": "E055-E053-331-9505448-6",
+      "reason": "cited_sentence"
+    },
+    {
+      "case_id": "E053-926",
+      "arm": "free_compact",
+      "pair_id": "E055-E053-926-16390264-5",
+      "reason": "cited_sentence"
+    },
+    {
+      "case_id": "E053-926",
+      "arm": "constrained_compact",
+      "pair_id": "E055-E053-926-16390264-1",
+      "reason": "cited_sentence"
+    }
+  ]
+}
