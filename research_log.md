@@ -1713,3 +1713,39 @@ predeclared EXP-053 metrics and is not prospective evidence. Source:
 `src/verification/validated_json_prefix.py`; replay:
 `experiments/exp053_prefix_posthoc.py`; output:
 `results/processed/exp053_prefix_posthoc.json`.
+
+## EXP-054 — One-time held-out SciFact dev evaluation (2026-11-30)
+
+Objective: prospectively compare the train-selected exact-enum ordinary
+decoder plus symbolic leading-JSON validator against finite-choice decoding
+on SciFact dev. The 60-case dev fixture was selected by claim ID, citation
+eligibility and abstract length without reading labels/rationales, then frozen
+at `f581f33`, tag `exp054-scifact-dev-freeze-2026-11-30`. The author explicitly
+approved up to 120 calls. Both arms received the same prompt, pinned Mistral
+revision and 64-token cap. All 120 calls completed, no retries/replacements,
+and exact raw-to-summary replay passed. All 60 cases were label-scorable and
+35 had a single-sentence gold rationale.
+
+Native ordinary was schema-valid in 59/60; the symbolic validator recovered
+the sole complete leading JSON object followed by truncated explanation, for
+60/60 validated outputs with no extra model call. Finite-choice was also
+60/60 valid. SciFact label agreement was 40/60 native, 41/60 validated
+ordinary and 42/60 finite-choice. Gold single-sentence rationale hits were
+25/35 ordinary and 24/35 finite-choice. The validated-versus-finite-choice
+paired label comparison had one ordinary-only and two finite-choice-only
+correct cases; exact two-sided discordance p = 1.0. There is no demonstrated
+semantic superiority or equivalence. Both arms recognized only 2/14
+CONTRADICT claims and made the same predictions on all 14 (eight SUPPORT,
+four INSUFFICIENT, two CONTRADICT), identifying a common unresolved
+contradiction/polarity failure.
+
+Interpretation: the prospective held-out result supports structural JSON
+validity for both approaches on this sample, with a narrow one-case recovery
+by deterministic validation. It does not establish source truth, realistic
+retrieval, hallucination-rate reduction or the broad thesis-title claim.
+SciFact dev is now spent for this candidate and must not be reused for
+tuning/re-evaluation. EXP-046 remains NOT_PASS. Full report:
+`docs/exp054_results.md`; raw: `results/raw/exp054/`; processed:
+`results/processed/exp054_summary.json`. Further contradiction analysis must
+use train-only development or an independent dataset, and source credibility
+requires its own test.

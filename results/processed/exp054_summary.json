@@ -1,0 +1,168 @@
+{
+  "experiment_id": "EXP-054",
+  "kind": "one_time_heldout_scifact_dev",
+  "n": 60,
+  "policies": {
+    "free_native": {
+      "n": 60,
+      "json_parseable": 59,
+      "schema_valid": 59,
+      "exact_choice": 0,
+      "citation_valid": 59,
+      "correct_labels": 40,
+      "gold_label_eligible": 60,
+      "valid_label_scored": 59,
+      "invalid_outputs": 1,
+      "gold_single_sentence_rationale_hits": 25,
+      "gold_single_sentence_rationale_eligible": 35,
+      "unknown_predictions": 24,
+      "constrained_sequence_complete": 0,
+      "by_gold_label": {
+        "SUPPORT": {
+          "n": 22,
+          "correct_labels": 19
+        },
+        "CONTRADICT": {
+          "n": 14,
+          "correct_labels": 2
+        },
+        "INSUFFICIENT": {
+          "n": 24,
+          "correct_labels": 19
+        }
+      }
+    },
+    "free_validated_prefix": {
+      "n": 60,
+      "json_parseable": 60,
+      "schema_valid": 60,
+      "exact_choice": 60,
+      "citation_valid": 60,
+      "correct_labels": 41,
+      "gold_label_eligible": 60,
+      "valid_label_scored": 60,
+      "invalid_outputs": 0,
+      "gold_single_sentence_rationale_hits": 25,
+      "gold_single_sentence_rationale_eligible": 35,
+      "unknown_predictions": 25,
+      "constrained_sequence_complete": 0,
+      "by_gold_label": {
+        "SUPPORT": {
+          "n": 22,
+          "correct_labels": 19
+        },
+        "CONTRADICT": {
+          "n": 14,
+          "correct_labels": 2
+        },
+        "INSUFFICIENT": {
+          "n": 24,
+          "correct_labels": 20
+        }
+      }
+    },
+    "constrained": {
+      "n": 60,
+      "json_parseable": 60,
+      "schema_valid": 60,
+      "exact_choice": 60,
+      "citation_valid": 60,
+      "correct_labels": 42,
+      "gold_label_eligible": 60,
+      "valid_label_scored": 60,
+      "invalid_outputs": 0,
+      "gold_single_sentence_rationale_hits": 24,
+      "gold_single_sentence_rationale_eligible": 35,
+      "unknown_predictions": 23,
+      "constrained_sequence_complete": 60,
+      "by_gold_label": {
+        "SUPPORT": {
+          "n": 22,
+          "correct_labels": 21
+        },
+        "CONTRADICT": {
+          "n": 14,
+          "correct_labels": 2
+        },
+        "INSUFFICIENT": {
+          "n": 24,
+          "correct_labels": 19
+        }
+      }
+    }
+  },
+  "call_arms": {
+    "free_compact": {
+      "input_tokens": 43738,
+      "output_tokens": 2033,
+      "call_seconds": 58.050872205989435,
+      "peak_MLX_process_memory_GB": 5.101011032
+    },
+    "constrained_compact": {
+      "input_tokens": 43738,
+      "output_tokens": 1489,
+      "call_seconds": 49.403476253617555,
+      "peak_MLX_process_memory_GB": 5.101011032
+    }
+  },
+  "mixed_label_cases": 0,
+  "free_native_invalid_recovered_by_prefix": 1,
+  "paired_schema_valid": {
+    "n_pairs": 60,
+    "both_true": 60,
+    "both_false": 0,
+    "adapter_only_true": 0,
+    "constrained_only_true": 0,
+    "exact_two_sided_discordance_p": 1.0
+  },
+  "paired_label_correct_both_valid": {
+    "n_pairs": 60,
+    "both_true": 40,
+    "both_false": 17,
+    "adapter_only_true": 1,
+    "constrained_only_true": 2,
+    "exact_two_sided_discordance_p": 1.0
+  },
+  "paired_rationale_hit_both_valid": {
+    "n_pairs": 35,
+    "both_true": 21,
+    "both_false": 7,
+    "adapter_only_true": 4,
+    "constrained_only_true": 3,
+    "exact_two_sided_discordance_p": 1.0
+  },
+  "paired_prediction_transitions": [
+    {
+      "validated_free": "CONTRADICT",
+      "constrained": "CONTRADICT",
+      "n": 4
+    },
+    {
+      "validated_free": "CONTRADICT",
+      "constrained": "SUPPORT",
+      "n": 2
+    },
+    {
+      "validated_free": "INSUFFICIENT",
+      "constrained": "INSUFFICIENT",
+      "n": 23
+    },
+    {
+      "validated_free": "INSUFFICIENT",
+      "constrained": "SUPPORT",
+      "n": 2
+    },
+    {
+      "validated_free": "SUPPORT",
+      "constrained": "SUPPORT",
+      "n": 29
+    }
+  ],
+  "model_calls": 120,
+  "limitations": "Public SciFact dev may have pretraining exposure; cited abstracts are supplied, with no real retriever, independent source truth or end-to-end hallucination-rate claim.",
+  "input_sha256": {
+    "results/raw/exp054/manifest.json": "d0e9dfbed9fcf46fd53dbac409caedbd36847d8603dd71d67c39abc57cffe9e2",
+    "results/raw/exp054/cases.jsonl": "fdcfc95d95d24e27c58708e7f0ad2018641e2bc123a5c27a407b2cbf54c31b22",
+    "results/raw/exp054/calls.jsonl": "e513c3cdcd35c11304e2f9da53da1ce7e036d296c51e6aabca9fc66881398380"
+  }
+}

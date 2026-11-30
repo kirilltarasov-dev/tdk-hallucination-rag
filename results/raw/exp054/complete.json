@@ -1,0 +1,9 @@
+{
+  "sha256": {
+    "results/processed/exp054_summary.json": "e4c06c9a3d1e6c9375fb57257fd88043bd9c20d92fccfe282b00cbd0c885f746",
+    "results/raw/exp054/manifest.json": "d0e9dfbed9fcf46fd53dbac409caedbd36847d8603dd71d67c39abc57cffe9e2",
+    "results/raw/exp054/cases.jsonl": "fdcfc95d95d24e27c58708e7f0ad2018641e2bc123a5c27a407b2cbf54c31b22",
+    "results/raw/exp054/calls.jsonl": "e513c3cdcd35c11304e2f9da53da1ce7e036d296c51e6aabca9fc66881398380",
+    "results/raw/exp054/attempts.jsonl": "7b305f5c4c9148b122713d17e74c1dca413de54cb776428b6818a6edd9ce65a3"
+  }
+}
