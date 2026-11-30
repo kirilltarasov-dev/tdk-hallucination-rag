@@ -1,0 +1,1096 @@
+{
+  "experiment_id": "EXP-053",
+  "status": "fresh_train_prompt_control_prepared_no_inference",
+  "provenance": "SciFact train; claim and cited abstract IDs disjoint from EXP-049/050/051/052 and dev.",
+  "cases": [
+    {
+      "case_id": "E053-1170",
+      "source_split": "SciFact train",
+      "claim_id": 1170,
+      "claim": "The NF-κB essential modulator gene induces intestinal inflammation by promoting receptor-interacting protein (RIP) kinase 1 kinase activity-mediated epithelial cell death.",
+      "documents": {
+        "18956141": [
+          "Intestinal epithelial cells (IECs) regulate gut immune homeostasis, and impaired epithelial responses are implicated in the pathogenesis of inflammatory bowel diseases (IBD).",
+          "IEC-specific ablation of nuclear factor κB (NF-κB) essential modulator (NEMO) caused Paneth cell apoptosis and impaired antimicrobial factor expression in the ileum, as well as colonocyte apoptosis and microbiota-driven chronic inflammation in the colon.",
+          "Combined RelA, c-Rel, and RelB deficiency in IECs caused Paneth cell apoptosis but not colitis, suggesting that NEMO prevents colon inflammation by NF-κB-independent functions.",
+          "Inhibition of receptor-interacting protein kinase 1 (RIPK1) kinase activity or combined deficiency of Fas-associated via death domain protein (FADD) and RIPK3 prevented epithelial cell death, Paneth cell loss, and colitis development in mice with epithelial NEMO deficiency.",
+          "Therefore, NEMO prevents intestinal inflammation by inhibiting RIPK1 kinase activity-mediated IEC death, suggesting that RIPK1 inhibitors could be effective in the treatment of colitis in patients with NEMO mutations and possibly in IBD."
+        ]
+      },
+      "gold_label": "CONTRADICT",
+      "gold_rationales": [
+        {
+          "source_id": "18956141",
+          "label": "CONTRADICT",
+          "sentence_indices": [
+            3
+          ]
+        },
+        {
+          "source_id": "18956141",
+          "label": "CONTRADICT",
+          "sentence_indices": [
+            4
+          ]
+        }
+      ],
+      "cited_doc_ids": [
+        18956141
+      ]
+    },
+    {
+      "case_id": "E053-203",
+      "source_split": "SciFact train",
+      "claim_id": 203,
+      "claim": "CD44v6 is not associated with constitutive and reprogrammed cancer stem cells driving cancer metastasis.",
+      "documents": {
+        "9558539": [
+          "Cancer stem cells drive tumor formation and metastasis, but how they acquire metastatic traits is not well understood.",
+          "Here, we show that all colorectal cancer stem cells (CR-CSCs) express CD44v6, which is required for their migration and generation of metastatic tumors.",
+          "CD44v6 expression is low in primary tumors but demarcated clonogenic CR-CSC populations.",
+          "Cytokines hepatocyte growth factor (HGF), osteopontin (OPN), and stromal-derived factor 1α (SDF-1), secreted from tumor associated cells, increase CD44v6 expression in CR-CSCs by activating the Wnt/β-catenin pathway, which promotes migration and metastasis.",
+          "CD44v6(-) progenitor cells do not give rise to metastatic lesions but, when treated with cytokines, acquire CD44v6 expression and metastatic capacity.",
+          "Importantly, phosphatidylinositol 3-kinase (PI3K) inhibition selectively killed CD44v6 CR-CSCs and reduced metastatic growth.",
+          "In patient cohorts, low levels of CD44v6 predict increased probability of survival.",
+          "Thus, the metastatic process in colorectal cancer is initiated by CSCs through the expression of CD44v6, which is both a functional biomarker and therapeutic target."
+        ]
+      },
+      "gold_label": "CONTRADICT",
+      "gold_rationales": [
+        {
+          "source_id": "9558539",
+          "label": "CONTRADICT",
+          "sentence_indices": [
+            1
+          ]
+        },
+        {
+          "source_id": "9558539",
+          "label": "CONTRADICT",
+          "sentence_indices": [
+            3
+          ]
+        },
+        {
+          "source_id": "9558539",
+          "label": "CONTRADICT",
+          "sentence_indices": [
+            4
+          ]
+        },
+        {
+          "source_id": "9558539",
+          "label": "CONTRADICT",
+          "sentence_indices": [
+            5
+          ]
+        },
+        {
+          "source_id": "9558539",
+          "label": "CONTRADICT",
+          "sentence_indices": [
+            7
+          ]
+        }
+      ],
+      "cited_doc_ids": [
+        9558539
+      ]
+    },
+    {
+      "case_id": "E053-846",
+      "source_split": "SciFact train",
+      "claim_id": 846,
+      "claim": "Neutrophils produce IL-1β in response to large particles.",
+      "documents": {
+        "22696649": [
+          "How the number of immune cells recruited to sites of infection is determined and adjusted to differences in the cellular stoichiometry between host and pathogen is unknown.",
+          "Here, we have uncovered a role for reactive oxygen species (ROS) as sensors of microbe size.",
+          "By sensing the differential localization of ROS generated in response to microbes of different size, neutrophils tuned their interleukin (IL)-1β expression via the selective oxidation of NF-κB, in order to implement distinct inflammatory programs.",
+          "Small microbes triggered ROS intracellularly, suppressing IL-1β expression to limit neutrophil recruitment as each phagocyte eliminated numerous pathogens.",
+          "In contrast, large microbes triggered ROS extracellularly, amplifying IL-1β expression to recruit numerous neutrophils forming cooperative clusters.",
+          "Defects in ROS-mediated microbe size sensing resulted in large neutrophil infiltrates and clusters in response to small microbes that contribute to inflammatory disease.",
+          "These findings highlight the impact of ROS localization on signal transduction."
+        ]
+      },
+      "gold_label": "SUPPORT",
+      "gold_rationales": [
+        {
+          "source_id": "22696649",
+          "label": "SUPPORT",
+          "sentence_indices": [
+            4
+          ]
+        }
+      ],
+      "cited_doc_ids": [
+        22696649
+      ]
+    },
+    {
+      "case_id": "E053-473",
+      "source_split": "SciFact train",
+      "claim_id": 473,
+      "claim": "Glycan adaptation involves insertion-deletion events.",
+      "documents": {
+        "4373433": [
+          "Broadly neutralizing antibodies against highly variable viral pathogens are much sought after to treat or protect against global circulating viruses.",
+          "Here we probed the neutralizing antibody repertoires of four human immunodeficiency virus (HIV)-infected donors with remarkably broad and potent neutralizing responses and rescued 17 new monoclonal antibodies that neutralize broadly across clades.",
+          "Many of the new monoclonal antibodies are almost tenfold more potent than the recently described PG9, PG16 and VRC01 broadly neutralizing monoclonal antibodies and 100-fold more potent than the original prototype HIV broadly neutralizing monoclonal antibodies.",
+          "The monoclonal antibodies largely recapitulate the neutralization breadth found in the corresponding donor serum and many recognize novel epitopes on envelope (Env) glycoprotein gp120, illuminating new targets for vaccine design.",
+          "Analysis of neutralization by the full complement of anti-HIV broadly neutralizing monoclonal antibodies now available reveals that certain combinations of antibodies should offer markedly more favourable coverage of the enormous diversity of global circulating viruses than others and these combinations might be sought in active or passive immunization regimes.",
+          "Overall, the isolation of multiple HIV broadly neutralizing monoclonal antibodies from several donors that, in aggregate, provide broad coverage at low concentrations is a highly positive indicator for the eventual design of an effective antibody-based HIV vaccine."
+        ]
+      },
+      "gold_label": "INSUFFICIENT",
+      "gold_rationales": [],
+      "cited_doc_ids": [
+        4373433
+      ]
+    },
+    {
+      "case_id": "E053-1268",
+      "source_split": "SciFact train",
+      "claim_id": 1268,
+      "claim": "The risk of cancer rises with level of alcohol consumption.",
+      "documents": {
+        "52072815": [
+          "Summary Background Alcohol use is a leading risk factor for death and disability, but its overall association with health remains complex given the possible protective effects of moderate alcohol consumption on some conditions.",
+          "With our comprehensive approach to health accounting within the Global Burden of Diseases, Injuries, and Risk Factors Study 2016, we generated improved estimates of alcohol use and alcohol-attributable deaths and disability-adjusted life-years (DALYs) for 195 locations from 1990 to 2016, for both sexes and for 5-year age groups between the ages of 15 years and 95 years and older.",
+          "Methods Using 694 data sources of individual and population-level alcohol consumption, along with 592 prospective and retrospective studies on the risk of alcohol use, we produced estimates of the prevalence of current drinking, abstention, the distribution of alcohol consumption among current drinkers in standard drinks daily (defined as 10 g of pure ethyl alcohol), and alcohol-attributable deaths and DALYs.",
+          "We made several methodological improvements compared with previous estimates: first, we adjusted alcohol sales estimates to take into account tourist and unrecorded consumption; second, we did a new meta-analysis of relative risks for 23 health outcomes associated with alcohol use; and third, we developed a new method to quantify the level of alcohol consumption that minimises the overall risk to individual health.",
+          "Findings Globally, alcohol use was the seventh leading risk factor for both deaths and DALYs in 2016, accounting for 2·2% (95% uncertainty interval [UI] 1·5–3·0) of age-standardised female deaths and 6·8% (5·8–8·0) of age-standardised male deaths.",
+          "Among the population aged 15–49 years, alcohol use was the leading risk factor globally in 2016, with 3·8% (95% UI 3·2–4·3) of female deaths and 12·2% (10·8–13·6) of male deaths attributable to alcohol use.",
+          "For the population aged 15–49 years, female attributable DALYs were 2·3% (95% UI 2·0–2·6) and male attributable DALYs were 8·9% (7·8–9·9).",
+          "The three leading causes of attributable deaths in this age group were tuberculosis (1·4% [95% UI 1·0–1·7] of total deaths), road injuries (1·2% [0·7–1·9]), and self-harm (1·1% [0·6–1·5]).",
+          "For populations aged 50 years and older, cancers accounted for a large proportion of total alcohol-attributable deaths in 2016, constituting 27·1% (95% UI 21·2–33·3) of total alcohol-attributable female deaths and 18·9% (15·3–22·6) of male deaths.",
+          "The level of alcohol consumption that minimised harm across health outcomes was zero (95% UI 0·0–0·8) standard drinks per week.",
+          "Interpretation Alcohol use is a leading risk factor for global disease burden and causes substantial health loss.",
+          "We found that the risk of all-cause mortality, and of cancers specifically, rises with increasing levels of consumption, and the level of consumption that minimises health loss is zero.",
+          "These results suggest that alcohol control policies might need to be revised worldwide, refocusing on efforts to lower overall population-level consumption.",
+          "Funding Bill & Melinda Gates Foundation."
+        ]
+      },
+      "gold_label": "SUPPORT",
+      "gold_rationales": [
+        {
+          "source_id": "52072815",
+          "label": "SUPPORT",
+          "sentence_indices": [
+            8
+          ]
+        },
+        {
+          "source_id": "52072815",
+          "label": "SUPPORT",
+          "sentence_indices": [
+            11
+          ]
+        }
+      ],
+      "cited_doc_ids": [
+        52072815
+      ]
+    },
+    {
+      "case_id": "E053-1208",
+      "source_split": "SciFact train",
+      "claim_id": 1208,
+      "claim": "The cytokine receptor which regulates chemotaxis and formation of lymph nodes is involved in production of myeloperoxidase in the left atrium.",
+      "documents": {
+        "10284593": [
+          "Observational clinical and ex vivo studies have established a strong association between atrial fibrillation and inflammation.",
+          "However, whether inflammation is the cause or the consequence of atrial fibrillation and which specific inflammatory mediators may increase the atria's susceptibility to fibrillation remain elusive.",
+          "Here we provide experimental and clinical evidence for the mechanistic involvement of myeloperoxidase (MPO), a heme enzyme abundantly expressed by neutrophils, in the pathophysiology of atrial fibrillation.",
+          "MPO-deficient mice pretreated with angiotensin II (AngII) to provoke leukocyte activation showed lower atrial tissue abundance of the MPO product 3-chlorotyrosine, reduced activity of matrix metalloproteinases and blunted atrial fibrosis as compared to wild-type mice.",
+          "Upon right atrial electrophysiological stimulation, MPO-deficient mice were protected from atrial fibrillation, which was reversed when MPO was restored.",
+          "Humans with atrial fibrillation had higher plasma concentrations of MPO and a larger MPO burden in right atrial tissue as compared to individuals devoid of atrial fibrillation.",
+          "In the atria, MPO colocalized with markedly increased formation of 3-chlorotyrosine.",
+          "Our data demonstrate that MPO is a crucial prerequisite for structural remodeling of the myocardium, leading to an increased vulnerability to atrial fibrillation."
+        ]
+      },
+      "gold_label": "INSUFFICIENT",
+      "gold_rationales": [],
+      "cited_doc_ids": [
+        10284593
+      ]
+    },
+    {
+      "case_id": "E053-1236",
+      "source_split": "SciFact train",
+      "claim_id": 1236,
+      "claim": "The morphology change from large white adipocytes to small brown adipocytes is a sign of increased energy expenditure potential in white adipose tissue.",
+      "documents": {
+        "17973161": [
+          "Uncoupling protein 1 (UCP1) is highly expressed in brown adipose tissue, where it generates heat by uncoupling electron transport from ATP production.",
+          "UCP1 is also found outside classical brown adipose tissue depots, in adipocytes that are termed 'brite' (brown-in-white) or 'beige'.",
+          "In humans, the presence of brite or beige (brite/beige) adipocytes is correlated with a lean, metabolically healthy phenotype, but whether a causal relationship exists is not clear.",
+          "Here we report that human brite/beige adipocyte progenitors proliferate in response to pro-angiogenic factors, in association with expanding capillary networks.",
+          "Adipocytes formed from these progenitors transform in response to adenylate cyclase activation from being UCP1 negative to being UCP1 positive, which is a defining feature of the beige/brite phenotype, while displaying uncoupled respiration.",
+          "When implanted into normal chow-fed, or into high-fat diet (HFD)-fed, glucose-intolerant NOD-scid IL2rg(null) (NSG) mice, brite/beige adipocytes activated in vitro enhance systemic glucose tolerance.",
+          "These adipocytes express neuroendocrine and secreted factors, including the pro-protein convertase PCSK1, which is strongly associated with human obesity.",
+          "Pro-angiogenic conditions therefore drive the proliferation of human beige/brite adipocyte progenitors, and activated beige/brite adipocytes can affect systemic glucose homeostasis, potentially through a neuroendocrine mechanism."
+        ]
+      },
+      "gold_label": "INSUFFICIENT",
+      "gold_rationales": [],
+      "cited_doc_ids": [
+        17973161
+      ]
+    },
+    {
+      "case_id": "E053-969",
+      "source_split": "SciFact train",
+      "claim_id": 969,
+      "claim": "PrimPol degrades short DNA replication intermediates on the leading strand during DNA replication.",
+      "documents": {
+        "19356271": [
+          "Prim-pol is a recently identified DNA primase-polymerase belonging to the archaeao-eukaryotic primase (AEP) superfamily.",
+          "Here, we characterize a previously unrecognized prim-pol in human cells, which we designate hPrimpol1 (human primase-polymerase 1).",
+          "hPrimpol1 possesses primase and DNA polymerase activities in vitro, interacts directly with RPA1 and is recruited to sites of DNA damage and stalled replication forks in an RPA1-dependent manner.",
+          "Cells depleted of hPrimpol1 display increased spontaneous DNA damage and defects in the restart of stalled replication forks.",
+          "Both RPA1 binding and the primase activity of hPrimpol1 are required for its cellular function during DNA replication.",
+          "Our results indicate that hPrimpol1 is a novel factor involved in the response to DNA replication stress."
+        ],
+        "17368516": [
+          "We describe a second primase in human cells, PrimPol, which has the ability to start DNA chains with deoxynucleotides unlike regular primases, which use exclusively ribonucleotides.",
+          "Moreover, PrimPol is also a DNA polymerase tailored to bypass the most common oxidative lesions in DNA, such as abasic sites and 8-oxoguanine.",
+          "Subcellular fractionation and immunodetection studies indicated that PrimPol is present in both nuclear and mitochondrial DNA compartments.",
+          "PrimPol activity is detectable in mitochondrial lysates from human and mouse cells but is absent from mitochondria derived from PRIMPOL knockout mice.",
+          "PRIMPOL gene silencing or ablation in human and mouse cells impaired mitochondrial DNA replication.",
+          "On the basis of the synergy observed with replicative DNA polymerases Polγ and Polε, PrimPol is proposed to facilitate replication fork progression by acting as a translesion DNA polymerase or as a specific DNA primase reinitiating downstream of lesions that block synthesis during both mitochondrial and nuclear DNA replication."
+        ]
+      },
+      "gold_label": "INSUFFICIENT",
+      "gold_rationales": [],
+      "cited_doc_ids": [
+        19356271,
+        17368516
+      ]
+    },
+    {
+      "case_id": "E053-330",
+      "source_split": "SciFact train",
+      "claim_id": 330,
+      "claim": "Deltex has no known interactions with eIF3f.",
+      "documents": {
+        "9505448": [
+          "Activation of the mammalian Notch receptor after ligand binding relies on a succession of events including metalloprotease-cleavage, endocytosis, monoubiquitination, and eventually processing by the gamma-secretase, giving rise to a soluble, transcriptionally active molecule.",
+          "The Notch1 receptor was proposed to be monoubiquitinated before its gamma-secretase cleavage; the targeted lysine has been localized to its submembrane domain.",
+          "Investigating how this step might be regulated by a deubiquitinase (DUB) activity will provide new insight for understanding Notch receptor activation and downstream signaling.",
+          "An immunofluorescence-based screening of an shRNA library allowed us to identify eIF3f, previously known as one of the subunits of the translation initiation factor eIF3, as a DUB targeting the activated Notch receptor.",
+          "We show that eIF3f has an intrinsic DUB activity.",
+          "Knocking down eIF3f leads to an accumulation of monoubiquitinated forms of activated Notch, an effect counteracted by murine WT eIF3f but not by a catalytically inactive mutant.",
+          "We also show that eIF3f is recruited to activated Notch on endocytic vesicles by the putative E3 ubiquitin ligase Deltex1, which serves as a bridging factor.",
+          "Finally, catalytically inactive forms of eIF3f as well as shRNAs targeting eIF3f repress Notch activation in a coculture assay, showing that eIF3f is a new positive regulator of the Notch pathway.",
+          "Our results support two new and provocative conclusions: (1) The activated form of Notch needs to be deubiquitinated before being processed by the gamma-secretase activity and entering the nucleus, where it fulfills its transcriptional function.",
+          "(2) The enzyme accounting for this deubiquitinase activity is eIF3f, known so far as a translation initiation factor.",
+          "These data improve our knowledge of Notch signaling but also open new avenues of research on the Zomes family and the translation initiation factors."
+        ]
+      },
+      "gold_label": "CONTRADICT",
+      "gold_rationales": [
+        {
+          "source_id": "9505448",
+          "label": "CONTRADICT",
+          "sentence_indices": [
+            6
+          ]
+        }
+      ],
+      "cited_doc_ids": [
+        9505448
+      ]
+    },
+    {
+      "case_id": "E053-9",
+      "source_split": "SciFact train",
+      "claim_id": 9,
+      "claim": "32% of liver transplantation programs required patients to discontinue methadone treatment in 2001.",
+      "documents": {
+        "44265107": [
+          "ContextChronic hepatitis C is the leading cause for liver transplantation in the United States.",
+          "Intravenous drug use, the major risk factor, accounts for approximately 60% of hepatitis C virus transmission.",
+          "Information from the United Network of Organ Sharing (UNOS) does not address substance use among liver transplantation patients.",
+          "ObjectiveTo identify addiction-related criteria for admission to the UNOS liver transplantation waiting list and posttransplantation problems experienced by patients who are prescribed maintenance methadone.",
+          "Design, Setting, and ParticipantsMail survey of all 97 adult US liver transplantation programs (belonging to UNOS) in March 2000 with telephone follow-up conducted in May and June 2000.Main Outcome MeasuresPrograms' acceptance and management of patients with past or present substance use disorder.",
+          "ResultsOf the 97 programs surveyed, 87 (90%) responded.",
+          "All accept applicants with a history of alcoholism or other addictions, including heroin dependence.",
+          "Eighty-eight percent of the responding programs require at least 6 months of abstinence from alcohol; 83% from illicit drugs.",
+          "Ninety-four percent have addiction treatment requirements.",
+          "Consultations from substance abuse specialists are obtained by 86%.",
+          "Patients receiving methadone maintenance are accepted by 56% of the responding programs.",
+          "Approximately 180 patients receiving methadone maintenance are reported to have undergone liver transplantation.",
+          "ConclusionsMost liver transplantation programs have established policies for patients with substance use disorders.",
+          "Opiate-dependent patients receiving opiate replacement therapy seem underrepresented in transplantation programs.",
+          "Little anecdotal evidence for negative impact of opiate replacement therapy on liver transplantation outcome was found.",
+          "Policies requiring discontinuation of methadone in 32% of all programs contradict the evidence base for efficacy of long-term replacement therapies and potentially result in relapse of previously stable patients."
+        ]
+      },
+      "gold_label": "SUPPORT",
+      "gold_rationales": [
+        {
+          "source_id": "44265107",
+          "label": "SUPPORT",
+          "sentence_indices": [
+            15
+          ]
+        }
+      ],
+      "cited_doc_ids": [
+        44265107
+      ]
+    },
+    {
+      "case_id": "E053-472",
+      "source_split": "SciFact train",
+      "claim_id": 472,
+      "claim": "Glucose restriction to 0.05% reduces RLS (replicative life span) by 20-40% in S. cerevisiae.",
+      "documents": {
+        "7185591": [
+          "Calorie restriction slows aging and increases life span in many organisms.",
+          "In yeast, a mechanistic explanation has been proposed whereby calorie restriction slows aging by activating Sir2.",
+          "Here we report the identification of a Sir2-independent pathway responsible for a majority of the longevity benefit associated with calorie restriction.",
+          "Deletion of FOB1 and overexpression of SIR2 have been previously found to increase life span by reducing the levels of toxic rDNA circles in aged mother cells.",
+          "We find that combining calorie restriction with either of these genetic interventions dramatically enhances longevity, resulting in the longest-lived yeast strain reported thus far.",
+          "Further, calorie restriction results in a greater life span extension in cells lacking both Sir2 and Fob1 than in cells where Sir2 is present.",
+          "These findings indicate that Sir2 and calorie restriction act in parallel pathways to promote longevity in yeast and, perhaps, higher eukaryotes."
+        ],
+        "26330861": [
+          "Calorie restriction extends life-span in a wide variety of organisms.",
+          "Although it has been suggested that calorie restriction may work by reducing the levels of reactive oxygen species produced during respiration, the mechanism by which this regimen slows aging is uncertain.",
+          "Here, we mimicked calorie restriction in yeast by physiological or genetic means and showed a substantial extension in life-span.",
+          "This extension was not observed in strains mutant for SIR2 (which encodes the silencing protein Sir2p) or NPT1 (a gene in a pathway in the synthesis of NAD, the oxidized form of nicotinamide adenine dinucleotide).",
+          "These findings suggest that the increased longevity induced by calorie restriction requires the activation of Sir2p by NAD."
+        ],
+        "4414481": [
+          "Calorie restriction (CR) extends lifespan in a wide spectrum of organisms and is the only regimen known to lengthen the lifespan of mammals.",
+          "We established a model of CR in budding yeast Saccharomyces cerevisiae.",
+          "In this system, lifespan can be extended by limiting glucose or by reducing the activity of the glucose-sensing cyclic-AMP-dependent kinase (PKA).",
+          "Lifespan extension in a mutant with reduced PKA activity requires Sir2 and NAD (nicotinamide adenine dinucleotide).",
+          "In this study we explore how CR activates Sir2 to extend lifespan.",
+          "Here we show that the shunting of carbon metabolism toward the mitochondrial tricarboxylic acid cycle and the concomitant increase in respiration play a central part in this process.",
+          "We discuss how this metabolic strategy may apply to CR in animals."
+        ]
+      },
+      "gold_label": "INSUFFICIENT",
+      "gold_rationales": [],
+      "cited_doc_ids": [
+        7185591,
+        26330861,
+        4414481
+      ]
+    },
+    {
+      "case_id": "E053-505",
+      "source_split": "SciFact train",
+      "claim_id": 505,
+      "claim": "Helicobacter pylori-induced aberrant NF-kB-dependent expression of activation-induced cytidine deaminase contributes to the mutagenesis of host DNA.",
+      "documents": {
+        "22703082": [
+          "Infection with Helicobacter pylori (H. pylori) is a risk factor for the development of gastric cancer.",
+          "Here we show that infection of gastric epithelial cells with 'cag' pathogenicity island (cagPAI)-positive H. pylori induced aberrant expression of activation-induced cytidine deaminase (AID), a member of the cytidine-deaminase family that acts as a DNA- and RNA-editing enzyme, via the IκB kinase–dependent nuclear factor-κB activation pathway.",
+          "H. pylori–mediated upregulation of AID resulted in the accumulation of nucleotide alterations in the TP53 tumor suppressor gene in gastric cells in vitro.",
+          "Our findings provide evidence that aberrant AID expression caused by H. pylori infection might be a mechanism of mutation accumulation in the gastric mucosa during H. pylori–associated gastric carcinogenesis."
+        ]
+      },
+      "gold_label": "SUPPORT",
+      "gold_rationales": [
+        {
+          "source_id": "22703082",
+          "label": "SUPPORT",
+          "sentence_indices": [
+            1
+          ]
+        },
+        {
+          "source_id": "22703082",
+          "label": "SUPPORT",
+          "sentence_indices": [
+            3
+          ]
+        }
+      ],
+      "cited_doc_ids": [
+        22703082
+      ]
+    },
+    {
+      "case_id": "E053-1355",
+      "source_split": "SciFact train",
+      "claim_id": 1355,
+      "claim": "V-9302 inhibits antitumor responses by decreasing cell death and oxidative stress.",
+      "documents": {
+        "5256564": [
+          "The unique metabolic demands of cancer cells underscore potentially fruitful opportunities for drug discovery in the era of precision medicine.",
+          "However, therapeutic targeting of cancer metabolism has led to surprisingly few new drugs to date.",
+          "The neutral amino acid glutamine serves as a key intermediate in numerous metabolic processes leveraged by cancer cells, including biosynthesis, cell signaling, and oxidative protection.",
+          "Herein we report the preclinical development of V-9302, a competitive small molecule antagonist of transmembrane glutamine flux that selectively and potently targets the amino acid transporter ASCT2.",
+          "Pharmacological blockade of ASCT2 with V-9302 resulted in attenuated cancer cell growth and proliferation, increased cell death, and increased oxidative stress, which collectively contributed to antitumor responses in vitro and in vivo.",
+          "This is the first study, to our knowledge, to demonstrate the utility of a pharmacological inhibitor of glutamine transport in oncology, representing a new class of targeted therapy and laying a framework for paradigm-shifting therapies targeting cancer cell metabolism."
+        ]
+      },
+      "gold_label": "CONTRADICT",
+      "gold_rationales": [
+        {
+          "source_id": "5256564",
+          "label": "CONTRADICT",
+          "sentence_indices": [
+            4
+          ]
+        }
+      ],
+      "cited_doc_ids": [
+        5256564
+      ]
+    },
+    {
+      "case_id": "E053-68",
+      "source_split": "SciFact train",
+      "claim_id": 68,
+      "claim": "Activated Cdk5 regulates DNA damage-induced neuronal death.",
+      "documents": {
+        "21295300": [
+          "The phosphatidylinositol-3-kinase-like kinase ATM (ataxia-telangiectasia mutated) has a central role in coordinating DNA damage responses, including cell-cycle checkpoint control, DNA repair and apoptosis.",
+          "Mutations of ATM cause a spectrum of defects ranging from neurodegeneration to cancer predisposition.",
+          "However, the mechanism by which DNA damage activates ATM is poorly understood.",
+          "Here we show that Cdk5 (cyclin-dependent kinase 5), activated by DNA damage, directly phosphorylates ATM at Ser 794 in post-mitotic neurons.",
+          "Phosphorylation at Ser 794 precedes, and is required for, ATM autophosphorylation at Ser 1981, and activates ATM kinase activity.",
+          "The Cdk5-ATM signal regulates phosphorylation and function of the ATM targets p53 and H2AX.",
+          "Interruption of the Cdk5-ATM pathway attenuates DNA-damage-induced neuronal cell cycle re-entry and expression of the p53 targets PUMA and Bax, protecting neurons from death.",
+          "Thus, activation of Cdk5 by DNA damage serves as a critical signal to initiate the ATM response and regulate ATM-dependent cellular processes."
+        ]
+      },
+      "gold_label": "SUPPORT",
+      "gold_rationales": [
+        {
+          "source_id": "21295300",
+          "label": "SUPPORT",
+          "sentence_indices": [
+            6
+          ]
+        }
+      ],
+      "cited_doc_ids": [
+        21295300
+      ]
+    },
+    {
+      "case_id": "E053-631",
+      "source_split": "SciFact train",
+      "claim_id": 631,
+      "claim": "Inhibiting HDAC6 increases survival of mice with ARID1A mutated tumors.",
+      "documents": {
+        "5468807": [
+          "ARID1A, encoding a subunit of the SWI/SNF chromatin-remodelling complex, is the most frequently mutated epigenetic regulator across all human cancers.",
+          "ARID1A and TP53 mutations are typically mutually exclusive.",
+          "Therapeutic approaches that correlate with this genetic characteristic remain to be explored.",
+          "Here, we show that HDAC6 activity is essential in ARID1A-mutated ovarian cancers.",
+          "Inhibition of HDAC6 activity using a clinically applicable small-molecule inhibitor significantly improved the survival of mice bearing ARID1A-mutated tumours.",
+          "This correlated with the suppression of growth and dissemination of ARID1A-mutated, but not wild-type, tumours.",
+          "The dependence on HDAC6 activity in ARID1A-mutated cells correlated with a direct transcriptional repression of HDAC6 by ARID1A.",
+          "HDAC6 inhibition selectively promoted apoptosis of ARID1A-mutated cells.",
+          "HDAC6 directly deacetylates Lys120 of p53, a pro-apoptotic post-translational modification.",
+          "Thus, ARID1A mutation inactivates the apoptosis-promoting function of p53 by upregulating HDAC6.",
+          "Together, these results indicate that pharmacological inhibition of HDAC6 is a therapeutic strategy for ARID1A-mutated cancers."
+        ]
+      },
+      "gold_label": "SUPPORT",
+      "gold_rationales": [
+        {
+          "source_id": "5468807",
+          "label": "SUPPORT",
+          "sentence_indices": [
+            4
+          ]
+        }
+      ],
+      "cited_doc_ids": [
+        5468807
+      ]
+    },
+    {
+      "case_id": "E053-894",
+      "source_split": "SciFact train",
+      "claim_id": 894,
+      "claim": "Osteoparthritis (OA) is characterized by degeneration of articular cartilage, joint edge, and subchondral bone hyperplasia.",
+      "documents": {
+        "14724693": [
+          "CONTEXT Chronic low back pain (LBP) with degenerative lumbar osteoarthritis (OA) is widespread in the adult population.",
+          "Although glucosamine is increasingly used by patients with chronic LBP, little is known about its effect in this setting.   \n",
+          "OBJECTIVE To investigate the effect of glucosamine in patients with chronic LBP and degenerative lumbar OA.   \n",
+          "DESIGN, SETTING, AND PARTICIPANTS A double-blind, randomized, placebo-controlled trial conducted at Oslo University Hospital Outpatient Clinic, Oslo, Norway, with 250 patients older than 25 years of age with chronic LBP (>6 months) and degenerative lumbar OA.   \n",
+          "INTERVENTIONS Daily intake of 1500 mg of oral glucosamine (n = 125) or placebo (n = 125) for 6 months, with assessment of effect after the 6-month intervention period and at 1 year (6 months postintervention).   \n",
+          "MAIN OUTCOME MEASURES The primary outcome was pain-related disability measured with the Roland Morris Disability Questionnaire (RMDQ).",
+          "Secondary outcomes were numerical scores from pain-rating scales of patients at rest and during activity, and the quality-of-life EuroQol-5 Dimensions (EQ-5D) instrument.",
+          "Data collection occurred during the intervention period at baseline, 6 weeks, 3 and 6 months, and again 6 months following the intervention at 1 year.",
+          "Group differences were analyzed using linear mixed models analysis.   \n",
+          "RESULTS At baseline, mean RMDQ scores were 9.2 (95% confidence interval [CI], 8.4-10.0) for glucosamine and 9.7 (95% CI, 8.9-10.5) for the placebo group (P = .37).",
+          "At 6 months, the mean RMDQ score was the same for the glucosamine and placebo groups (5.0; 95% CI, 4.2-5.8).",
+          "At 1 year, the mean RMDQ scores were 4.8 (95% CI, 3.9-5.6) for glucosamine and 5.5 (95% CI, 4.7-6.4) for the placebo group.",
+          "No statistically significant difference in change between groups was found when assessed after the 6-month intervention period and at 1 year: RMDQ (P = .72), LBP at rest (P = .91), LBP during activity (P = .97), and quality-of-life EQ-5D (P = .20).",
+          "Mild adverse events were reported in 40 patients in the glucosamine group and 46 in the placebo group (P = .48).   \n",
+          "CONCLUSIONS Among patients with chronic LBP and degenerative lumbar OA, 6-month treatment with oral glucosamine compared with placebo did not result in reduced pain-related disability after the 6-month intervention and after 1-year follow-up.   \n",
+          "TRIAL REGISTRATION clinicaltrials.gov Identifier: NCT00404079."
+        ]
+      },
+      "gold_label": "INSUFFICIENT",
+      "gold_rationales": [],
+      "cited_doc_ids": [
+        14724693
+      ]
+    },
+    {
+      "case_id": "E053-927",
+      "source_split": "SciFact train",
+      "claim_id": 927,
+      "claim": "Patients with common epithelial cancers are less likely to have an emergency event as their first hospital admission if they live in resource-deprived areas.",
+      "documents": {
+        "16390264": [
+          "OBJECTIVES To determine the extent to which type of hospital admission (emergency compared with elective) and surgical procedure varied by socioeconomic circumstances, age, sex, and year of admission for colorectal, breast, and lung cancer.   \n",
+          "DESIGN Repeated cross sectional study with data from individual patients, 1 April 1999 to 31 March 2006.   \n",
+          "SETTING Hospital episode statistics (HES) dataset.   \n",
+          "PARTICIPANTS 564 821 patients aged 50 and over admitted with a diagnosis of colorectal, breast, or lung cancer.   \n",
+          "MAIN OUTCOME MEASURES Proportion of patients admitted as emergencies, and the proportion receiving the recommended surgical treatment.   \n",
+          "RESULTS Patients from deprived areas, older people, and women were more likely to be admitted as emergencies.",
+          "For example, the adjusted odds ratio for patients with breast cancer in the least compared with most deprived fifth of deprivation was 0.63 (95% confidence interval 0.60 to 0.66) and the adjusted odds ratio for patients with lung cancer aged 80-89 compared with those aged 50-59 was 3.13 (2.93 to 3.34).",
+          "There were some improvements in disparities between age groups but not for patients living in deprived areas over time.",
+          "Patients from deprived areas were less likely to receive preferred procedures for rectal, breast, and lung cancer.",
+          "These findings did not improve with time.",
+          "For example, 67.4% (3529/5237) of patients in the most deprived fifth of deprivation had anterior resection for rectal cancer compared with 75.5% (4497/5959) of patients in the least deprived fifth (1.34, 1.22 to 1.47).",
+          "Over half (54.0%, 11 256/20 849) of patients in the most deprived fifth of deprivation had breast conserving surgery compared with 63.7% (18 445/28 960) of patients in the least deprived fifth (1.21, 1.16 to 1.26).",
+          "Men were less likely than women to undergo anterior resection and lung cancer resection and older people were less likely to receive breast conserving surgery and lung cancer resection.",
+          "For example, the adjusted odds ratio for lung cancer patients aged 80-89 compared with those aged 50-59 was 0.52 (0.46 to 0.59).",
+          "Conclusions Despite the implementation of the NHS Cancer Plan, social factors still strongly influence access to and the provision of care."
+        ]
+      },
+      "gold_label": "CONTRADICT",
+      "gold_rationales": [
+        {
+          "source_id": "16390264",
+          "label": "CONTRADICT",
+          "sentence_indices": [
+            6,
+            7
+          ]
+        },
+        {
+          "source_id": "16390264",
+          "label": "CONTRADICT",
+          "sentence_indices": [
+            10
+          ]
+        }
+      ],
+      "cited_doc_ids": [
+        16390264
+      ]
+    },
+    {
+      "case_id": "E053-1003",
+      "source_split": "SciFact train",
+      "claim_id": 1003,
+      "claim": "RAD52 is involved in break-induced DNA replication (BIR).",
+      "documents": {
+        "14332945": [
+          "Human cancers are characterized by the presence of oncogene-induced DNA replication stress (DRS), making them dependent on repair pathways such as break-induced replication (BIR) for damaged DNA replication forks.",
+          "To better understand BIR, we performed a targeted siRNA screen for genes whose depletion inhibited G1 to S phase progression when oncogenic cyclin E was overexpressed.",
+          "RAD52, a gene dispensable for normal development in mice, was among the top hits.",
+          "In cells in which fork collapse was induced by oncogenes or chemicals, the Rad52 protein localized to DRS foci.",
+          "Depletion of Rad52 by siRNA or knockout of the gene by CRISPR/Cas9 compromised restart of collapsed forks and led to DNA damage in cells experiencing DRS.",
+          "Furthermore, in cancer-prone, heterozygous APC mutant mice, homozygous deletion of the Rad52 gene suppressed tumor growth and prolonged lifespan.",
+          "We therefore propose that mammalian RAD52 facilitates repair of collapsed DNA replication forks in cancer cells."
+        ],
+        "4319844": [
+          "Alternative lengthening of telomeres (ALT) is a telomerase-independent telomere maintenance mechanism that occurs in a subset of cancers.",
+          "By analyzing telomerase-positive cells and their human TERC knockout-derived ALT human cell lines, we show that ALT cells harbor more fragile telomeres representing telomere replication problems.",
+          "ALT-associated replication defects trigger mitotic DNA synthesis (MiDAS) at telomeres in a RAD52-dependent, but RAD51-independent, manner.",
+          "Telomeric MiDAS is a conservative DNA synthesis process, potentially mediated by break-induced replication, similar to type II ALT survivors in Saccharomyces cerevisiae Replication stresses induced by ectopic oncogenic expression of cyclin E, G-quadruplexes, or R-loop formation facilitate the ALT pathway and lead to telomere clustering, a hallmark of ALT cancers.",
+          "The TIMELESS/TIPIN complex suppresses telomere clustering and telomeric MiDAS, whereas the SMC5/6 complex promotes them.",
+          "In summary, ALT cells exhibit more telomere replication defects that result in persistent DNA damage responses at telomeres, leading to the engagement of telomeric MiDAS (spontaneous mitotic telomere synthesis) that is triggered by DNA replication stress, a potential driver of genomic duplications in cancer."
+        ],
+        "4899981": [
+          "Telomeres resemble common fragile sites (CFSs) in that they are difficult-to-replicate and exhibit fragility in mitosis in response to DNA replication stress.",
+          "At CFSs, this fragility is associated with a delay in the completion of DNA replication until early mitosis, whereupon cells are proposed to switch to a RAD52-dependent form of break-induced replication.",
+          "Here, we show that this mitotic DNA synthesis (MiDAS) is also a feature of human telomeres.",
+          "Telomeric MiDAS is not restricted to those telomeres displaying overt fragility, and is a feature of a wide range of cell lines irrespective of whether their telomeres are maintained by telomerase or by the alternative lengthening of telomeres (ALT) mechanism.",
+          "MiDAS at telomeres requires RAD52, and is mechanistically similar to CFS-associated MiDAS, with the notable exception that telomeric MiDAS does not require the MUS81-EME1 endonuclease.",
+          "We propose a model whereby replication stress initiates a RAD52-dependent form of break-induced replication that bypasses a requirement for MUS81-EME1 to complete DNA synthesis in mitosis."
+        ]
+      },
+      "gold_label": "SUPPORT",
+      "gold_rationales": [
+        {
+          "source_id": "14332945",
+          "label": "SUPPORT",
+          "sentence_indices": [
+            6
+          ]
+        },
+        {
+          "source_id": "4319844",
+          "label": "SUPPORT",
+          "sentence_indices": [
+            2
+          ]
+        },
+        {
+          "source_id": "4899981",
+          "label": "SUPPORT",
+          "sentence_indices": [
+            1
+          ]
+        },
+        {
+          "source_id": "4899981",
+          "label": "SUPPORT",
+          "sentence_indices": [
+            5
+          ]
+        }
+      ],
+      "cited_doc_ids": [
+        14332945,
+        4319844,
+        4899981
+      ]
+    },
+    {
+      "case_id": "E053-548",
+      "source_split": "SciFact train",
+      "claim_id": 548,
+      "claim": "IL-6 signaling plays a major role in atherosclerotic cardiovascular disease.",
+      "documents": {
+        "18199839": [
+          "BACKGROUND Persistent inflammation has been proposed to contribute to various stages in the pathogenesis of cardiovascular disease.",
+          "Interleukin-6 receptor (IL6R) signalling propagates downstream inflammation cascades.",
+          "To assess whether this pathway is causally relevant to coronary heart disease, we studied a functional genetic variant known to affect IL6R signalling.   \n",
+          "METHODS In a collaborative meta-analysis, we studied Asp358Ala (rs2228145) in IL6R in relation to a panel of conventional risk factors and inflammation biomarkers in 125,222 participants.",
+          "We also compared the frequency of Asp358Ala in 51,441 patients with coronary heart disease and in 136,226 controls.",
+          "To gain insight into possible mechanisms, we assessed Asp358Ala in relation to localised gene expression and to postlipopolysaccharide stimulation of interleukin 6.   \n",
+          "FINDINGS The minor allele frequency of Asp358Ala was 39%.",
+          "Asp358Ala was not associated with lipid concentrations, blood pressure, adiposity, dysglycaemia, or smoking (p value for association per minor allele ≥0·04 for each).",
+          "By contrast, for every copy of 358Ala inherited, mean concentration of IL6R increased by 34·3% (95% CI 30·4-38·2) and of interleukin 6 by 14·6% (10·7-18·4), and mean concentration of C-reactive protein was reduced by 7·5% (5·9-9·1) and of fibrinogen by 1·0% (0·7-1·3).",
+          "For every copy of 358Ala inherited, risk of coronary heart disease was reduced by 3·4% (1·8-5·0).",
+          "Asp358Ala was not related to IL6R mRNA levels or interleukin-6 production in monocytes.   \n",
+          "INTERPRETATION Large-scale human genetic and biomarker data are consistent with a causal association between IL6R-related pathways and coronary heart disease.   \n",
+          "FUNDING British Heart Foundation; UK Medical Research Council; UK National Institute of Health Research, Cambridge Biomedical Research Centre; BUPA Foundation."
+        ]
+      },
+      "gold_label": "SUPPORT",
+      "gold_rationales": [
+        {
+          "source_id": "18199839",
+          "label": "SUPPORT",
+          "sentence_indices": [
+            8,
+            9
+          ]
+        },
+        {
+          "source_id": "18199839",
+          "label": "SUPPORT",
+          "sentence_indices": [
+            11
+          ]
+        }
+      ],
+      "cited_doc_ids": [
+        18199839
+      ]
+    },
+    {
+      "case_id": "E053-281",
+      "source_split": "SciFact train",
+      "claim_id": 281,
+      "claim": "Concentrations of SNV and CNV in stem-cell regulatory elements and binding sites of transcription factors in iPSC-lines are distinct from their founding cells.",
+      "documents": {
+        "4632921": [
+          "In this study, we used whole-genome sequencing and gene expression profiling of 215 human induced pluripotent stem cell (iPSC) lines from different donors to identify genetic variants associated with RNA expression for 5,746 genes.",
+          "We were able to predict causal variants for these expression quantitative trait loci (eQTLs) that disrupt transcription factor binding and validated a subset of them experimentally.",
+          "We also identified copy-number variant (CNV) eQTLs, including some that appear to affect gene expression by altering the copy number of intergenic regulatory regions.",
+          "In addition, we were able to identify effects on gene expression of rare genic CNVs and regulatory single-nucleotide variants and found that reactivation of gene expression on the X chromosome depends on gene chromosomal position.",
+          "Our work highlights the value of iPSCs for genetic association analyses and provides a unique resource for investigating the genetic regulation of gene expression in pluripotent cells."
+        ]
+      },
+      "gold_label": "INSUFFICIENT",
+      "gold_rationales": [],
+      "cited_doc_ids": [
+        4632921
+      ]
+    },
+    {
+      "case_id": "E053-154",
+      "source_split": "SciFact train",
+      "claim_id": 154,
+      "claim": "B3-Galectin increases cell resistance to tyrosine kinase inhibitors (TKIs) by engaging the alternate KRAS-RalB signaling complex downstream of EGFR.",
+      "documents": {
+        "4702639": [
+          "Tumour cells, with stem-like properties, are highly aggressive and often show drug resistance.",
+          "Here, we reveal that integrin αvβ3 serves as a marker of breast, lung and pancreatic carcinomas with stem-like properties that are highly resistant to receptor tyrosine kinase inhibitors such as erlotinib.",
+          "This was observed in vitro and in mice bearing patient-derived tumour xenografts or in clinical specimens from lung cancer patients who had progressed on erlotinib.",
+          "Mechanistically, αvβ3, in the unliganded state, recruits KRAS and RalB to the tumour cell plasma membrane, leading to the activation of TBK1 and NF-κB. In fact, αvβ3 expression and the resulting KRAS–RalB–NF-κB pathway were both necessary and sufficient for tumour initiation, anchorage independence, self-renewal and erlotinib resistance.",
+          "Pharmacological targeting of this pathway with bortezomib reversed both tumour stemness and erlotinib resistance.",
+          "These findings not only identify αvβ3 as a marker/driver of carcinoma stemness but also reveal a therapeutic strategy to sensitize such tumours to RTK inhibition."
+        ]
+      },
+      "gold_label": "INSUFFICIENT",
+      "gold_rationales": [],
+      "cited_doc_ids": [
+        4702639
+      ]
+    },
+    {
+      "case_id": "E053-134",
+      "source_split": "SciFact train",
+      "claim_id": 134,
+      "claim": "Assessing treatment adherence is more beneficial to clinical practice than measuring routine outcomes.",
+      "documents": {
+        "4695046": [
+          "OBJECTIVES To examine the effect of routinely administered psychiatric questionnaires on the recognition, management, and outcome of psychiatric disorders in non-psychiatric settings.   \n",
+          "DATA SOURCES Embase, Medline, PsycLIT, Cinahl, Cochrane Controlled Trials Register, and hand searches of key journals.   \n",
+          "METHODS A systematic review of randomised controlled trials of the administration and routine feedback of psychiatric screening and outcome questionnaires to clinicians in non-psychiatric settings.",
+          "Narrative overview of key design features and end points, together with a random effects quantitative synthesis of comparable studies.   \n",
+          "MAIN OUTCOME MEASURES Recognition of psychiatric disorders after feedback of questionnaire results; interventions for psychiatric disorders; and outcome of psychiatric disorders.   \n",
+          "RESULTS Nine randomised studies were identified that examined the use of common psychiatric instruments in primary care and general hospital settings.",
+          "Studies compared the effect of the administration of these instruments followed by the feedback of the results to clinicians, with administration with no feedback.",
+          "Meta-analytic pooling was possible for four of these studies (2457 participants), which measured the effect of feedback on the recognition of depressive disorders.",
+          "Routine administration and feedback of scores for all patients (irrespective of score) did not increase the overall rate of recognition of mental disorders such as anxiety and depression (relative risk of detection of depression by clinician after feedback 0.95, 95% confidence interval 0.83 to 1.09).",
+          "Two studies showed that routine administration followed by selective feedback for only high scorers increased the rate of recognition of depression (relative risk of detection of depression after feedback 2.64, 1.62 to 4.31).",
+          "This increased recognition, however, did not translate into an increased rate of intervention.",
+          "Overall, studies of routine administration of psychiatric measures did not show an effect on patient outcome.   \n",
+          "CONCLUSIONS The routine measurement of outcome is a costly exercise.",
+          "Little evidence shows that it is of benefit in improving psychosocial outcomes of those with psychiatric disorder managed in non-psychiatric settings."
+        ]
+      },
+      "gold_label": "INSUFFICIENT",
+      "gold_rationales": [],
+      "cited_doc_ids": [
+        4695046
+      ]
+    },
+    {
+      "case_id": "E053-32",
+      "source_split": "SciFact train",
+      "claim_id": 32,
+      "claim": "A country's Vaccine Alliance (GAVI) eligibility is not indictivate of accelerated adoption of the Hub vaccine.",
+      "documents": {
+        "12428497": [
+          "BACKGROUND Adoption of new and underutilized vaccines by national immunization programs is an essential step towards reducing child mortality.",
+          "Policy decisions to adopt new vaccines in high mortality countries often lag behind decisions in high-income countries.",
+          "Using the case of Haemophilus influenzae type b (Hib) vaccine, this paper endeavors to explain these delays through the analysis of country-level economic, epidemiological, programmatic and policy-related factors, as well as the role of the Global Alliance for Vaccines and Immunisation (GAVI Alliance).   \n",
+          "METHODS AND FINDINGS Data for 147 countries from 1990 to 2007 were analyzed in accelerated failure time models to identify factors that are associated with the time to decision to adopt Hib vaccine.",
+          "In multivariable models that control for Gross National Income, region, and burden of Hib disease, the receipt of GAVI support speeded the time to decision by a factor of 0.37 (95% CI 0.18-0.76), or 63%.",
+          "The presence of two or more neighboring country adopters accelerated decisions to adopt by a factor of 0.50 (95% CI 0.33-0.75).",
+          "For each 1% increase in vaccine price, decisions to adopt are delayed by a factor of 1.02 (95% CI 1.00-1.04).",
+          "Global recommendations and local studies were not associated with time to decision.   \n",
+          "CONCLUSIONS This study substantiates previous findings related to vaccine price and presents new evidence to suggest that GAVI eligibility is associated with accelerated decisions to adopt Hib vaccine.",
+          "The influence of neighboring country decisions was also highly significant, suggesting that approaches to support the adoption of new vaccines should consider supply- and demand-side factors."
+        ]
+      },
+      "gold_label": "CONTRADICT",
+      "gold_rationales": [
+        {
+          "source_id": "12428497",
+          "label": "CONTRADICT",
+          "sentence_indices": [
+            8
+          ]
+        }
+      ],
+      "cited_doc_ids": [
+        12428497
+      ]
+    },
+    {
+      "case_id": "E053-1228",
+      "source_split": "SciFact train",
+      "claim_id": 1228,
+      "claim": "The mean suicide rate in women is lower after miscarriage than live birth.",
+      "documents": {
+        "25641414": [
+          "OBJECTIVE To determine rates of suicide associated with pregnancy by the type of pregnancy.   \n",
+          "DESIGN Register linkage study.",
+          "Information on suicides in women of reproductive age was linked with the Finnish birth, abortion, and hospital discharge registers to find out how many women who committed suicide had had a completed pregnancy during her last year of life.   \n",
+          "SETTING Nationwide data from Finland.   ",
+          "SUBJECTS Women who committed suicide in 1987-94.   \n",
+          "RESULTS There were 73 suicides associated with pregnancy, representing 5.4% of all suicides in women in this age group.",
+          "The mean annual suicide rate was 11.3 per 100,000.",
+          "The suicide rate associated with birth was significantly lower (5.9) and the rates associated with miscarriage (18.1) and induced abortion (34.7) were significantly higher than in the population.",
+          "The risk associated with birth was higher among teenagers and that associated with abortion was increased in all age groups.",
+          "Women who had committed a suicide tended to come from lower social classes and were more likely to be unmarried than other women who had had a completed pregnancy.   \n",
+          "CONCLUSIONS The increased risk of suicide after an induced abortion indicates either common risk factors for both or harmful effects of induced abortion on mental health."
+        ]
+      },
+      "gold_label": "CONTRADICT",
+      "gold_rationales": [
+        {
+          "source_id": "25641414",
+          "label": "CONTRADICT",
+          "sentence_indices": [
+            7
+          ]
+        }
+      ],
+      "cited_doc_ids": [
+        25641414
+      ]
+    },
+    {
+      "case_id": "E053-119",
+      "source_split": "SciFact train",
+      "claim_id": 119,
+      "claim": "Antidepressants increase the severity of migraines.",
+      "documents": {
+        "14606752": [
+          "OBJECTIVE To evaluate the efficacy and relative adverse effects of tricyclic antidepressants in the treatment of migraine, tension-type, and mixed headaches.   \n",
+          "DESIGN Meta-analysis.   \n",
+          "DATA SOURCES Medline, Embase, the Cochrane Trials Registry, and PsycLIT.",
+          "Studies reviewed Randomised trials of adults receiving tricyclics as only treatment for a minimum of four weeks.   \n",
+          "DATA EXTRACTION Frequency of headaches (number of headache attacks for migraine and number of days with headache for tension-type headaches), intensity of headache, and headache index.   \n",
+          "RESULTS 37 studies met the inclusion criteria.",
+          "Tricyclics significantly reduced the number of days with tension-type headache and number of headache attacks from migraine than placebo (average standardised mean difference -1.29, 95% confidence interval -2.18 to -0.39 and -0.70, -0.93 to -0.48) but not compared with selective serotonin reuptake inhibitors (-0.80, -2.63 to 0.02 and -0.20, -0.60 to 0.19).",
+          "The effect of tricyclics increased with longer duration of treatment (β=-0.11, 95% confidence interval -0.63 to -0.15; P<0.0005).",
+          "Tricyclics were also more likely to reduce the intensity of headaches by at least 50% than either placebo (tension-type: relative risk 1.41, 95% confidence interval 1.02 to 1.89; migraine: 1.80, 1.24 to 2.62) or selective serotonin reuptake inhibitors (1.73, 1.34 to 2.22 and 1.72, 1.15 to 2.55).",
+          "Tricyclics were more likely to cause adverse effects than placebo (1.53, 95% confidence interval 1.11 to 2.12) and selective serotonin reuptake inhibitors (2.22, 1.52 to 3.32), including dry mouth (P<0.0005 for both), drowsiness (P<0.0005 for both), and weight gain (P<0.001 for both), but did not increase dropout rates (placebo: 1.22, 0.83 to 1.80, selective serotonin reuptake inhibitors: 1.16, 0.81 to 2.97).   \n",
+          "CONCLUSIONS Tricyclic antidepressants are effective in preventing migraine and tension-type headaches and are more effective than selective serotonin reuptake inhibitors, although with greater adverse effects.",
+          "The effectiveness of tricyclics seems to increase over time."
+        ]
+      },
+      "gold_label": "CONTRADICT",
+      "gold_rationales": [
+        {
+          "source_id": "14606752",
+          "label": "CONTRADICT",
+          "sentence_indices": [
+            6
+          ]
+        },
+        {
+          "source_id": "14606752",
+          "label": "CONTRADICT",
+          "sentence_indices": [
+            8
+          ]
+        },
+        {
+          "source_id": "14606752",
+          "label": "CONTRADICT",
+          "sentence_indices": [
+            10
+          ]
+        }
+      ],
+      "cited_doc_ids": [
+        14606752
+      ]
+    },
+    {
+      "case_id": "E053-47",
+      "source_split": "SciFact train",
+      "claim_id": 47,
+      "claim": "A strong bias in the phage genome locations where the spacers were derived has been observed in many CRISPR subtypes that confer the immunity to phage.",
+      "documents": {
+        "3512154": [
+          "CRISPR-Cas (clustered, regularly interspaced short palindromic repeats coupled with CRISPR-associated proteins) is a bacterial immunity system that protects against invading phages or plasmids.",
+          "In the process of CRISPR adaptation, short pieces of DNA ('spacers') are acquired from foreign elements and integrated into the CRISPR array.",
+          "So far, it has remained a mystery how spacers are preferentially acquired from the foreign DNA while the self chromosome is avoided.",
+          "Here we show that spacer acquisition is replication-dependent, and that DNA breaks formed at stalled replication forks promote spacer acquisition.",
+          "Chromosomal hotspots of spacer acquisition were confined by Chi sites, which are sequence octamers highly enriched on the bacterial chromosome, suggesting that these sites limit spacer acquisition from self DNA.",
+          "We further show that the avoidance of self is mediated by the RecBCD double-stranded DNA break repair complex.",
+          "Our results suggest that, in Escherichia coli, acquisition of new spacers largely depends on RecBCD-mediated processing of double-stranded DNA breaks occurring primarily at replication forks, and that the preference for foreign DNA is achieved through the higher density of Chi sites on the self chromosome, in combination with the higher number of forks on the foreign DNA.",
+          "This model explains the strong preference to acquire spacers both from high copy plasmids and from phages."
+        ],
+        "26996935": [
+          "Clustered regularly interspaced short palindromic repeats (CRISPR)-Cas systems provide adaptive immunity against phage via spacer-encoded CRISPR RNAs that are complementary to invasive nucleic acids.",
+          "Here, we challenge Streptococcus thermophilus with a bacteriophage, and used PCR-based metagenomics to monitor phage-derived spacers daily for 15 days in two experiments.",
+          "Spacers that target the host chromosome are infrequent and strongly selected against, suggesting autoimmunity is lethal.",
+          "In experiments that recover over half a million spacers, we observe early dominance by a few spacer sub-populations and rapid oscillations in sub-population abundances.",
+          "In two CRISPR systems and in replicate experiments, a few spacers account for the majority of spacer sequences.",
+          "Nearly all phage locations targeted by the acquired spacers have a proto-spacer adjacent motif (PAM), indicating PAMs are involved in spacer acquisition.",
+          "We detect a strong and reproducible bias in the phage genome locations from which spacers derive.",
+          "This may reflect selection for specific spacers based on location and effectiveness."
+        ]
+      },
+      "gold_label": "SUPPORT",
+      "gold_rationales": [
+        {
+          "source_id": "26996935",
+          "label": "SUPPORT",
+          "sentence_indices": [
+            6
+          ]
+        }
+      ],
+      "cited_doc_ids": [
+        3512154,
+        26996935
+      ]
+    },
+    {
+      "case_id": "E053-104",
+      "source_split": "SciFact train",
+      "claim_id": 104,
+      "claim": "Allogeneic mechanical circulatory support is not as effective as autologous mechanical circulatory support for treating acute myocardial infarction.",
+      "documents": {
+        "40164383": [
+          "CONTEXT Mesenchymal stem cells (MSCs) are under evaluation as a therapy for ischemic cardiomyopathy (ICM).",
+          "Both autologous and allogeneic MSC therapies are possible; however, their safety and efficacy have not been compared.   \n",
+          "OBJECTIVE To test whether allogeneic MSCs are as safe and effective as autologous MSCs in patients with left ventricular (LV) dysfunction due to ICM.   \n",
+          "DESIGN, SETTING, AND PATIENTS A phase 1/2 randomized comparison (POSEIDON study) in a US tertiary-care referral hospital of allogeneic and autologous MSCs in 30 patients with LV dysfunction due to ICM between April 2, 2010, and September 14, 2011, with 13-month follow-up.   \n",
+          "INTERVENTION Twenty million, 100 million, or 200 million cells (5 patients in each cell type per dose level) were delivered by transendocardial stem cell injection into 10 LV sites.   \n",
+          "MAIN OUTCOME MEASURES Thirty-day postcatheterization incidence of predefined treatment-emergent serious adverse events (SAEs).",
+          "Efficacy assessments included 6-minute walk test, exercise peak VO2, Minnesota Living with Heart Failure Questionnaire (MLHFQ), New York Heart Association class, LV volumes, ejection fraction (EF), early enhancement defect (EED; infarct size), and sphericity index.   \n",
+          "RESULTS Within 30 days, 1 patient in each group (treatment-emergent SAE rate, 6.7%) was hospitalized for heart failure, less than the prespecified stopping event rate of 25%.",
+          "The 1-year incidence of SAEs was 33.3% (n = 5) in the allogeneic group and 53.3% (n = 8) in the autologous group (P = .46).",
+          "At 1 year, there were no ventricular arrhythmia SAEs observed among allogeneic recipients compared with 4 patients (26.7%) in the autologous group (P = .10).",
+          "Relative to baseline, autologous but not allogeneic MSC therapy was associated with an improvement in the 6-minute walk test and the MLHFQ score, but neither improved exercise VO2 max.",
+          "Allogeneic and autologous MSCs reduced mean EED by −33.21% (95% CI, −43.61% to −22.81%; P < .001) and sphericity index but did not increase EF.",
+          "Allogeneic MSCs reduced LV end-diastolic volumes.",
+          "Low-dose concentration MSCs (20 million cells) produced greatest reductions in LV volumes and increased EF.",
+          "Allogeneic MSCs did not stimulate significant donor-specific alloimmune reactions.   \n",
+          "CONCLUSIONS In this early-stage study of patients with ICM, transendocardial injection of allogeneic and autologous MSCs without a placebo control were both associated with low rates of treatment-emergent SAEs, including immunologic reactions.",
+          "In aggregate, MSC injection favorably affected patient functional capacity, quality of life, and ventricular remodeling.   \n",
+          "TRIAL REGISTRATION clinicaltrials.gov Identifier: NCT01087996."
+        ]
+      },
+      "gold_label": "CONTRADICT",
+      "gold_rationales": [
+        {
+          "source_id": "40164383",
+          "label": "CONTRADICT",
+          "sentence_indices": [
+            8
+          ]
+        },
+        {
+          "source_id": "40164383",
+          "label": "CONTRADICT",
+          "sentence_indices": [
+            9
+          ]
+        },
+        {
+          "source_id": "40164383",
+          "label": "CONTRADICT",
+          "sentence_indices": [
+            11
+          ]
+        },
+        {
+          "source_id": "40164383",
+          "label": "CONTRADICT",
+          "sentence_indices": [
+            15
+          ]
+        }
+      ],
+      "cited_doc_ids": [
+        40164383
+      ]
+    },
+    {
+      "case_id": "E053-1235",
+      "source_split": "SciFact train",
+      "claim_id": 1235,
+      "claim": "The morphology change from large white adipocytes to small brown adipocytes is a sign of decreased energy expenditure potential in white adipose tissue.",
+      "documents": {
+        "17973161": [
+          "Uncoupling protein 1 (UCP1) is highly expressed in brown adipose tissue, where it generates heat by uncoupling electron transport from ATP production.",
+          "UCP1 is also found outside classical brown adipose tissue depots, in adipocytes that are termed 'brite' (brown-in-white) or 'beige'.",
+          "In humans, the presence of brite or beige (brite/beige) adipocytes is correlated with a lean, metabolically healthy phenotype, but whether a causal relationship exists is not clear.",
+          "Here we report that human brite/beige adipocyte progenitors proliferate in response to pro-angiogenic factors, in association with expanding capillary networks.",
+          "Adipocytes formed from these progenitors transform in response to adenylate cyclase activation from being UCP1 negative to being UCP1 positive, which is a defining feature of the beige/brite phenotype, while displaying uncoupled respiration.",
+          "When implanted into normal chow-fed, or into high-fat diet (HFD)-fed, glucose-intolerant NOD-scid IL2rg(null) (NSG) mice, brite/beige adipocytes activated in vitro enhance systemic glucose tolerance.",
+          "These adipocytes express neuroendocrine and secreted factors, including the pro-protein convertase PCSK1, which is strongly associated with human obesity.",
+          "Pro-angiogenic conditions therefore drive the proliferation of human beige/brite adipocyte progenitors, and activated beige/brite adipocytes can affect systemic glucose homeostasis, potentially through a neuroendocrine mechanism."
+        ]
+      },
+      "gold_label": "INSUFFICIENT",
+      "gold_rationales": [],
+      "cited_doc_ids": [
+        17973161
+      ]
+    },
+    {
+      "case_id": "E053-331",
+      "source_split": "SciFact train",
+      "claim_id": 331,
+      "claim": "Deltex interacts with eIF3. There is no known interaction between Deltex and elF3",
+      "documents": {
+        "9505448": [
+          "Activation of the mammalian Notch receptor after ligand binding relies on a succession of events including metalloprotease-cleavage, endocytosis, monoubiquitination, and eventually processing by the gamma-secretase, giving rise to a soluble, transcriptionally active molecule.",
+          "The Notch1 receptor was proposed to be monoubiquitinated before its gamma-secretase cleavage; the targeted lysine has been localized to its submembrane domain.",
+          "Investigating how this step might be regulated by a deubiquitinase (DUB) activity will provide new insight for understanding Notch receptor activation and downstream signaling.",
+          "An immunofluorescence-based screening of an shRNA library allowed us to identify eIF3f, previously known as one of the subunits of the translation initiation factor eIF3, as a DUB targeting the activated Notch receptor.",
+          "We show that eIF3f has an intrinsic DUB activity.",
+          "Knocking down eIF3f leads to an accumulation of monoubiquitinated forms of activated Notch, an effect counteracted by murine WT eIF3f but not by a catalytically inactive mutant.",
+          "We also show that eIF3f is recruited to activated Notch on endocytic vesicles by the putative E3 ubiquitin ligase Deltex1, which serves as a bridging factor.",
+          "Finally, catalytically inactive forms of eIF3f as well as shRNAs targeting eIF3f repress Notch activation in a coculture assay, showing that eIF3f is a new positive regulator of the Notch pathway.",
+          "Our results support two new and provocative conclusions: (1) The activated form of Notch needs to be deubiquitinated before being processed by the gamma-secretase activity and entering the nucleus, where it fulfills its transcriptional function.",
+          "(2) The enzyme accounting for this deubiquitinase activity is eIF3f, known so far as a translation initiation factor.",
+          "These data improve our knowledge of Notch signaling but also open new avenues of research on the Zomes family and the translation initiation factors."
+        ]
+      },
+      "gold_label": "CONTRADICT",
+      "gold_rationales": [
+        {
+          "source_id": "9505448",
+          "label": "CONTRADICT",
+          "sentence_indices": [
+            6
+          ]
+        }
+      ],
+      "cited_doc_ids": [
+        9505448
+      ]
+    },
+    {
+      "case_id": "E053-926",
+      "source_split": "SciFact train",
+      "claim_id": 926,
+      "claim": "Patients with common epithelial cancers  are more likely to have an emergency event as their first hospital admission if they live in resource-deprived areas.",
+      "documents": {
+        "16390264": [
+          "OBJECTIVES To determine the extent to which type of hospital admission (emergency compared with elective) and surgical procedure varied by socioeconomic circumstances, age, sex, and year of admission for colorectal, breast, and lung cancer.   \n",
+          "DESIGN Repeated cross sectional study with data from individual patients, 1 April 1999 to 31 March 2006.   \n",
+          "SETTING Hospital episode statistics (HES) dataset.   \n",
+          "PARTICIPANTS 564 821 patients aged 50 and over admitted with a diagnosis of colorectal, breast, or lung cancer.   \n",
+          "MAIN OUTCOME MEASURES Proportion of patients admitted as emergencies, and the proportion receiving the recommended surgical treatment.   \n",
+          "RESULTS Patients from deprived areas, older people, and women were more likely to be admitted as emergencies.",
+          "For example, the adjusted odds ratio for patients with breast cancer in the least compared with most deprived fifth of deprivation was 0.63 (95% confidence interval 0.60 to 0.66) and the adjusted odds ratio for patients with lung cancer aged 80-89 compared with those aged 50-59 was 3.13 (2.93 to 3.34).",
+          "There were some improvements in disparities between age groups but not for patients living in deprived areas over time.",
+          "Patients from deprived areas were less likely to receive preferred procedures for rectal, breast, and lung cancer.",
+          "These findings did not improve with time.",
+          "For example, 67.4% (3529/5237) of patients in the most deprived fifth of deprivation had anterior resection for rectal cancer compared with 75.5% (4497/5959) of patients in the least deprived fifth (1.34, 1.22 to 1.47).",
+          "Over half (54.0%, 11 256/20 849) of patients in the most deprived fifth of deprivation had breast conserving surgery compared with 63.7% (18 445/28 960) of patients in the least deprived fifth (1.21, 1.16 to 1.26).",
+          "Men were less likely than women to undergo anterior resection and lung cancer resection and older people were less likely to receive breast conserving surgery and lung cancer resection.",
+          "For example, the adjusted odds ratio for lung cancer patients aged 80-89 compared with those aged 50-59 was 0.52 (0.46 to 0.59).",
+          "Conclusions Despite the implementation of the NHS Cancer Plan, social factors still strongly influence access to and the provision of care."
+        ]
+      },
+      "gold_label": "SUPPORT",
+      "gold_rationales": [
+        {
+          "source_id": "16390264",
+          "label": "SUPPORT",
+          "sentence_indices": [
+            6,
+            7
+          ]
+        },
+        {
+          "source_id": "16390264",
+          "label": "SUPPORT",
+          "sentence_indices": [
+            10
+          ]
+        }
+      ],
+      "cited_doc_ids": [
+        16390264
+      ]
+    }
+  ]
+}
