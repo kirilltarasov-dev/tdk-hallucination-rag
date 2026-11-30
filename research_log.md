@@ -1885,3 +1885,29 @@ dev. Proceed to manuscript/demonstrator reporting with explicit limitations;
 do not tune on this test until the screen passes. A different method requires
 separate development and genuinely fresh evaluation. The approved thesis
 direction and title are not changed by this experiment.
+
+
+## 2026-11-30 — Manuscript v12: completed component studies
+
+Documentation update only; no inference, new EXP identifier, result changes
+or retuning. A separate v12 incorporates EXP-048 diagnosis, preserved
+constrained-decoder integration failures and prompt controls, EXP-054 frozen
+SciFact comparison, EXP-055 offline recovery, EXP-056 context diagnosis, and
+EXP-057 external HealthVer NOT_PASS. Methods, abstract, discussion and
+conclusion now distinguish structural output validity, source-relative label
+agreement, correct-decision retention and unvalidated hallucination claims.
+
+Added two result tables, the existing HealthVer counts/uncertainty figure,
+scientific-dataset provenance and three verified references. Appendix C keeps
+ten exact historical components and adds the two current prompts; the complete
+historical catalog and v11 are unchanged. The rendered v12 has 44 pages,
+eight appendix pages, sixteen captioned tables, three figures and twelve
+cited references. Historical numeric tables are unchanged; all rendered pages,
+contents pagination and exact included prompts were checked. Details and
+hashes: `docs/tdk_v12_revision_notes.md` and `docs/tdk_v12_verification.json`.
+
+P0 remains 19 Done / 8 Partial / 1 Open. Broader literature synthesis,
+editorial condensation, component/demo integration, independent human
+validation and other scoped tracker items remain open or partial. This
+revision does not establish general hallucination reduction or submission
+readiness.

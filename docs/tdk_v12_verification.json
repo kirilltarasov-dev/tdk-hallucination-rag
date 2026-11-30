@@ -1,0 +1,39 @@
+{
+  "date": "2026-11-30",
+  "kind": "manuscript_document_verification_no_inference",
+  "pages": 44,
+  "appendix_pages": 8,
+  "tables": 16,
+  "figures": 3,
+  "cited_references": 12,
+  "heading_page_entries": 52,
+  "exact_included_prompt_components": 12,
+  "historical_numeric_tables_unchanged": 10,
+  "completed_source_receipts_checked": [
+    "EXP-054",
+    "EXP-056",
+    "EXP-057"
+  ],
+  "result_tables_checked_against_summaries": [
+    "Table 12",
+    "Table 13"
+  ],
+  "p0_row_counts": {
+    "Open": 1,
+    "Partial": 8,
+    "Done": 19
+  },
+  "visual_review": "All initial 45 rendered pages inspected. Final changes on pages 2, 8, 38 inspected; other page content pixel-identical, allowing the removed appendix overflow page and updated footer numbers. Final document: 44 pages.",
+  "sha256": {
+    "deliverables/TDK_Research_Paper_v11_Kirill_Tarasov.docx": "803865b9434af3ae44ddd2baaf096f9dc240ed3b30d85e52c7f8be75795a8bbc",
+    "deliverables/TDK_Research_Paper_v12_Kirill_Tarasov.docx": "9cb3aa8bc85432a2945caaa2600c9a88956b1c66cfe4f082c00951be189549e7",
+    "docs/update_tdk_v12.py": "31183e6da31f42d675ae317f30a3251bd58992e04c0e0bf781055bb33659277e",
+    "docs/tdk_v12_pages.json": "0327bc7a71f9c1bbb4d0e01e4f6b0482cf7a2fbf4ffeec6e202a207a6b44fb31",
+    "docs/tdk_v12_current_prompts.json": "31be4e58539dcb031b2392e53c103cf08efc13db3d8cf19f73f28a48b747891a",
+    "docs/prompt_catalog_2026-11-26.json": "305e69de4c5afd532a6268bd0822c0a8245364a72cac31d0acfbb346ed8ed3cf",
+    "results/processed/exp054_summary.json": "e4c06c9a3d1e6c9375fb57257fd88043bd9c20d92fccfe282b00cbd0c885f746",
+    "results/processed/exp056_summary.json": "9bc6bef331fc48bcabf69574831bb30e0a7217e892d82dc15a7717436047b559",
+    "results/processed/exp057_summary.json": "87f61e14d8dd33dcdb37d43b562ed14f281558b058847b62f295d16971ebd438"
+  },
+  "qa_pdf_sha256": "f4ef384fd73e77a2aa999f83ed0e4f30295dffa2235779bc79f931640c287e71"
+}

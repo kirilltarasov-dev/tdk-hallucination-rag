@@ -9,6 +9,10 @@ Project code is under [MIT](LICENSE). The included RGB benchmark files retain
 their upstream CC BY-NC-SA 4.0 license; see [third-party materials](THIRD_PARTY.md)
 and [dataset provenance](docs/dataset_manifest.md).
 
+**Current manuscript:** [TDK paper v12](deliverables/TDK_Research_Paper_v12_Kirill_Tarasov.docx)
+incorporates completed studies through EXP-057 and their limitations. It remains
+a working manuscript; see [revision and verification notes](docs/tdk_v12_revision_notes.md).
+
 **Latest research update (2026-11-30):**
 [EXP-057](docs/exp057_results.md) completed a prospectively frozen external
 HealthVer transfer check on 204 unique claim/evidence pairs across 55

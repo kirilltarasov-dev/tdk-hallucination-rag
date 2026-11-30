@@ -10,14 +10,24 @@ separate research scope.
 implemented and measured for the compact evidence task. A separate pinned
 DeBERTa verifier is implemented and evaluated in EXP-055/056 and the frozen
 external EXP-057 HealthVer study. Thus the distinct-verifier row below is now
-Partial, not Open: the component exists, while historical S3 integration and
-manuscript reporting still need updating. EXP-057 retained 20/56 correct
+Partial, not Open: the component exists, while historical S3 and
+Arena integration remain incomplete. Manuscript reporting is now updated in
+v12. EXP-057 retained 20/56 correct
 decisive Mistral verdicts and blocked 24/25 wrong ones; its predefined screen
 is NOT_PASS. This does not close broad effectiveness, independent human
 hallucination validation, or the title question. Both SciFact dev and
 HealthVer test are spent evaluation data. See `docs/exp057_results.md`.
 Counts later in this file remain explicitly dated snapshots, not a current
 whole-thesis readiness percentage.
+
+**Manuscript v12 (2026-11-30):** completed component studies through EXP-057
+are now reported in the abstract, methods, results, discussion, conclusion and
+provenance appendices. The 44-page rendered document has sixteen captioned
+tables, three figures and twelve cited references. All pages were visually
+reviewed; original v11 and historical numeric tables are preserved. P0 remains
+**19 Done, 8 Partial, 1 Open out of 28** (67.9% strictly closed within stated
+row scopes). Reporting progress does not complete integration or establish
+efficacy. See `docs/tdk_v12_revision_notes.md`.
 
 The full 98-checkbox audit is now in
 `docs/supervisor_plan_completion_audit_2026-11-17.md`. It supersedes earlier
@@ -99,8 +109,8 @@ telemetry, or comparative model uncertainty.
 | Own Contribution in first person, supervisor role, repository URL | Done | v11 retains the itemized first-person contribution and Róbert Lakatos's supervisor role, and adds the verified public URL `https://github.com/kirilltarasov-dev/tdk-hallucination-rag`. |
 | Label 80%-noise RGB as development | Done | v6 and README label all intervention results at 80% noise as development evidence. |
 | Freeze method with tagged commit before new test | Done for completed frozen studies | EXP-029 retains its original freeze. EXP-046 used commit `8bb0d0f` and tag `exp046-freeze-2026-11-18`, verified before its approved 2026-11-26 inference. Future tests need separate freezes; this is not a public release. |
-| Dataset versions, sizes, licences, hashes in paper table | Done for local RGB subsets | v8 Appendix B records file counts, SHA-256 digests, roles, upstream commit and CC BY-NC-SA 4.0, following `docs/dataset_manifest.md`. Historical model revision uncertainty remains explicit. |
-| State S3 assessor model and use distinct verifier model | Partial | EXP-055/056 implement and measure a pinned DeBERTa-v3-base MNLI/FEVER/ANLI verifier distinct from Mistral; EXP-057 completes external HealthVer component evaluation. Its retention screen fails. Historical S3 still uses the generator, and the manuscript/component integration must be updated; no general verifier effectiveness is established. |
+| Dataset versions, sizes, licences, hashes in paper table | Done for documented source files | v12 Appendix B adds SciFact and HealthVer counts, licences and original-source hashes. The retained RGB table records file counts, SHA-256 digests, roles, upstream commit and CC BY-NC-SA 4.0, following `docs/dataset_manifest.md`. Historical model revision uncertainty remains explicit. |
+| State S3 assessor model and use distinct verifier model | Partial | EXP-055/056 implement and measure a pinned DeBERTa-v3-base MNLI/FEVER/ANLI verifier distinct from Mistral; EXP-057 completes external HealthVer component evaluation. Its retention screen fails. v12 reports the component methods, negative transfer and limitations. Historical S3 still uses the generator, and Arena integration remains incomplete; no general verifier effectiveness is established. |
 | JSON-schema-constrained outputs and parse-failure reporting | Partial | EXP-051–057 implement and measure finite-choice constrained decoding for compact label/source/index outputs; EXP-057 has 204/204 valid outputs. This does not constrain every historical assessor, router or open-ended extractor schema. |
 | RGB-compatible score plus EM and token F1 | Done for documented single-answer subset | v10 Section 5.13 and Table 11 report replay-verified EXP-030 EM/F1 on 288 single-answer-group questions per condition, normalization and alias handling. All four EM counts are 0/288. The 12 multi-group questions are explicitly excluded from these supplemental metrics and retained in RGB's 300-question denominator; no full-300 EM/F1 or hallucination-rate claim is made. |
 | Hardware, p50/p95 latency, calls, tokens, peak memory | Partial | v8 Table 8 and surrounding text report EXP-044 hardware, mean/p50/p95 latency, calls, aggregate tokens and peak process MLX allocation. Historical runs lack full measurements and per-system memory is not isolated. |
@@ -110,19 +120,21 @@ telemetry, or comparative model uncertainty.
 | Locked dependencies and Docker image | Partial | `requirements-mlx-macos.lock` is a 43-package version snapshot; no Docker/Linux inference environment exists. |
 | Complete question-level trace in JSONL | Partial | Historical raw rows are preserved and EXP-028 stores questions, contexts, assessments, answers, and stage timings; not every run stores full prompts, tokens, or memory. |
 | Unit tests for scorer and parsers with CI | Done for portable target | GitHub Actions run `45839658993` passed on Ubuntu/Python 3.12 for 17 RGB scorer, historical parser and symbolic-rule tests. The full 170-test local suite passed in the pinned Python 3.12 environment; its EXP-046 preflight requires the local cached model. Neither suite measures neural extraction accuracy. |
-| Publish prompts in repository and appendix | Done | v10 Appendix C and the now-public `docs/prompt_catalog.md` contain 17 exact templates/shared components, including historical prototypes and annotation prompts with explicit scope. `docs/prompt_catalog_2026-11-26.json` records exact text and source hashes; all entries were checked against source and reconstructed from DOCX without text changes. |
+| Publish prompts in repository and appendix | Done | The public `docs/prompt_catalog.md` and v10/v11 Appendix C retain 17 exact templates/shared components, including historical prototypes and annotation prompts with explicit scope. `docs/prompt_catalog_2026-11-26.json` records exact text and source hashes; all entries were checked against source and reconstructed from DOCX without text changes. v12 includes ten selected historical components and two exact scientific-claim prompts; omitted historical templates remain in the full public catalog and earlier manuscripts. |
 | Architecture figure | Done for the restricted candidate | v9 Figure 1 shows neural extraction, independent answer parsing, validation, source checks and release policy; `docs/candidate_verifier_architecture.md` maps observed failures to implemented guards and remaining limits. It does not depict an unevaluated full retrieval/selective system as complete. |
 | Remove duplicated noise table/figure; add comparative uncertainty plot | Partial | Duplicate figure was removed from v6; a multi-model uncertainty plot depends on additional model runs. |
-| Number and caption tables | Done for v10 | Main tables 1–11 and appendix tables A1/B1 have unique captions. All twelve v9 tables are unchanged; v10 adds only Table 11. |
+| Number and caption tables | Done for v12 | Main tables 1–13 and appendix tables A1/B1/B2 have unique captions. Historical numeric tables 2–11 are unchanged from v11; the SciFact and HealthVer comparisons and scientific-source provenance are added. |
 | Taxonomy percentages and multi-label note | Done | Table 3 and its note specify denominators and label overlap. |
-| IEEE references with DOIs and peer-reviewed versions | Partial | v9 has nine cited references numbered by first appearance. Five additions were verified against primary publisher metadata and papers, including four DOIs. The retained CRAG citation is still a preprint; the literature review is broader but not exhaustive. |
+| IEEE references with DOIs and peer-reviewed versions | Partial | v12 has twelve cited references numbered by first appearance, adding verified SciFact and HealthVer publications and the pinned verifier model card. Five earlier v9 additions were verified against primary publisher metadata and papers, including four DOIs. The retained CRAG citation is still a preprint; the literature review is broader but not exhaustive. |
 
 ## Immediate critical path
 
 As of 2026-11-30, the one-shot external verification step is completed in
-EXP-057 with NOT_PASS. End this candidate's current validation cycle and
-update the manuscript with the error/coverage tradeoff, the train-only
-context result, and the independent-verifier implementation. Do not rerun
+EXP-057 with NOT_PASS. v12 now reports the error/coverage tradeoff, the
+train-only context result and the independent-verifier implementation. The
+current candidate validation cycle is complete; remaining document work
+includes broader literature synthesis and editorial condensation. Scientific
+component integration into the demonstrator remains incomplete. Do not rerun
 adjusted candidates on consumed SciFact dev or HealthVer test as if they
 were fresh evaluation. The following historical steps retain their stated
 limits; scientific effectiveness remains open.
