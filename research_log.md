@@ -1789,3 +1789,42 @@ Report: `docs/exp055_results.md`; raw and original failure:
 and post-run case ledger are also under `results/processed/`. Reproduction:
 `python -m experiments.exp055_recover_aggregation --check` and
 `python -m experiments.exp055_retention_diagnostic --check` (no model calls).
+
+## EXP-056 — Matched complete-abstract NLI context control (2026-11-30)
+
+Objective: test whether single-sentence context caused some EXP-055 NLI
+over-abstention. The author approved the proposed 21-pair control. Protocol,
+fixture and analysis were frozen at `67426ae`, tag
+`exp056-full-abstract-freeze-2026-11-30`. The model, tokenizer, CPU, four
+threads, float16 forward pass and argmax label map matched EXP-055; only the
+premise widened from selected sentence to complete selected abstract. New
+softmax logs use float64 to avoid the earlier probability-rounding error,
+without changing the decision. All 21 calls completed and raw replay passed.
+
+Two of 23 abstract pairs exceeded 512 tokens and were excluded before
+inference: E053-119 (520) and E053-1268 (718). There was no truncation.
+Each Mistral arm had 20 matched cited cases; sentence predictions were reused.
+On the primary finite-choice arm, correct-Mistral retention rose from 2/11
+under sentence gating to 8/11 under abstract gating. Wrong Mistral blocks
+changed from 9/9 to 8/9, so one wrong release appeared. Abstract gating
+released eight correct and one wrong verdict and abstained on eleven;
+overall SciFact label agreement was 11/20, the same as Mistral alone. Standalone
+NLI label agreement increased from 10/20 to 14/20.
+
+On the secondary ordinary arm, retention rose from 5/11 to 8/11 and wrong
+blocks changed from 9/9 to 7/9. Abstract gating released eight correct and two
+wrong verdicts and abstained on ten, with overall agreement 10/20 versus
+11/20 Mistral alone. Standalone NLI agreement stayed 13/20. The arms share
+data and model outputs and are not independent replications.
+
+Interpretation: full context restores some correct verdicts lost by
+sentence-only verification, with a measured cost in wrong releases. This is a
+train-only mechanism result on a length-selected subset, not independent
+hallucination reduction or proof of source truth. An abstract decision does
+not validate the original citation sentence alone. EXP-054 dev remains spent
+and EXP-046 remains NOT_PASS. Report: `docs/exp056_results.md`; raw:
+`results/raw/exp056/`; summary and matched-case ledger:
+`results/processed/exp056_summary.json`; figure:
+`results/figures/exp056_context_tradeoff.png`. Next evaluation must use a
+frozen candidate and new predeclared data, including an explicit policy for
+overlength sources.

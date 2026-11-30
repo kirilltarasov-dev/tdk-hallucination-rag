@@ -1,0 +1,968 @@
+{
+  "experiment_id": "EXP-056",
+  "kind": "matched_train_context_diagnosis",
+  "new_nli_forward_passes": 21,
+  "generator_calls": 0,
+  "unique_full_abstract_labels": {
+    "SUPPORT": 7,
+    "INSUFFICIENT": 7,
+    "CONTRADICT": 7
+  },
+  "arms": {
+    "free_compact": {
+      "matched_cases": 20,
+      "exclusions": [
+        {
+          "case_id": "E053-473",
+          "reason": "no_cited_sentence"
+        },
+        {
+          "case_id": "E053-1268",
+          "reason": "overlength_abstract"
+        },
+        {
+          "case_id": "E053-969",
+          "reason": "no_cited_sentence"
+        },
+        {
+          "case_id": "E053-472",
+          "reason": "no_cited_sentence"
+        },
+        {
+          "case_id": "E053-894",
+          "reason": "no_cited_sentence"
+        },
+        {
+          "case_id": "E053-927",
+          "reason": "invalid_saved_output"
+        },
+        {
+          "case_id": "E053-134",
+          "reason": "no_cited_sentence"
+        },
+        {
+          "case_id": "E053-119",
+          "reason": "overlength_abstract"
+        },
+        {
+          "case_id": "E053-104",
+          "reason": "no_cited_sentence"
+        },
+        {
+          "case_id": "E053-1235",
+          "reason": "no_cited_sentence"
+        }
+      ],
+      "policies": {
+        "mistral": {
+          "n": 20,
+          "correct_labels": 11,
+          "insufficient": 0,
+          "wrong_non_abstaining": 9,
+          "by_gold_label": {
+            "SUPPORT": {
+              "n": 9,
+              "correct": 8
+            },
+            "CONTRADICT": {
+              "n": 7,
+              "correct": 3
+            },
+            "INSUFFICIENT": {
+              "n": 4,
+              "correct": 0
+            }
+          }
+        },
+        "sentence_nli": {
+          "n": 20,
+          "correct_labels": 13,
+          "insufficient": 11,
+          "wrong_non_abstaining": 0,
+          "by_gold_label": {
+            "SUPPORT": {
+              "n": 9,
+              "correct": 2
+            },
+            "CONTRADICT": {
+              "n": 7,
+              "correct": 7
+            },
+            "INSUFFICIENT": {
+              "n": 4,
+              "correct": 4
+            }
+          }
+        },
+        "abstract_nli": {
+          "n": 20,
+          "correct_labels": 13,
+          "insufficient": 6,
+          "wrong_non_abstaining": 3,
+          "by_gold_label": {
+            "SUPPORT": {
+              "n": 9,
+              "correct": 5
+            },
+            "CONTRADICT": {
+              "n": 7,
+              "correct": 6
+            },
+            "INSUFFICIENT": {
+              "n": 4,
+              "correct": 2
+            }
+          }
+        },
+        "sentence_gate": {
+          "n": 20,
+          "correct_labels": 9,
+          "insufficient": 15,
+          "wrong_non_abstaining": 0,
+          "by_gold_label": {
+            "SUPPORT": {
+              "n": 9,
+              "correct": 2
+            },
+            "CONTRADICT": {
+              "n": 7,
+              "correct": 3
+            },
+            "INSUFFICIENT": {
+              "n": 4,
+              "correct": 4
+            }
+          }
+        },
+        "abstract_gate": {
+          "n": 20,
+          "correct_labels": 10,
+          "insufficient": 10,
+          "wrong_non_abstaining": 2,
+          "by_gold_label": {
+            "SUPPORT": {
+              "n": 9,
+              "correct": 5
+            },
+            "CONTRADICT": {
+              "n": 7,
+              "correct": 3
+            },
+            "INSUFFICIENT": {
+              "n": 4,
+              "correct": 2
+            }
+          }
+        }
+      },
+      "retention": {
+        "sentence_gate": {
+          "correct_mistral_eligible": 11,
+          "correct_mistral_retained": 5,
+          "wrong_mistral_eligible": 9,
+          "wrong_mistral_blocked": 9
+        },
+        "abstract_gate": {
+          "correct_mistral_eligible": 11,
+          "correct_mistral_retained": 8,
+          "wrong_mistral_eligible": 9,
+          "wrong_mistral_blocked": 7
+        }
+      },
+      "nli_transitions": [
+        {
+          "sentence": "CONTRADICT",
+          "abstract": "CONTRADICT",
+          "n": 6
+        },
+        {
+          "sentence": "CONTRADICT",
+          "abstract": "INSUFFICIENT",
+          "n": 1
+        },
+        {
+          "sentence": "INSUFFICIENT",
+          "abstract": "CONTRADICT",
+          "n": 1
+        },
+        {
+          "sentence": "INSUFFICIENT",
+          "abstract": "INSUFFICIENT",
+          "n": 5
+        },
+        {
+          "sentence": "INSUFFICIENT",
+          "abstract": "SUPPORT",
+          "n": 5
+        },
+        {
+          "sentence": "SUPPORT",
+          "abstract": "SUPPORT",
+          "n": 2
+        }
+      ]
+    },
+    "constrained_compact": {
+      "matched_cases": 20,
+      "exclusions": [
+        {
+          "case_id": "E053-473",
+          "reason": "no_cited_sentence"
+        },
+        {
+          "case_id": "E053-1268",
+          "reason": "overlength_abstract"
+        },
+        {
+          "case_id": "E053-969",
+          "reason": "no_cited_sentence"
+        },
+        {
+          "case_id": "E053-472",
+          "reason": "no_cited_sentence"
+        },
+        {
+          "case_id": "E053-894",
+          "reason": "no_cited_sentence"
+        },
+        {
+          "case_id": "E053-927",
+          "reason": "no_cited_sentence"
+        },
+        {
+          "case_id": "E053-154",
+          "reason": "no_cited_sentence"
+        },
+        {
+          "case_id": "E053-134",
+          "reason": "no_cited_sentence"
+        },
+        {
+          "case_id": "E053-119",
+          "reason": "overlength_abstract"
+        },
+        {
+          "case_id": "E053-104",
+          "reason": "no_cited_sentence"
+        }
+      ],
+      "policies": {
+        "mistral": {
+          "n": 20,
+          "correct_labels": 11,
+          "insufficient": 0,
+          "wrong_non_abstaining": 9,
+          "by_gold_label": {
+            "SUPPORT": {
+              "n": 9,
+              "correct": 8
+            },
+            "CONTRADICT": {
+              "n": 7,
+              "correct": 3
+            },
+            "INSUFFICIENT": {
+              "n": 4,
+              "correct": 0
+            }
+          }
+        },
+        "sentence_nli": {
+          "n": 20,
+          "correct_labels": 10,
+          "insufficient": 14,
+          "wrong_non_abstaining": 0,
+          "by_gold_label": {
+            "SUPPORT": {
+              "n": 9,
+              "correct": 1
+            },
+            "CONTRADICT": {
+              "n": 7,
+              "correct": 5
+            },
+            "INSUFFICIENT": {
+              "n": 4,
+              "correct": 4
+            }
+          }
+        },
+        "abstract_nli": {
+          "n": 20,
+          "correct_labels": 14,
+          "insufficient": 7,
+          "wrong_non_abstaining": 2,
+          "by_gold_label": {
+            "SUPPORT": {
+              "n": 9,
+              "correct": 5
+            },
+            "CONTRADICT": {
+              "n": 7,
+              "correct": 6
+            },
+            "INSUFFICIENT": {
+              "n": 4,
+              "correct": 3
+            }
+          }
+        },
+        "sentence_gate": {
+          "n": 20,
+          "correct_labels": 6,
+          "insufficient": 18,
+          "wrong_non_abstaining": 0,
+          "by_gold_label": {
+            "SUPPORT": {
+              "n": 9,
+              "correct": 1
+            },
+            "CONTRADICT": {
+              "n": 7,
+              "correct": 1
+            },
+            "INSUFFICIENT": {
+              "n": 4,
+              "correct": 4
+            }
+          }
+        },
+        "abstract_gate": {
+          "n": 20,
+          "correct_labels": 11,
+          "insufficient": 11,
+          "wrong_non_abstaining": 1,
+          "by_gold_label": {
+            "SUPPORT": {
+              "n": 9,
+              "correct": 5
+            },
+            "CONTRADICT": {
+              "n": 7,
+              "correct": 3
+            },
+            "INSUFFICIENT": {
+              "n": 4,
+              "correct": 3
+            }
+          }
+        }
+      },
+      "retention": {
+        "sentence_gate": {
+          "correct_mistral_eligible": 11,
+          "correct_mistral_retained": 2,
+          "wrong_mistral_eligible": 9,
+          "wrong_mistral_blocked": 9
+        },
+        "abstract_gate": {
+          "correct_mistral_eligible": 11,
+          "correct_mistral_retained": 8,
+          "wrong_mistral_eligible": 9,
+          "wrong_mistral_blocked": 8
+        }
+      },
+      "nli_transitions": [
+        {
+          "sentence": "CONTRADICT",
+          "abstract": "CONTRADICT",
+          "n": 4
+        },
+        {
+          "sentence": "CONTRADICT",
+          "abstract": "INSUFFICIENT",
+          "n": 1
+        },
+        {
+          "sentence": "INSUFFICIENT",
+          "abstract": "CONTRADICT",
+          "n": 3
+        },
+        {
+          "sentence": "INSUFFICIENT",
+          "abstract": "INSUFFICIENT",
+          "n": 6
+        },
+        {
+          "sentence": "INSUFFICIENT",
+          "abstract": "SUPPORT",
+          "n": 5
+        },
+        {
+          "sentence": "SUPPORT",
+          "abstract": "SUPPORT",
+          "n": 1
+        }
+      ]
+    }
+  },
+  "matched_case_ledger": [
+    {
+      "case_id": "E053-1170",
+      "arm": "free_compact",
+      "gold_label": "CONTRADICT",
+      "sentence_pair_id": "E055-E053-1170-18956141-4",
+      "abstract_pair_id": "E056-E053-1170-18956141",
+      "predictions": {
+        "mistral": "SUPPORT",
+        "sentence_nli": "CONTRADICT",
+        "abstract_nli": "INSUFFICIENT",
+        "sentence_gate": "INSUFFICIENT",
+        "abstract_gate": "INSUFFICIENT"
+      }
+    },
+    {
+      "case_id": "E053-203",
+      "arm": "free_compact",
+      "gold_label": "CONTRADICT",
+      "sentence_pair_id": "E055-E053-203-9558539-1",
+      "abstract_pair_id": "E056-E053-203-9558539",
+      "predictions": {
+        "mistral": "CONTRADICT",
+        "sentence_nli": "CONTRADICT",
+        "abstract_nli": "CONTRADICT",
+        "sentence_gate": "CONTRADICT",
+        "abstract_gate": "CONTRADICT"
+      }
+    },
+    {
+      "case_id": "E053-846",
+      "arm": "free_compact",
+      "gold_label": "SUPPORT",
+      "sentence_pair_id": "E055-E053-846-22696649-4",
+      "abstract_pair_id": "E056-E053-846-22696649",
+      "predictions": {
+        "mistral": "SUPPORT",
+        "sentence_nli": "SUPPORT",
+        "abstract_nli": "SUPPORT",
+        "sentence_gate": "SUPPORT",
+        "abstract_gate": "SUPPORT"
+      }
+    },
+    {
+      "case_id": "E053-1208",
+      "arm": "free_compact",
+      "gold_label": "INSUFFICIENT",
+      "sentence_pair_id": "E055-E053-1208-10284593-2",
+      "abstract_pair_id": "E056-E053-1208-10284593",
+      "predictions": {
+        "mistral": "SUPPORT",
+        "sentence_nli": "INSUFFICIENT",
+        "abstract_nli": "INSUFFICIENT",
+        "sentence_gate": "INSUFFICIENT",
+        "abstract_gate": "INSUFFICIENT"
+      }
+    },
+    {
+      "case_id": "E053-1236",
+      "arm": "free_compact",
+      "gold_label": "INSUFFICIENT",
+      "sentence_pair_id": "E055-E053-1236-17973161-4",
+      "abstract_pair_id": "E056-E053-1236-17973161",
+      "predictions": {
+        "mistral": "SUPPORT",
+        "sentence_nli": "INSUFFICIENT",
+        "abstract_nli": "SUPPORT",
+        "sentence_gate": "INSUFFICIENT",
+        "abstract_gate": "SUPPORT"
+      }
+    },
+    {
+      "case_id": "E053-330",
+      "arm": "free_compact",
+      "gold_label": "CONTRADICT",
+      "sentence_pair_id": "E055-E053-330-9505448-0",
+      "abstract_pair_id": "E056-E053-330-9505448",
+      "predictions": {
+        "mistral": "CONTRADICT",
+        "sentence_nli": "CONTRADICT",
+        "abstract_nli": "CONTRADICT",
+        "sentence_gate": "CONTRADICT",
+        "abstract_gate": "CONTRADICT"
+      }
+    },
+    {
+      "case_id": "E053-9",
+      "arm": "free_compact",
+      "gold_label": "SUPPORT",
+      "sentence_pair_id": "E055-E053-9-44265107-15",
+      "abstract_pair_id": "E056-E053-9-44265107",
+      "predictions": {
+        "mistral": "CONTRADICT",
+        "sentence_nli": "INSUFFICIENT",
+        "abstract_nli": "INSUFFICIENT",
+        "sentence_gate": "INSUFFICIENT",
+        "abstract_gate": "INSUFFICIENT"
+      }
+    },
+    {
+      "case_id": "E053-505",
+      "arm": "free_compact",
+      "gold_label": "SUPPORT",
+      "sentence_pair_id": "E055-E053-505-22703082-1",
+      "abstract_pair_id": "E056-E053-505-22703082",
+      "predictions": {
+        "mistral": "SUPPORT",
+        "sentence_nli": "INSUFFICIENT",
+        "abstract_nli": "SUPPORT",
+        "sentence_gate": "INSUFFICIENT",
+        "abstract_gate": "SUPPORT"
+      }
+    },
+    {
+      "case_id": "E053-1355",
+      "arm": "free_compact",
+      "gold_label": "CONTRADICT",
+      "sentence_pair_id": "E055-E053-1355-5256564-4",
+      "abstract_pair_id": "E056-E053-1355-5256564",
+      "predictions": {
+        "mistral": "SUPPORT",
+        "sentence_nli": "CONTRADICT",
+        "abstract_nli": "CONTRADICT",
+        "sentence_gate": "INSUFFICIENT",
+        "abstract_gate": "INSUFFICIENT"
+      }
+    },
+    {
+      "case_id": "E053-68",
+      "arm": "free_compact",
+      "gold_label": "SUPPORT",
+      "sentence_pair_id": "E055-E053-68-21295300-3",
+      "abstract_pair_id": "E056-E053-68-21295300",
+      "predictions": {
+        "mistral": "SUPPORT",
+        "sentence_nli": "INSUFFICIENT",
+        "abstract_nli": "CONTRADICT",
+        "sentence_gate": "INSUFFICIENT",
+        "abstract_gate": "INSUFFICIENT"
+      }
+    },
+    {
+      "case_id": "E053-631",
+      "arm": "free_compact",
+      "gold_label": "SUPPORT",
+      "sentence_pair_id": "E055-E053-631-5468807-4",
+      "abstract_pair_id": "E056-E053-631-5468807",
+      "predictions": {
+        "mistral": "SUPPORT",
+        "sentence_nli": "SUPPORT",
+        "abstract_nli": "SUPPORT",
+        "sentence_gate": "SUPPORT",
+        "abstract_gate": "SUPPORT"
+      }
+    },
+    {
+      "case_id": "E053-1003",
+      "arm": "free_compact",
+      "gold_label": "SUPPORT",
+      "sentence_pair_id": "E055-E053-1003-14332945-4",
+      "abstract_pair_id": "E056-E053-1003-14332945",
+      "predictions": {
+        "mistral": "SUPPORT",
+        "sentence_nli": "INSUFFICIENT",
+        "abstract_nli": "SUPPORT",
+        "sentence_gate": "INSUFFICIENT",
+        "abstract_gate": "SUPPORT"
+      }
+    },
+    {
+      "case_id": "E053-548",
+      "arm": "free_compact",
+      "gold_label": "SUPPORT",
+      "sentence_pair_id": "E055-E053-548-18199839-11",
+      "abstract_pair_id": "E056-E053-548-18199839",
+      "predictions": {
+        "mistral": "SUPPORT",
+        "sentence_nli": "INSUFFICIENT",
+        "abstract_nli": "INSUFFICIENT",
+        "sentence_gate": "INSUFFICIENT",
+        "abstract_gate": "INSUFFICIENT"
+      }
+    },
+    {
+      "case_id": "E053-281",
+      "arm": "free_compact",
+      "gold_label": "INSUFFICIENT",
+      "sentence_pair_id": "E055-E053-281-4632921-2",
+      "abstract_pair_id": "E056-E053-281-4632921",
+      "predictions": {
+        "mistral": "SUPPORT",
+        "sentence_nli": "INSUFFICIENT",
+        "abstract_nli": "INSUFFICIENT",
+        "sentence_gate": "INSUFFICIENT",
+        "abstract_gate": "INSUFFICIENT"
+      }
+    },
+    {
+      "case_id": "E053-154",
+      "arm": "free_compact",
+      "gold_label": "INSUFFICIENT",
+      "sentence_pair_id": "E055-E053-154-4702639-3",
+      "abstract_pair_id": "E056-E053-154-4702639",
+      "predictions": {
+        "mistral": "SUPPORT",
+        "sentence_nli": "INSUFFICIENT",
+        "abstract_nli": "SUPPORT",
+        "sentence_gate": "INSUFFICIENT",
+        "abstract_gate": "SUPPORT"
+      }
+    },
+    {
+      "case_id": "E053-32",
+      "arm": "free_compact",
+      "gold_label": "CONTRADICT",
+      "sentence_pair_id": "E055-E053-32-12428497-8",
+      "abstract_pair_id": "E056-E053-32-12428497",
+      "predictions": {
+        "mistral": "SUPPORT",
+        "sentence_nli": "CONTRADICT",
+        "abstract_nli": "CONTRADICT",
+        "sentence_gate": "INSUFFICIENT",
+        "abstract_gate": "INSUFFICIENT"
+      }
+    },
+    {
+      "case_id": "E053-1228",
+      "arm": "free_compact",
+      "gold_label": "CONTRADICT",
+      "sentence_pair_id": "E055-E053-1228-25641414-7",
+      "abstract_pair_id": "E056-E053-1228-25641414",
+      "predictions": {
+        "mistral": "CONTRADICT",
+        "sentence_nli": "CONTRADICT",
+        "abstract_nli": "CONTRADICT",
+        "sentence_gate": "CONTRADICT",
+        "abstract_gate": "CONTRADICT"
+      }
+    },
+    {
+      "case_id": "E053-47",
+      "arm": "free_compact",
+      "gold_label": "SUPPORT",
+      "sentence_pair_id": "E055-E053-47-26996935-6",
+      "abstract_pair_id": "E056-E053-47-26996935",
+      "predictions": {
+        "mistral": "SUPPORT",
+        "sentence_nli": "INSUFFICIENT",
+        "abstract_nli": "INSUFFICIENT",
+        "sentence_gate": "INSUFFICIENT",
+        "abstract_gate": "INSUFFICIENT"
+      }
+    },
+    {
+      "case_id": "E053-331",
+      "arm": "free_compact",
+      "gold_label": "CONTRADICT",
+      "sentence_pair_id": "E055-E053-331-9505448-6",
+      "abstract_pair_id": "E056-E053-331-9505448",
+      "predictions": {
+        "mistral": "SUPPORT",
+        "sentence_nli": "CONTRADICT",
+        "abstract_nli": "CONTRADICT",
+        "sentence_gate": "INSUFFICIENT",
+        "abstract_gate": "INSUFFICIENT"
+      }
+    },
+    {
+      "case_id": "E053-926",
+      "arm": "free_compact",
+      "gold_label": "SUPPORT",
+      "sentence_pair_id": "E055-E053-926-16390264-5",
+      "abstract_pair_id": "E056-E053-926-16390264",
+      "predictions": {
+        "mistral": "SUPPORT",
+        "sentence_nli": "INSUFFICIENT",
+        "abstract_nli": "SUPPORT",
+        "sentence_gate": "INSUFFICIENT",
+        "abstract_gate": "SUPPORT"
+      }
+    },
+    {
+      "case_id": "E053-1170",
+      "arm": "constrained_compact",
+      "gold_label": "CONTRADICT",
+      "sentence_pair_id": "E055-E053-1170-18956141-4",
+      "abstract_pair_id": "E056-E053-1170-18956141",
+      "predictions": {
+        "mistral": "SUPPORT",
+        "sentence_nli": "CONTRADICT",
+        "abstract_nli": "INSUFFICIENT",
+        "sentence_gate": "INSUFFICIENT",
+        "abstract_gate": "INSUFFICIENT"
+      }
+    },
+    {
+      "case_id": "E053-203",
+      "arm": "constrained_compact",
+      "gold_label": "CONTRADICT",
+      "sentence_pair_id": "E055-E053-203-9558539-0",
+      "abstract_pair_id": "E056-E053-203-9558539",
+      "predictions": {
+        "mistral": "CONTRADICT",
+        "sentence_nli": "INSUFFICIENT",
+        "abstract_nli": "CONTRADICT",
+        "sentence_gate": "INSUFFICIENT",
+        "abstract_gate": "CONTRADICT"
+      }
+    },
+    {
+      "case_id": "E053-846",
+      "arm": "constrained_compact",
+      "gold_label": "SUPPORT",
+      "sentence_pair_id": "E055-E053-846-22696649-2",
+      "abstract_pair_id": "E056-E053-846-22696649",
+      "predictions": {
+        "mistral": "SUPPORT",
+        "sentence_nli": "INSUFFICIENT",
+        "abstract_nli": "SUPPORT",
+        "sentence_gate": "INSUFFICIENT",
+        "abstract_gate": "SUPPORT"
+      }
+    },
+    {
+      "case_id": "E053-1208",
+      "arm": "constrained_compact",
+      "gold_label": "INSUFFICIENT",
+      "sentence_pair_id": "E055-E053-1208-10284593-2",
+      "abstract_pair_id": "E056-E053-1208-10284593",
+      "predictions": {
+        "mistral": "SUPPORT",
+        "sentence_nli": "INSUFFICIENT",
+        "abstract_nli": "INSUFFICIENT",
+        "sentence_gate": "INSUFFICIENT",
+        "abstract_gate": "INSUFFICIENT"
+      }
+    },
+    {
+      "case_id": "E053-1236",
+      "arm": "constrained_compact",
+      "gold_label": "INSUFFICIENT",
+      "sentence_pair_id": "E055-E053-1236-17973161-4",
+      "abstract_pair_id": "E056-E053-1236-17973161",
+      "predictions": {
+        "mistral": "SUPPORT",
+        "sentence_nli": "INSUFFICIENT",
+        "abstract_nli": "SUPPORT",
+        "sentence_gate": "INSUFFICIENT",
+        "abstract_gate": "SUPPORT"
+      }
+    },
+    {
+      "case_id": "E053-330",
+      "arm": "constrained_compact",
+      "gold_label": "CONTRADICT",
+      "sentence_pair_id": "E055-E053-330-9505448-9",
+      "abstract_pair_id": "E056-E053-330-9505448",
+      "predictions": {
+        "mistral": "CONTRADICT",
+        "sentence_nli": "INSUFFICIENT",
+        "abstract_nli": "CONTRADICT",
+        "sentence_gate": "INSUFFICIENT",
+        "abstract_gate": "CONTRADICT"
+      }
+    },
+    {
+      "case_id": "E053-9",
+      "arm": "constrained_compact",
+      "gold_label": "SUPPORT",
+      "sentence_pair_id": "E055-E053-9-44265107-10",
+      "abstract_pair_id": "E056-E053-9-44265107",
+      "predictions": {
+        "mistral": "CONTRADICT",
+        "sentence_nli": "INSUFFICIENT",
+        "abstract_nli": "INSUFFICIENT",
+        "sentence_gate": "INSUFFICIENT",
+        "abstract_gate": "INSUFFICIENT"
+      }
+    },
+    {
+      "case_id": "E053-505",
+      "arm": "constrained_compact",
+      "gold_label": "SUPPORT",
+      "sentence_pair_id": "E055-E053-505-22703082-2",
+      "abstract_pair_id": "E056-E053-505-22703082",
+      "predictions": {
+        "mistral": "SUPPORT",
+        "sentence_nli": "INSUFFICIENT",
+        "abstract_nli": "SUPPORT",
+        "sentence_gate": "INSUFFICIENT",
+        "abstract_gate": "SUPPORT"
+      }
+    },
+    {
+      "case_id": "E053-1355",
+      "arm": "constrained_compact",
+      "gold_label": "CONTRADICT",
+      "sentence_pair_id": "E055-E053-1355-5256564-4",
+      "abstract_pair_id": "E056-E053-1355-5256564",
+      "predictions": {
+        "mistral": "SUPPORT",
+        "sentence_nli": "CONTRADICT",
+        "abstract_nli": "CONTRADICT",
+        "sentence_gate": "INSUFFICIENT",
+        "abstract_gate": "INSUFFICIENT"
+      }
+    },
+    {
+      "case_id": "E053-68",
+      "arm": "constrained_compact",
+      "gold_label": "SUPPORT",
+      "sentence_pair_id": "E055-E053-68-21295300-3",
+      "abstract_pair_id": "E056-E053-68-21295300",
+      "predictions": {
+        "mistral": "SUPPORT",
+        "sentence_nli": "INSUFFICIENT",
+        "abstract_nli": "CONTRADICT",
+        "sentence_gate": "INSUFFICIENT",
+        "abstract_gate": "INSUFFICIENT"
+      }
+    },
+    {
+      "case_id": "E053-631",
+      "arm": "constrained_compact",
+      "gold_label": "SUPPORT",
+      "sentence_pair_id": "E055-E053-631-5468807-4",
+      "abstract_pair_id": "E056-E053-631-5468807",
+      "predictions": {
+        "mistral": "SUPPORT",
+        "sentence_nli": "SUPPORT",
+        "abstract_nli": "SUPPORT",
+        "sentence_gate": "SUPPORT",
+        "abstract_gate": "SUPPORT"
+      }
+    },
+    {
+      "case_id": "E053-1003",
+      "arm": "constrained_compact",
+      "gold_label": "SUPPORT",
+      "sentence_pair_id": "E055-E053-1003-14332945-2",
+      "abstract_pair_id": "E056-E053-1003-14332945",
+      "predictions": {
+        "mistral": "SUPPORT",
+        "sentence_nli": "INSUFFICIENT",
+        "abstract_nli": "SUPPORT",
+        "sentence_gate": "INSUFFICIENT",
+        "abstract_gate": "SUPPORT"
+      }
+    },
+    {
+      "case_id": "E053-548",
+      "arm": "constrained_compact",
+      "gold_label": "SUPPORT",
+      "sentence_pair_id": "E055-E053-548-18199839-1",
+      "abstract_pair_id": "E056-E053-548-18199839",
+      "predictions": {
+        "mistral": "SUPPORT",
+        "sentence_nli": "INSUFFICIENT",
+        "abstract_nli": "INSUFFICIENT",
+        "sentence_gate": "INSUFFICIENT",
+        "abstract_gate": "INSUFFICIENT"
+      }
+    },
+    {
+      "case_id": "E053-281",
+      "arm": "constrained_compact",
+      "gold_label": "INSUFFICIENT",
+      "sentence_pair_id": "E055-E053-281-4632921-4",
+      "abstract_pair_id": "E056-E053-281-4632921",
+      "predictions": {
+        "mistral": "SUPPORT",
+        "sentence_nli": "INSUFFICIENT",
+        "abstract_nli": "INSUFFICIENT",
+        "sentence_gate": "INSUFFICIENT",
+        "abstract_gate": "INSUFFICIENT"
+      }
+    },
+    {
+      "case_id": "E053-32",
+      "arm": "constrained_compact",
+      "gold_label": "CONTRADICT",
+      "sentence_pair_id": "E055-E053-32-12428497-4",
+      "abstract_pair_id": "E056-E053-32-12428497",
+      "predictions": {
+        "mistral": "SUPPORT",
+        "sentence_nli": "CONTRADICT",
+        "abstract_nli": "CONTRADICT",
+        "sentence_gate": "INSUFFICIENT",
+        "abstract_gate": "INSUFFICIENT"
+      }
+    },
+    {
+      "case_id": "E053-1228",
+      "arm": "constrained_compact",
+      "gold_label": "CONTRADICT",
+      "sentence_pair_id": "E055-E053-1228-25641414-7",
+      "abstract_pair_id": "E056-E053-1228-25641414",
+      "predictions": {
+        "mistral": "CONTRADICT",
+        "sentence_nli": "CONTRADICT",
+        "abstract_nli": "CONTRADICT",
+        "sentence_gate": "CONTRADICT",
+        "abstract_gate": "CONTRADICT"
+      }
+    },
+    {
+      "case_id": "E053-47",
+      "arm": "constrained_compact",
+      "gold_label": "SUPPORT",
+      "sentence_pair_id": "E055-E053-47-26996935-6",
+      "abstract_pair_id": "E056-E053-47-26996935",
+      "predictions": {
+        "mistral": "SUPPORT",
+        "sentence_nli": "INSUFFICIENT",
+        "abstract_nli": "INSUFFICIENT",
+        "sentence_gate": "INSUFFICIENT",
+        "abstract_gate": "INSUFFICIENT"
+      }
+    },
+    {
+      "case_id": "E053-1235",
+      "arm": "constrained_compact",
+      "gold_label": "INSUFFICIENT",
+      "sentence_pair_id": "E055-E053-1235-17973161-4",
+      "abstract_pair_id": "E056-E053-1235-17973161",
+      "predictions": {
+        "mistral": "SUPPORT",
+        "sentence_nli": "INSUFFICIENT",
+        "abstract_nli": "INSUFFICIENT",
+        "sentence_gate": "INSUFFICIENT",
+        "abstract_gate": "INSUFFICIENT"
+      }
+    },
+    {
+      "case_id": "E053-331",
+      "arm": "constrained_compact",
+      "gold_label": "CONTRADICT",
+      "sentence_pair_id": "E055-E053-331-9505448-6",
+      "abstract_pair_id": "E056-E053-331-9505448",
+      "predictions": {
+        "mistral": "SUPPORT",
+        "sentence_nli": "CONTRADICT",
+        "abstract_nli": "CONTRADICT",
+        "sentence_gate": "INSUFFICIENT",
+        "abstract_gate": "INSUFFICIENT"
+      }
+    },
+    {
+      "case_id": "E053-926",
+      "arm": "constrained_compact",
+      "gold_label": "SUPPORT",
+      "sentence_pair_id": "E055-E053-926-16390264-1",
+      "abstract_pair_id": "E056-E053-926-16390264",
+      "predictions": {
+        "mistral": "SUPPORT",
+        "sentence_nli": "INSUFFICIENT",
+        "abstract_nli": "SUPPORT",
+        "sentence_gate": "INSUFFICIENT",
+        "abstract_gate": "SUPPORT"
+      }
+    }
+  ],
+  "total_pair_seconds": 8.79422649834305,
+  "limitations": "Selected train subset; complete-abstract decisions do not verify the original sentence alone or source truth. SciFact dev is not reused.",
+  "input_sha256": {
+    "results/raw/exp056/manifest.json": "8fd9ba6dc698899e318839775f0cd3b6837e341827b2c152021e051a84e0e4ae",
+    "results/raw/exp056/calls.jsonl": "7a94c1aa51453c8d4c8a2ee3c7f8c439efd49e1d79d17f3c8ceaf5a20cac91cb",
+    "results/raw/exp055/calls.jsonl": "7e9c3a8970ed67b18c0d2530df935be712be15938d4ee9c29f40db7e392b35d1"
+  }
+}

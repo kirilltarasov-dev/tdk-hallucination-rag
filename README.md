@@ -9,7 +9,26 @@ Project code is under [MIT](LICENSE). The included RGB benchmark files retain
 their upstream CC BY-NC-SA 4.0 license; see [third-party materials](THIRD_PARTY.md)
 and [dataset provenance](docs/dataset_manifest.md).
 
-**Research status (2026-11-26):** The current experiments support a
+**Latest research update (2026-11-30):**
+[EXP-056](docs/exp056_results.md) completed a controlled, train-only NLI
+context study. On 20 matched primary cases, complete-abstract verification
+retained 8/11 correct Mistral verdicts versus 2/11 for sentence-only
+verification, while blocking 8/9 wrong verdicts versus 9/9. This is a
+coverage/error tradeoff on a selected development subset, not general
+hallucination reduction. The ordinary secondary arm retained 8/11 and blocked
+7/9. See the [comparison figure](results/figures/exp056_context_tradeoff.png).
+
+The earlier independent [EXP-055](docs/exp055_results.md) NLI run completed
+all 34 calls, with an audited offline aggregation recovery after float16
+probability rounding triggered a strict check. The held-out
+[EXP-054](docs/exp054_results.md) SciFact dev comparison found no semantic
+superiority of constrained JSON over validated ordinary output (42/60 versus
+41/60 label agreements); that dev split must not be reused for tuning.
+Source credibility and end-to-end effectiveness remain unestablished,
+and the frozen EXP-046 screen remains NOT_PASS. Detailed chronology is in
+[research_log.md](research_log.md).
+
+**Earlier research status (2026-11-26):** The experiments then supported a
 development-condition diagnosis of harmful evidence filtering and the
 targeted safe-fallback correction. They do not yet establish a general
 hallucination reduction or neuro-symbolic effectiveness. EXP-036 is a
