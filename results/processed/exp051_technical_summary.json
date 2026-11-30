@@ -1,0 +1,24 @@
+{
+  "experiment_id": "EXP-051",
+  "technical_status": "PASS",
+  "case_id": 6,
+  "model_calls": 1,
+  "finish_reason": "stop",
+  "token_choice_complete": true,
+  "exact_json_choice": true,
+  "token_text_alignment": true,
+  "citation_valid": true,
+  "selected_label": "INSUFFICIENT",
+  "input_tokens": 439,
+  "output_tokens": 23,
+  "call_seconds": 1.2346450840122998,
+  "peak_MLX_process_memory_GB": 4.630947696,
+  "semantic_support_verified": false,
+  "factual_truth_established": false,
+  "limitation": "One-call technical integration smoke; no model-quality or hallucination efficacy result.",
+  "input_sha256": {
+    "results/raw/exp051/manifest.json": "a4317916020aa8581d4949c2c055b204a7e6124738af35a49647c5f0b4805ca8",
+    "results/raw/exp051/call.json": "dd26034a5ee74524abbb179e63153f33a879eb20c295ec7774a0fad36e5ffb21",
+    "results/raw/exp051/attempts.jsonl": "411c6b7ec842af5ea2dd1927e3c1bea1b2547ae8881f488b69245749c09174be"
+  }
+}

@@ -1615,3 +1615,22 @@ raw manifest, call, attempts and failure record are under
 `results/raw/exp050/`. No automatic retry, overwrite or scientific conclusion
 was made. Cause and next one-call integration smoke:
 `docs/exp050_execution_failure.md`.
+
+## EXP-051 — One-call MLX constrained-JSON integration smoke (2026-11-30)
+
+Objective: verify corrected prompt-tail and post-EOS handling with one real
+model call before another multi-case SciFact development study. Frozen commit
+`c266eba`, tag `exp051-one-call-smoke-freeze-2026-11-29`; author approved a
+maximum of one call and 64 output tokens. The single constrained Mistral call
+completed with normal EOS. Generated tokens and decoded text matched the same
+allowed compact JSON choice; the null citation for INSUFFICIENT was valid.
+Input/output tokens were 439/23, call time 1.235 seconds, and peak MLX process
+allocation 4.631 GB. Exact raw-to-summary replay passed with no new model
+call. Full technical report: `docs/exp051_results.md`; raw and processed
+artifacts: `results/raw/exp051/` and
+`results/processed/exp051_technical_summary.json`.
+
+Interpretation: technical integration PASS only. No gold label was consulted
+for case selection or scored, and no model-quality, semantic evidence,
+source-truth or hallucination-rate conclusion is supported. EXP-049 and
+EXP-050 remain incomplete and unchanged.

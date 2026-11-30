@@ -1,0 +1,8 @@
+{
+  "sha256": {
+    "results/processed/exp051_technical_summary.json": "5c02f67204edfb8a8e658a4931ad112a1056a091f5be8c65c9f2803950d3bce1",
+    "results/raw/exp051/manifest.json": "a4317916020aa8581d4949c2c055b204a7e6124738af35a49647c5f0b4805ca8",
+    "results/raw/exp051/call.json": "dd26034a5ee74524abbb179e63153f33a879eb20c295ec7774a0fad36e5ffb21",
+    "results/raw/exp051/attempts.jsonl": "411c6b7ec842af5ea2dd1927e3c1bea1b2547ae8881f488b69245749c09174be"
+  }
+}
