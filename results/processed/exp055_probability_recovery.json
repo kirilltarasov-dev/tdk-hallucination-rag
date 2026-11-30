@@ -1,0 +1,387 @@
+{
+  "experiment_id": "EXP-055",
+  "new_model_calls": 0,
+  "input_sha256": {
+    "results/raw/exp055/manifest.json": "839b821ce284f94369ca694a1737600011e6b6bd2668bb100c12dc1d02048af9",
+    "results/raw/exp055/calls.jsonl": "7e9c3a8970ed67b18c0d2530df935be712be15938d4ee9c29f40db7e392b35d1",
+    "results/raw/exp055/attempts.jsonl": "2167bd9d693005d458ee503906b71035c93c6506b547e908f3713684f416b8c2",
+    "results/raw/exp055/failure.json": "18aa27f9cfca182476ab2ef6f161ce363fdfa4bcd7862371edb4039b16b51c29"
+  },
+  "pairs": [
+    {
+      "pair_id": "E055-E053-1003-14332945-2",
+      "raw_probability_sum": 1.0000944137573242,
+      "fp16_softmax_exact_match": true,
+      "nli_label_unchanged": true,
+      "derived_float64_probabilities": [
+        0.0017651925536776413,
+        0.9906268306144749,
+        0.007607976831847461
+      ]
+    },
+    {
+      "pair_id": "E055-E053-1003-14332945-4",
+      "raw_probability_sum": 0.99993896484375,
+      "fp16_softmax_exact_match": true,
+      "nli_label_unchanged": true,
+      "derived_float64_probabilities": [
+        0.041384291638782704,
+        0.8526012793134868,
+        0.10601442904773038
+      ]
+    },
+    {
+      "pair_id": "E055-E053-1170-18956141-4",
+      "raw_probability_sum": 0.9998779296875,
+      "fp16_softmax_exact_match": true,
+      "nli_label_unchanged": true,
+      "derived_float64_probabilities": [
+        0.007354029994584749,
+        0.04624121539080702,
+        0.9464047546146083
+      ]
+    },
+    {
+      "pair_id": "E055-E053-119-14606752-0",
+      "raw_probability_sum": 1.0000393390655518,
+      "fp16_softmax_exact_match": true,
+      "nli_label_unchanged": true,
+      "derived_float64_probabilities": [
+        0.00040555369076288137,
+        0.06357278640920144,
+        0.9360216599000358
+      ]
+    },
+    {
+      "pair_id": "E055-E053-119-14606752-6",
+      "raw_probability_sum": 0.9997947216033936,
+      "fp16_softmax_exact_match": true,
+      "nli_label_unchanged": true,
+      "derived_float64_probabilities": [
+        0.0002487372298256814,
+        0.001987279778932804,
+        0.9977639829912414
+      ]
+    },
+    {
+      "pair_id": "E055-E053-1208-10284593-2",
+      "raw_probability_sum": 1.0000839233398438,
+      "fp16_softmax_exact_match": true,
+      "nli_label_unchanged": true,
+      "derived_float64_probabilities": [
+        0.0017316833059581648,
+        0.9813583610741613,
+        0.016909955619880537
+      ]
+    },
+    {
+      "pair_id": "E055-E053-1228-25641414-7",
+      "raw_probability_sum": 0.9998016357421875,
+      "fp16_softmax_exact_match": true,
+      "nli_label_unchanged": true,
+      "derived_float64_probabilities": [
+        0.02444501260595587,
+        0.009535483652872634,
+        0.9660195037411714
+      ]
+    },
+    {
+      "pair_id": "E055-E053-1235-17973161-4",
+      "raw_probability_sum": 1.0000228881835938,
+      "fp16_softmax_exact_match": true,
+      "nli_label_unchanged": true,
+      "derived_float64_probabilities": [
+        0.05478944851082458,
+        0.9399087407493032,
+        0.005301810739872123
+      ]
+    },
+    {
+      "pair_id": "E055-E053-1236-17973161-4",
+      "raw_probability_sum": 0.9998321533203125,
+      "fp16_softmax_exact_match": true,
+      "nli_label_unchanged": true,
+      "derived_float64_probabilities": [
+        0.01173292210082796,
+        0.9796579034366991,
+        0.008609174462472885
+      ]
+    },
+    {
+      "pair_id": "E055-E053-1268-52072815-11",
+      "raw_probability_sum": 1.0001516342163086,
+      "fp16_softmax_exact_match": true,
+      "nli_label_unchanged": true,
+      "derived_float64_probabilities": [
+        0.0024280557594329078,
+        0.996918441898405,
+        0.0006535023421622327
+      ]
+    },
+    {
+      "pair_id": "E055-E053-1355-5256564-4",
+      "raw_probability_sum": 0.9997615814208984,
+      "fp16_softmax_exact_match": true,
+      "nli_label_unchanged": true,
+      "derived_float64_probabilities": [
+        0.0022464575145335892,
+        0.0014209799297762217,
+        0.9963325625556901
+      ]
+    },
+    {
+      "pair_id": "E055-E053-154-4702639-3",
+      "raw_probability_sum": 1.0000457763671875,
+      "fp16_softmax_exact_match": true,
+      "nli_label_unchanged": true,
+      "derived_float64_probabilities": [
+        0.03338372652051032,
+        0.9516203921918684,
+        0.014995881287621277
+      ]
+    },
+    {
+      "pair_id": "E055-E053-203-9558539-0",
+      "raw_probability_sum": 0.9999771118164062,
+      "fp16_softmax_exact_match": true,
+      "nli_label_unchanged": true,
+      "derived_float64_probabilities": [
+        0.009650388209538728,
+        0.9643847478476605,
+        0.025964863942800773
+      ]
+    },
+    {
+      "pair_id": "E055-E053-203-9558539-1",
+      "raw_probability_sum": 1.000012755393982,
+      "fp16_softmax_exact_match": true,
+      "nli_label_unchanged": true,
+      "derived_float64_probabilities": [
+        0.0001534340253186572,
+        0.0008359620122428424,
+        0.9990106039624385
+      ]
+    },
+    {
+      "pair_id": "E055-E053-281-4632921-2",
+      "raw_probability_sum": 0.999969482421875,
+      "fp16_softmax_exact_match": true,
+      "nli_label_unchanged": true,
+      "derived_float64_probabilities": [
+        0.026096449057003097,
+        0.9389921001405248,
+        0.034911450802472196
+      ]
+    },
+    {
+      "pair_id": "E055-E053-281-4632921-4",
+      "raw_probability_sum": 0.9998359680175781,
+      "fp16_softmax_exact_match": true,
+      "nli_label_unchanged": true,
+      "derived_float64_probabilities": [
+        0.022654734466328482,
+        0.970385170865192,
+        0.006960094668479595
+      ]
+    },
+    {
+      "pair_id": "E055-E053-32-12428497-4",
+      "raw_probability_sum": 0.999786376953125,
+      "fp16_softmax_exact_match": true,
+      "nli_label_unchanged": true,
+      "derived_float64_probabilities": [
+        0.004110888399531161,
+        0.015206829398874227,
+        0.9806822822015945
+      ]
+    },
+    {
+      "pair_id": "E055-E053-32-12428497-8",
+      "raw_probability_sum": 0.999812126159668,
+      "fp16_softmax_exact_match": true,
+      "nli_label_unchanged": true,
+      "derived_float64_probabilities": [
+        0.0011130807934639625,
+        0.0065125639256636845,
+        0.9923743552808724
+      ]
+    },
+    {
+      "pair_id": "E055-E053-330-9505448-0",
+      "raw_probability_sum": 0.999751091003418,
+      "fp16_softmax_exact_match": true,
+      "nli_label_unchanged": true,
+      "derived_float64_probabilities": [
+        0.0010938169418842592,
+        0.14665910217363662,
+        0.8522470808844791
+      ]
+    },
+    {
+      "pair_id": "E055-E053-330-9505448-9",
+      "raw_probability_sum": 1.0000152587890625,
+      "fp16_softmax_exact_match": true,
+      "nli_label_unchanged": true,
+      "derived_float64_probabilities": [
+        0.0017243054458206902,
+        0.7699971621320022,
+        0.22827853242217713
+      ]
+    },
+    {
+      "pair_id": "E055-E053-331-9505448-6",
+      "raw_probability_sum": 0.9999604225158691,
+      "fp16_softmax_exact_match": true,
+      "nli_label_unchanged": true,
+      "derived_float64_probabilities": [
+        0.00045055052890356876,
+        0.0014629417833654421,
+        0.998086507687731
+      ]
+    },
+    {
+      "pair_id": "E055-E053-47-26996935-6",
+      "raw_probability_sum": 0.9999125003814697,
+      "fp16_softmax_exact_match": true,
+      "nli_label_unchanged": true,
+      "derived_float64_probabilities": [
+        0.00048575999081736034,
+        0.9991107435223799,
+        0.00040349648680275245
+      ]
+    },
+    {
+      "pair_id": "E055-E053-505-22703082-1",
+      "raw_probability_sum": 1.000204086303711,
+      "fp16_softmax_exact_match": true,
+      "nli_label_unchanged": true,
+      "derived_float64_probabilities": [
+        0.006589858471969356,
+        0.9905171540876472,
+        0.002892987440383467
+      ]
+    },
+    {
+      "pair_id": "E055-E053-505-22703082-2",
+      "raw_probability_sum": 0.9999008178710938,
+      "fp16_softmax_exact_match": true,
+      "nli_label_unchanged": true,
+      "derived_float64_probabilities": [
+        0.009276637130281413,
+        0.9810583279281623,
+        0.00966503494155622
+      ]
+    },
+    {
+      "pair_id": "E055-E053-548-18199839-1",
+      "raw_probability_sum": 0.9999094009399414,
+      "fp16_softmax_exact_match": true,
+      "nli_label_unchanged": true,
+      "derived_float64_probabilities": [
+        0.0011607254469366086,
+        0.9952076859111612,
+        0.0036315886419022287
+      ]
+    },
+    {
+      "pair_id": "E055-E053-548-18199839-11",
+      "raw_probability_sum": 0.9998645782470703,
+      "fp16_softmax_exact_match": true,
+      "nli_label_unchanged": true,
+      "derived_float64_probabilities": [
+        0.034627610061404135,
+        0.9630360012994481,
+        0.0023363886391477395
+      ]
+    },
+    {
+      "pair_id": "E055-E053-631-5468807-4",
+      "raw_probability_sum": 0.9997577667236328,
+      "fp16_softmax_exact_match": true,
+      "nli_label_unchanged": true,
+      "derived_float64_probabilities": [
+        0.996335416311962,
+        0.0032622080327212506,
+        0.0004023756553169617
+      ]
+    },
+    {
+      "pair_id": "E055-E053-68-21295300-3",
+      "raw_probability_sum": 1.0000152587890625,
+      "fp16_softmax_exact_match": true,
+      "nli_label_unchanged": true,
+      "derived_float64_probabilities": [
+        0.008346028864846396,
+        0.9750882972583049,
+        0.01656567387684855
+      ]
+    },
+    {
+      "pair_id": "E055-E053-846-22696649-2",
+      "raw_probability_sum": 0.9998779296875,
+      "fp16_softmax_exact_match": true,
+      "nli_label_unchanged": true,
+      "derived_float64_probabilities": [
+        0.3391017783544222,
+        0.4620002490601563,
+        0.1988979725854216
+      ]
+    },
+    {
+      "pair_id": "E055-E053-846-22696649-4",
+      "raw_probability_sum": 1.0000267028808594,
+      "fp16_softmax_exact_match": true,
+      "nli_label_unchanged": true,
+      "derived_float64_probabilities": [
+        0.8891304587191518,
+        0.10394705342013268,
+        0.0069224878607154275
+      ]
+    },
+    {
+      "pair_id": "E055-E053-9-44265107-10",
+      "raw_probability_sum": 0.9998188018798828,
+      "fp16_softmax_exact_match": true,
+      "nli_label_unchanged": true,
+      "derived_float64_probabilities": [
+        0.0011764650844733786,
+        0.975760704259153,
+        0.023062830656373698
+      ]
+    },
+    {
+      "pair_id": "E055-E053-9-44265107-15",
+      "raw_probability_sum": 0.9999961853027344,
+      "fp16_softmax_exact_match": true,
+      "nli_label_unchanged": true,
+      "derived_float64_probabilities": [
+        0.0005198298229512951,
+        0.9985388799703727,
+        0.000941290206676033
+      ]
+    },
+    {
+      "pair_id": "E055-E053-926-16390264-1",
+      "raw_probability_sum": 0.9998817443847656,
+      "fp16_softmax_exact_match": true,
+      "nli_label_unchanged": true,
+      "derived_float64_probabilities": [
+        0.0025057234585089544,
+        0.9913287834018144,
+        0.006165493139676709
+      ]
+    },
+    {
+      "pair_id": "E055-E053-926-16390264-5",
+      "raw_probability_sum": 0.9998602867126465,
+      "fp16_softmax_exact_match": true,
+      "nli_label_unchanged": true,
+      "derived_float64_probabilities": [
+        0.0010040939862233566,
+        0.9986749782998067,
+        0.0003209277139701012
+      ]
+    }
+  ],
+  "max_raw_probability_sum_error": 0.00024890899658203125
+}

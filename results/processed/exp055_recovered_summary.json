@@ -1,0 +1,147 @@
+{
+  "experiment_id": "EXP-055",
+  "kind": "train_only_independent_nli_development",
+  "unique_nli_pairs": 34,
+  "generator_calls": 0,
+  "arms": {
+    "free_compact": {
+      "n": 30,
+      "baseline_correct": 18,
+      "gate_correct": 15,
+      "nli_selected_sentence_correct": 14,
+      "nli_selected_sentence_scored": 22,
+      "correct_positive_retained": 5,
+      "correct_positive_blocked": 7,
+      "wrong_positive_blocked": 10,
+      "wrong_positive_released": 0,
+      "gate_abstentions": 24,
+      "by_gold_label": {
+        "SUPPORT": {
+          "n": 10,
+          "baseline_correct": 9,
+          "gate_correct": 2
+        },
+        "CONTRADICT": {
+          "n": 10,
+          "baseline_correct": 3,
+          "gate_correct": 3
+        },
+        "INSUFFICIENT": {
+          "n": 10,
+          "baseline_correct": 6,
+          "gate_correct": 10
+        }
+      },
+      "transitions": [
+        {
+          "baseline": "CONTRADICT",
+          "gate": "CONTRADICT",
+          "n": 3
+        },
+        {
+          "baseline": "CONTRADICT",
+          "gate": "INSUFFICIENT",
+          "n": 1
+        },
+        {
+          "baseline": "INSUFFICIENT",
+          "gate": "INSUFFICIENT",
+          "n": 7
+        },
+        {
+          "baseline": "SUPPORT",
+          "gate": "INSUFFICIENT",
+          "n": 16
+        },
+        {
+          "baseline": "SUPPORT",
+          "gate": "SUPPORT",
+          "n": 2
+        },
+        {
+          "baseline": null,
+          "gate": null,
+          "n": 1
+        }
+      ]
+    },
+    "constrained_compact": {
+      "n": 30,
+      "baseline_correct": 18,
+      "gate_correct": 12,
+      "nli_selected_sentence_correct": 11,
+      "nli_selected_sentence_scored": 22,
+      "correct_positive_retained": 2,
+      "correct_positive_blocked": 10,
+      "wrong_positive_blocked": 10,
+      "wrong_positive_released": 0,
+      "gate_abstentions": 28,
+      "by_gold_label": {
+        "SUPPORT": {
+          "n": 10,
+          "baseline_correct": 9,
+          "gate_correct": 1
+        },
+        "CONTRADICT": {
+          "n": 10,
+          "baseline_correct": 3,
+          "gate_correct": 1
+        },
+        "INSUFFICIENT": {
+          "n": 10,
+          "baseline_correct": 6,
+          "gate_correct": 10
+        }
+      },
+      "transitions": [
+        {
+          "baseline": "CONTRADICT",
+          "gate": "CONTRADICT",
+          "n": 1
+        },
+        {
+          "baseline": "CONTRADICT",
+          "gate": "INSUFFICIENT",
+          "n": 3
+        },
+        {
+          "baseline": "INSUFFICIENT",
+          "gate": "INSUFFICIENT",
+          "n": 8
+        },
+        {
+          "baseline": "SUPPORT",
+          "gate": "INSUFFICIENT",
+          "n": 17
+        },
+        {
+          "baseline": "SUPPORT",
+          "gate": "SUPPORT",
+          "n": 1
+        }
+      ]
+    }
+  },
+  "nli_label_counts": {
+    "neutral": 22,
+    "contradiction": 10,
+    "entailment": 2
+  },
+  "total_pair_seconds": 3.7305144132114947,
+  "limitations": "One selected sentence from saved SciFact train citations; no source-truth or end-to-end hallucination-rate result.",
+  "processing_status": "all_34_inferences_complete_offline_aggregation_recovered",
+  "input_sha256": {
+    "results/raw/exp055/manifest.json": "839b821ce284f94369ca694a1737600011e6b6bd2668bb100c12dc1d02048af9",
+    "results/raw/exp055/calls.jsonl": "7e9c3a8970ed67b18c0d2530df935be712be15938d4ee9c29f40db7e392b35d1",
+    "results/raw/exp055/attempts.jsonl": "2167bd9d693005d458ee503906b71035c93c6506b547e908f3713684f416b8c2",
+    "results/raw/exp055/failure.json": "18aa27f9cfca182476ab2ef6f161ce363fdfa4bcd7862371edb4039b16b51c29"
+  },
+  "recovery": {
+    "reason": "Frozen 1e-5 probability-sum check rejected correctly rounded fp16 softmax.",
+    "new_model_calls": 0,
+    "changed_labels": 0,
+    "changed_logits": 0,
+    "original_raw_and_failure_preserved": true,
+    "derived_probabilities_only": "float64 softmax recomputed from saved logits"
+  }
+}

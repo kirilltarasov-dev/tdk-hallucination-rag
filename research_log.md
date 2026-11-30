@@ -1749,3 +1749,43 @@ tuning/re-evaluation. EXP-046 remains NOT_PASS. Full report:
 `results/processed/exp054_summary.json`. Further contradiction analysis must
 use train-only development or an independent dataset, and source credibility
 requires its own test.
+
+## EXP-055 — Independent NLI on saved train citations (2026-11-30)
+
+Objective: test a separate DeBERTa NLI verifier on the 30 saved EXP-053 train
+claims and Mistral-selected sentences. The author approved 34 unique NLI
+forward passes, with no generator calls. Protocol and sources were frozen at
+`f96ccb6`, tag `exp055-independent-nli-freeze-2026-11-30`; pinned weights and
+dependencies were hashed in the sealed preparation. All 34 calls completed
+on CPU, none truncated. The original aggregation then failed because its
+1e-5 probability-sum tolerance rejected float16 rounding. A separate offline
+recovery verified all 34 raw probabilities exactly against fp16 softmax of
+saved logits, recomputed float64 probabilities in derived copies and replayed
+the original aggregation. No decisions, logits, raw records or policy rules
+changed; the original failure artifact remains. No extra inference occurred.
+
+Primary finite-choice arm: the gate blocked all ten wrong non-abstaining
+verdicts but retained only 2/12 correct non-abstaining verdicts, ending with
+28/30 INSUFFICIENT outputs. Overall label agreement fell from 18/30 to 12/30.
+Secondary ordinary arm: all ten wrong non-abstaining verdicts were blocked,
+5/12 correct ones retained, 24 INSUFFICIENT and one invalid output remained;
+agreement fell from 18/30 to 15/30. Zero wrong releases is therefore coupled
+to poor coverage and cannot be claimed as a successful utility intervention
+or an independently measured hallucination-rate reduction.
+
+Post-run diagnosis: NLI recognized contradictions on 8/8 cited ordinary and
+6/8 cited finite-choice gold-CONTRADICT cases, but most gold-SUPPORT citations
+were judged neutral. Correct label plus annotated-rationale retention was
+4/8 ordinary and 2/4 finite-choice. NLI received only one sentence whereas
+Mistral saw full abstracts; reading examples found relevant context omitted
+from some selected sentences. A tokenizer-only audit found 21 of 23 distinct
+claim/abstract pairs fit the NLI 512-token limit. This motivates a matched
+train-only context control, not a demonstrated correction or another dev
+evaluation. EXP-054 dev remains spent and EXP-046 remains NOT_PASS.
+
+Report: `docs/exp055_results.md`; raw and original failure:
+`results/raw/exp055/`; recovered summary:
+`results/processed/exp055_recovered_summary.json`; numerical audit/manifest
+and post-run case ledger are also under `results/processed/`. Reproduction:
+`python -m experiments.exp055_recover_aggregation --check` and
+`python -m experiments.exp055_retention_diagnostic --check` (no model calls).

@@ -1,0 +1,13 @@
+{
+  "experiment_id": "EXP-055",
+  "new_model_calls": 0,
+  "sha256": {
+    "results/raw/exp055/manifest.json": "839b821ce284f94369ca694a1737600011e6b6bd2668bb100c12dc1d02048af9",
+    "results/raw/exp055/calls.jsonl": "7e9c3a8970ed67b18c0d2530df935be712be15938d4ee9c29f40db7e392b35d1",
+    "results/raw/exp055/attempts.jsonl": "2167bd9d693005d458ee503906b71035c93c6506b547e908f3713684f416b8c2",
+    "results/raw/exp055/failure.json": "18aa27f9cfca182476ab2ef6f161ce363fdfa4bcd7862371edb4039b16b51c29",
+    "results/processed/exp055_recovered_summary.json": "de29337748dca5530c882510109d9e59d4d16a38468f7c70d7a817dd79a303a4",
+    "results/processed/exp055_probability_recovery.json": "fdb91f44aba30f3658f3f9d164767cad76c169179a262bc850897e707190f60a",
+    "experiments/exp055_recover_aggregation.py": "0c30bd6c3f70251785835848644404c9eabd20df6aee3e503365dc205e75da5f"
+  }
+}

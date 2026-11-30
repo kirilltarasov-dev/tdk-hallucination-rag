@@ -1,0 +1,7 @@
+{
+  "status": "incomplete",
+  "completed_nli_pairs": 34,
+  "error_type": "ValueError",
+  "error": "Saved NLI logits, probabilities or token count invalid",
+  "automatic_resume": false
+}
