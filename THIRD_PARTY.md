@@ -3,6 +3,18 @@
 The project code is available under the MIT license in `LICENSE`. That license
 does not relicense third-party datasets, model weights, or dependencies.
 
+HealthVer test data in `data/external/healthver/healthver_test.csv` and the
+derived EXP-057 fixtures and evidence excerpts retain the upstream Creative
+Commons Attribution 4.0 International (CC BY 4.0) license. The authors are
+Mourad Sarrouti, Asma Ben Abacha, Yassine Mrabet and Dina Demner-Fushman,
+*Evidence-based Fact-Checking of Health-related Claims*, Findings of EMNLP
+2021, https://aclanthology.org/2021.findings-emnlp.297/. The upstream notice is
+preserved in `data/external/healthver/README.upstream.md`, with pinned
+commit, URLs and byte hashes in `data/external/healthver/source_manifest.json`.
+The original test CSV is unmodified; EXP-057 selects and reformats pairs,
+maps the three label names, and adds model outputs and evaluation metadata.
+License: https://creativecommons.org/licenses/by/4.0/.
+
 The files `data/rgb/en_refine.json`, `data/rgb/en_fact.json` and
 `data/rgb/en_int.json` are byte-identical to selected files from the RGB
 benchmark by Chen et al. at upstream commit

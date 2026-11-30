@@ -1,0 +1,19 @@
+{
+  "dataset": "HealthVer",
+  "upstream_commit": "b5feab16b849e78164ef30ea4f41972ebebc42c8",
+  "split": "test",
+  "license": "CC BY 4.0 per upstream README",
+  "paper": "https://aclanthology.org/2021.findings-emnlp.297/",
+  "files": {
+    "README.upstream.md": {
+      "url": "https://raw.githubusercontent.com/sarrouti/HealthVer/b5feab16b849e78164ef30ea4f41972ebebc42c8/README.md",
+      "sha256": "900fcf13cdafbe6f87f738b96634171b1fe2cad54a7bc5f24471d0c47307eb90",
+      "bytes": 2768
+    },
+    "healthver_test.csv": {
+      "url": "https://raw.githubusercontent.com/sarrouti/HealthVer/b5feab16b849e78164ef30ea4f41972ebebc42c8/data/healthver_test.csv",
+      "sha256": "cf457d2dcddd7a736408082d0037527884f7ca3bda06729e1da5ec9e3b135819",
+      "bytes": 749351
+    }
+  }
+}
