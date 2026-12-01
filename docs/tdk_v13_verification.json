@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-01",
+  "kind": "manuscript_document_verification_no_inference",
+  "pages": 40,
+  "analytical_section_page_span": [
+    5,
+    27
+  ],
+  "appendix_pages": 8,
+  "tables": 17,
+  "figures": 3,
+  "cited_references": 35,
+  "heading_page_entries": 54,
+  "exact_included_prompt_components": 12,
+  "all_v12_tables_byte_identical": 16,
+  "all_v12_images_byte_identical": 3,
+  "completed_source_receipts_checked": [
+    "EXP-054",
+    "EXP-056",
+    "EXP-057"
+  ],
+  "result_tables_checked_against_summaries": [
+    "Table 13",
+    "Table 14"
+  ],
+  "p0_row_counts": {
+    "Open": 1,
+    "Partial": 8,
+    "Done": 19
+  },
+  "focused_p1_literature_closures": [
+    "P1-49",
+    "P1-50",
+    "P1-51"
+  ],
+  "visual_review": "All 40 final rendered page PNGs inspected at full resolution; no clipping, overlapping text or missing glyphs found. Split tables retain their repeated headers. Static contents checked against final PDF.",
+  "sha256": {
+    "deliverables/TDK_Research_Paper_v12_Kirill_Tarasov.docx": "9cb3aa8bc85432a2945caaa2600c9a88956b1c66cfe4f082c00951be189549e7",
+    "deliverables/TDK_Research_Paper_v13_Kirill_Tarasov.docx": "50ab2e0b22e67a84f3c9e0e29c564bc0b3d5a799e23484d987f05f99229278bd",
+    "docs/update_tdk_v13.py": "fdec06fb20c8cb237877f9191e55a1caa37eaa30dca96a3b6e766d70cce00c72",
+    "docs/tdk_v13_pages.json": "06f627bcdc21b02f590e1aeecf30fa6542127fa95a1561d09b4418980c302e56",
+    "docs/tdk_v13_related_work.json": "d8b8bc3115cf946a0186805c93da3446adaa3ecc93ac096ae15b2d78765b53e6",
+    "docs/tdk_v13_condensed_paragraphs.json": "e8c32087ed3c1d3735a1566a342356c89864f4fac6bd13be4324378d21bcac16",
+    "docs/literature_sources_v13_2026-11-30.json": "ede057a12be9f5476c677f897b024a625b90c86130d25a60dce8028aa46c810d",
+    "docs/tdk_v12_current_prompts.json": "31be4e58539dcb031b2392e53c103cf08efc13db3d8cf19f73f28a48b747891a",
+    "docs/prompt_catalog_2026-11-26.json": "305e69de4c5afd532a6268bd0822c0a8245364a72cac31d0acfbb346ed8ed3cf",
+    "results/processed/exp054_summary.json": "e4c06c9a3d1e6c9375fb57257fd88043bd9c20d92fccfe282b00cbd0c885f746",
+    "results/processed/exp056_summary.json": "9bc6bef331fc48bcabf69574831bb30e0a7217e892d82dc15a7717436047b559",
+    "results/processed/exp057_summary.json": "87f61e14d8dd33dcdb37d43b562ed14f281558b058847b62f295d16971ebd438"
+  },
+  "qa_pdf_sha256": "034f993967cece82925c823f5db902d0c3699ea2dc278645ffe3214678a8d666"
+}

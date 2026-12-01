@@ -1,0 +1,86 @@
+{
+  "sections": [
+    [
+      "2.1 RAG foundations and measurement",
+      [
+        "Lewis et al. combine a parametric generator with a neural retriever and a non-parametric document index [1]. The surveys by Ji et al. [ji] and Huang et al. [huang] organize hallucination definitions, causes, evaluation and mitigation across tasks. They motivate specifying what an error means: disagreement with a reference answer, lack of support in a supplied source, and factual falsity are not interchangeable.",
+        "RGB tests noise robustness, negative rejection, information integration and counterfactual robustness [2]. RAGTruth provides manually annotated generated responses [3], while FActScore decomposes outputs into atomic claims and evaluates support from a knowledge source [4]. The present RGB lexical score and fictional output-contract utility do not reproduce these semantic measures. Supplied evidence also omits retrieval recall, index quality and the full RAG pipeline."
+      ]
+    ],
+    [
+      "2.2 Robustness to irrelevant evidence",
+      [
+        "Shi et al. show distractibility on arithmetic problems augmented with irrelevant information [shi]. Liu et al. demonstrate sensitivity to relevant-information position in long contexts [5]. These results motivate controlling distractors and passage order, but their tasks differ from our five-passage RGB setting; their scores are not directly comparable.",
+        "Yoran et al. analyze when retrieval hurts and study NLI filtering alongside training on mixed relevant and irrelevant contexts [yoran]. Their filter can also discard useful passages. This is the closest prior observation to our filtering and agreement-gate failures. Our contribution is bounded diagnosis under a fixed local model, including shared-draft controls, preserved negative transfers and explicit correct-decision retention. It is not a claim that harmful filtering is newly discovered."
+      ]
+    ],
+    [
+      "2.3 Adaptive and corrective retrieval",
+      [
+        "Self-RAG learns reflection tokens for retrieval and self-critique [6]. CRAG uses retrieval-quality evaluation to select corrective actions, including web retrieval and evidence refinement [7]. Adaptive-RAG learns to choose no retrieval, single-step retrieval or iterative retrieval from question complexity [adaptive]. These approaches change different stages of the pipeline; a VERIFY/SKIP decision over a saved answer is not the same intervention.",
+        "FLARE retrieves using a predicted upcoming sentence and regenerates when confidence is low [flare]. RECOMP trains extractive or abstractive compressors and can return an empty summary when augmentation is unnecessary [recomp]. Its intentional selective augmentation differs from our hard filter’s accidental removal of all usable evidence. Our empty-context fallback does not reproduce those trained methods. Their published gains motivate mechanisms, not a comparative ranking against the present experiments."
+      ]
+    ],
+    [
+      "2.4 Verification and citation support",
+      [
+        "Chain-of-Verification plans fact-checking questions, answers them independently, and then revises the draft [cove]. SelfCheckGPT compares stochastic samples without an external database [selfcheck]. Both differ from our single same-model review pass. Agreement between model outputs can be useful evidence but is not an independent factual oracle.",
+        "AlignScore learns text alignment from multiple tasks [alignscore]. MiniCheck trains compact grounding checkers using synthetic factual errors and explicitly addresses evidence distributed across sentences [minicheck]. These are more specialized designs than simply applying a generic NLI checkpoint. Their results do not imply that the released DeBERTa checkpoint used here has the same domain performance or calibration.",
+        "ALCE evaluates generated answers with citations along separate correctness and citation-quality dimensions [alce]. This separation is relevant to our exact source-ID checks: a valid citation can point to evidence that does not justify a verdict. Structural JSON validity, evidence support, released-answer error and coverage must therefore be measured separately."
+      ]
+    ],
+    [
+      "2.5 Neural translation and symbolic execution",
+      [
+        "LINC translates premises and conclusions into first-order logic before theorem proving [8]. Faithful Chain-of-Thought separates model-produced representations from deterministic execution [9]. PAL [pal] and Program of Thoughts [pot] delegate computation to program execution, while Logic-LM combines symbolic formulation, solver inference and feedback for revising formulations [logiclm]. A correctly executed program or proof remains conditional on whether the language model translated the problem faithfully.",
+        "DeepProbLog integrates neural predicates into probabilistic logic [deepproblog]; Scallop provides differentiable reasoning in a Datalog-based language [scallop]. Z3 solves satisfiability modulo theories [z3]. Our typed event-winner facts and explicit Python rules implement none of these engines. They permit a controlled audit of quotation, event/year, polarity and coverage failures. Adding a solver would not by itself recover an omitted fact or establish that a consistent source is true."
+      ]
+    ],
+    [
+      "2.6 Scientific verification and Hungarian context",
+      [
+        "SciFact pairs claims with scientific abstracts and annotated rationales [10]; HealthVer pairs health-related claims with scientific evidence and support, refutation or neutral labels [11]. The separate DeBERTa checkpoint reports MultiNLI, FEVER-NLI and ANLI training [12]. These annotations and training domains differ. Sentence selection and complete-passage verification must be distinguished, and benchmark agreement cannot establish source credibility.",
+        "Hungarian research provides an additional language-transfer context. HuLU evaluates Hungarian language understanding across a benchmark suite [hulu]. Yang et al. train monolingual Hungarian and Hungarian-English-Chinese GPT models [puli]. These works show why language-specific models and evaluation resources matter. Our experiments are in English; no Hungarian performance, translated-data validity or cross-language generalization is inferred."
+      ]
+    ],
+    [
+      "2.7 Statistical interpretation and study position",
+      [
+        "McNemar addresses differences between correlated binary outcomes [mcnemar]. Dietterich distinguishes comparisons on fixed test predictions from variability due to training samples [dietterich]; Dror et al. relate significance-test choice to NLP tasks, metrics and experimental design [dror]. Here, exact paired tests use discordant outcomes, and uncertainty estimates preserve pairing or question clusters. Repeated development tests remain development evidence. A nonsignificant difference does not establish equivalence, and bootstrap resampling cannot make tuned evaluation data fresh.",
+        "Table 1 positions the mechanisms rather than comparing incompatible benchmark scores. The thesis evaluates where a fixed small model’s evidence-use and release policies fail. The measured contribution is reproducible diagnosis and controlled evaluation of targeted corrections, with unsuccessful retention screens preserved. General hallucination reduction and end-to-end scientific retrieval effectiveness remain unestablished."
+      ]
+    ]
+  ],
+  "comparison_table": [
+    [
+      "Method family",
+      "Mechanism in prior work",
+      "Relationship to this study"
+    ],
+    [
+      "Adaptive retrieval [6], [7], [adaptive], [flare], [recomp]",
+      "Learn when to retrieve, correct, or compress evidence.",
+      "Supplied-context controls isolate later stages; no retriever comparison."
+    ],
+    [
+      "Robust context use [shi], [5], [yoran]",
+      "Analyze distractors, position and filtering losses.",
+      "Paired filtering damage and retained-correct utility are measured."
+    ],
+    [
+      "Neural checking [cove], [selfcheck], [alignscore], [minicheck]",
+      "Self-checks, sampling or learned evidence alignment.",
+      "Same-model review and separate NLI are distinct; neither is a truth oracle."
+    ],
+    [
+      "Symbolic execution [8], [9], [pal], [pot], [logiclm]",
+      "Translate language to executable representations.",
+      "Finite Python rules expose translation and coverage limits."
+    ],
+    [
+      "Semantic evaluation [3], [4], [alce], [10], [11]",
+      "Annotate claims, support and citation quality.",
+      "Lexical scores and benchmark labels are not human-audited hallucination rates."
+    ]
+  ]
+}

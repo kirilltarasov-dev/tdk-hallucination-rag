@@ -1911,3 +1911,40 @@ editorial condensation, component/demo integration, independent human
 validation and other scoped tracker items remain open or partial. This
 revision does not establish general hallucination reduction or submission
 readiness.
+
+
+## 2026-12-01 — Manuscript v13: literature synthesis and condensation
+
+Documentation only; no new EXP identifier, inference, retuning or result
+changes. A separate v13 expands twelve references to thirty-five, with seven
+thematic sections and a related-method comparison table. It covers the
+supervisor's requested surveys, robustness, adaptive retrieval, verification,
+program/logic reasoning and statistics, plus HuLU and Hungarian GPT research.
+The review recognizes prior observations of harmful filtering and makes no
+unsupported novelty or cross-benchmark superiority claim. Source checking
+began on November 30; metadata, access links, evidence digests and limits are
+recorded in `docs/literature_sources_v13_2026-11-30.json`.
+
+Repeated analytical prose was shortened by 2,505 whitespace-delimited words
+(excluding table cells and appendices). Final rendering has forty pages,
+seventeen tables, three figures, thirty-five cited references and eight
+appendix pages. Sections 2–6 span pages 5–27. All forty final page PNGs were
+inspected. All sixteen v12 tables retain identical XML; images and twelve
+exact prompt components are unchanged. Citation order, final contents pages,
+SciFact/HealthVer table cells and EXP-054/056/057 completion hashes passed
+checks. Previous manuscripts and raw results remain unchanged.
+
+Focused literature closure: P1-49 (35–50 sources, themes, comparison), P1-50
+(requested thematic coverage) and P1-51 (Hungarian context) are Done within
+these artifact scopes. This is not a full re-audit of the 98-item plan.
+P0 remains 19 Done / 8 Partial / 1 Open. The bibliography row retains Partial:
+CRAG's peer-reviewed version was not verified and some OpenReview publication
+records were inaccessible. These limits do not imply absent publications.
+The current candidate's failed retention screen remains unchanged; general
+hallucination reduction and submission readiness are not established.
+
+Artifact: `deliverables/TDK_Research_Paper_v13_Kirill_Tarasov.docx`.
+Revision notes: `docs/tdk_v13_revision_notes.md`; verification receipt:
+`docs/tdk_v13_verification.json`. Next practical work is scientific-component
+reporting/integration in the demonstrator with clear evidence and abstention
+traces, without presenting archived test cases as fresh validation.

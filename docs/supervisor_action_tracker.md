@@ -1,6 +1,6 @@
 # Supervisor Action Tracker
 
-**Updated:** 2026-11-30. This tracks the P0 items in Róbert Lakatos's
+**Updated:** 2026-12-01. This tracks the P0 items in Róbert Lakatos's
 improvement plan against the actual repository and current supervisor draft.
 "Done" means the specified artifact or analysis exists and was locally
 checked; it does not mean the TDK paper is ready to submit. P1 and P2 remain
@@ -12,13 +12,23 @@ DeBERTa verifier is implemented and evaluated in EXP-055/056 and the frozen
 external EXP-057 HealthVer study. Thus the distinct-verifier row below is now
 Partial, not Open: the component exists, while historical S3 and
 Arena integration remain incomplete. Manuscript reporting is now updated in
-v12. EXP-057 retained 20/56 correct
+v13. EXP-057 retained 20/56 correct
 decisive Mistral verdicts and blocked 24/25 wrong ones; its predefined screen
 is NOT_PASS. This does not close broad effectiveness, independent human
 hallucination validation, or the title question. Both SciFact dev and
 HealthVer test are spent evaluation data. See `docs/exp057_results.md`.
 Counts later in this file remain explicitly dated snapshots, not a current
 whole-thesis readiness percentage.
+
+**Manuscript v13 (2026-12-01):** the 40-page revision expands the review to
+35 cited sources, seven themes and a mechanism comparison table. Sections
+2–6 span 23 pages and appendices eight. All sixteen v12 tables and three
+figures are unchanged; all 40 final rendered pages were inspected. A focused
+update closes **P1-49, P1-50 and P1-51 within their literature-artifact scopes**
+(reference count/comparison, requested themes and Hungarian context).
+This is not a new full 98-item audit. P0 remains **19 Done / 8 Partial / 1 Open**;
+publication-version checks retain explicit limitations. See
+`docs/tdk_v13_revision_notes.md` and `docs/tdk_v13_verification.json`.
 
 **Manuscript v12 (2026-11-30):** completed component studies through EXP-057
 are now reported in the abstract, methods, results, discussion, conclusion and
@@ -123,9 +133,9 @@ telemetry, or comparative model uncertainty.
 | Publish prompts in repository and appendix | Done | The public `docs/prompt_catalog.md` and v10/v11 Appendix C retain 17 exact templates/shared components, including historical prototypes and annotation prompts with explicit scope. `docs/prompt_catalog_2026-11-26.json` records exact text and source hashes; all entries were checked against source and reconstructed from DOCX without text changes. v12 includes ten selected historical components and two exact scientific-claim prompts; omitted historical templates remain in the full public catalog and earlier manuscripts. |
 | Architecture figure | Done for the restricted candidate | v9 Figure 1 shows neural extraction, independent answer parsing, validation, source checks and release policy; `docs/candidate_verifier_architecture.md` maps observed failures to implemented guards and remaining limits. It does not depict an unevaluated full retrieval/selective system as complete. |
 | Remove duplicated noise table/figure; add comparative uncertainty plot | Partial | Duplicate figure was removed from v6; a multi-model uncertainty plot depends on additional model runs. |
-| Number and caption tables | Done for v12 | Main tables 1–13 and appendix tables A1/B1/B2 have unique captions. Historical numeric tables 2–11 are unchanged from v11; the SciFact and HealthVer comparisons and scientific-source provenance are added. |
+| Number and caption tables | Done for v13 | Main tables 1–14 and appendix tables A1/B1/B2 have unique captions. All sixteen v12 tables retain identical XML; the new related-work comparison precedes them and cross-references are updated. |
 | Taxonomy percentages and multi-label note | Done | Table 3 and its note specify denominators and label overlap. |
-| IEEE references with DOIs and peer-reviewed versions | Partial | v12 has twelve cited references numbered by first appearance, adding verified SciFact and HealthVer publications and the pinned verifier model card. Five earlier v9 additions were verified against primary publisher metadata and papers, including four DOIs. The retained CRAG citation is still a preprint; the literature review is broader but not exhaustive. |
+| IEEE references with DOIs and peer-reviewed versions | Partial | v13 has 35 cited sources, numbered by first appearance, with verified publisher metadata/DOIs or available source URLs. Thematic coverage and Hungarian context are added. CRAG remains an explicitly labelled preprint; Program of Thoughts venue is author-confirmed but its OpenReview record was inaccessible. Source-specific verification limits are recorded in `docs/tdk_v13_revision_notes.md`. |
 
 ## Immediate critical path
 

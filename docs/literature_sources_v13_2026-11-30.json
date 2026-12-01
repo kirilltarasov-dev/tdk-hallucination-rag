@@ -1,0 +1,249 @@
+{
+  "alignscore": {
+    "reference": "Y. Zha, Y. Yang, R. Li, and Z. Hu, “AlignScore: Evaluating Factual Consistency with A Unified Alignment Function,” Proceedings of the 61st Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers), pp. 11328–11348, 2023. doi: 10.18653/v1/2023.acl-long.634.",
+    "url": "https://aclanthology.org/2023.acl-long.634/",
+    "accessed": "2026-11-30",
+    "verification": "Publisher metadata and abstract inspected; full PDF retrieved for traceability; no reproduction.",
+    "relevance_and_scope": "Learned text alignment is not an external truth oracle.",
+    "source_sha256": {
+      "2023.acl-long.634.html": "448ef50c52b9431b902042ee7766447d93167d84de0f81fe8f6f5fba925ea8fc",
+      "2023.acl-long.634.pdf": "5d4d6acf25af817ca94e1a5502db96eaedc62e87f377599c93731c3b8b8cc920"
+    }
+  },
+  "alce": {
+    "reference": "T. Gao, H. Yen, J. Yu, and D. Chen, “Enabling Large Language Models to Generate Text with Citations,” Proceedings of the 2023 Conference on Empirical Methods in Natural Language Processing, pp. 6465–6488, 2023. doi: 10.18653/v1/2023.emnlp-main.398.",
+    "url": "https://aclanthology.org/2023.emnlp-main.398/",
+    "accessed": "2026-11-30",
+    "verification": "Publisher metadata and abstract inspected; full PDF retrieved for traceability; no reproduction.",
+    "relevance_and_scope": "Separates answer correctness and citation quality.",
+    "source_sha256": {
+      "2023.emnlp-main.398.html": "6b61c096c52f0c735adc4a52f1c2bb6948280ccd5f83e987fc930c527d7512dc",
+      "2023.emnlp-main.398.pdf": "ae9868f07f0f7ffaae5346778f79b7827d9ec6b13b1e6aae4dff6b2ffc37a2e1"
+    }
+  },
+  "flare": {
+    "reference": "Z. Jiang, F. F. Xu, L. Gao, Z. Sun, Q. Liu, J. Dwivedi-Yu, Y. Yang, J. Callan, and G. Neubig, “Active Retrieval Augmented Generation,” Proceedings of the 2023 Conference on Empirical Methods in Natural Language Processing, pp. 7969–7992, 2023. doi: 10.18653/v1/2023.emnlp-main.495.",
+    "url": "https://aclanthology.org/2023.emnlp-main.495/",
+    "accessed": "2026-11-30",
+    "verification": "Publisher metadata and abstract inspected; full PDF retrieved for traceability; no reproduction.",
+    "relevance_and_scope": "Uses predicted upcoming sentences and low-confidence tokens to trigger retrieval.",
+    "source_sha256": {
+      "2023.emnlp-main.495.html": "b39dfb9c6605d08296c32c181f7cf06c249d1acda9f7a820e86555b0850a4d09",
+      "2023.emnlp-main.495.pdf": "5536c9136a510c9430a02a3424963ef7e3c2338e8e421ff51c98e7db3480d34c"
+    }
+  },
+  "selfcheck": {
+    "reference": "P. Manakul, A. Liusie, and M. Gales, “SelfCheckGPT: Zero-Resource Black-Box Hallucination Detection for Generative Large Language Models,” Proceedings of the 2023 Conference on Empirical Methods in Natural Language Processing, pp. 9004–9017, 2023. doi: 10.18653/v1/2023.emnlp-main.557.",
+    "url": "https://aclanthology.org/2023.emnlp-main.557/",
+    "accessed": "2026-11-30",
+    "verification": "Publisher metadata and abstract inspected; full PDF retrieved for traceability; no reproduction.",
+    "relevance_and_scope": "Samples model outputs for consistency without an external database.",
+    "source_sha256": {
+      "2023.emnlp-main.557.html": "4d2740bd5045aba99d9a0edb3c3a6b053743e09a8e77aa0f1f992e1d3bd3b60e",
+      "2023.emnlp-main.557.pdf": "d523eb2c779cb5902371c653301738086b2471cd21b2b4e81f7a61bd6ae370bd"
+    }
+  },
+  "logiclm": {
+    "reference": "L. Pan, A. Albalak, X. Wang, and W. Wang, “Logic-LM: Empowering Large Language Models with Symbolic Solvers for Faithful Logical Reasoning,” Findings of the Association for Computational Linguistics: EMNLP 2023, pp. 3806–3824, 2023. doi: 10.18653/v1/2023.findings-emnlp.248.",
+    "url": "https://aclanthology.org/2023.findings-emnlp.248/",
+    "accessed": "2026-11-30",
+    "verification": "Publisher metadata and abstract inspected; full PDF retrieved for traceability; no reproduction.",
+    "relevance_and_scope": "Translates into symbolic problems and uses solver feedback; translation can fail.",
+    "source_sha256": {
+      "2023.findings-emnlp.248.html": "96a56d5ce2b9cbdf3f0beec0b614d55332572d83ed543bc82c8facc2f965117b",
+      "2023.findings-emnlp.248.pdf": "9c76e97f3009dac27c830f31c9f126f8650691919b711eab7658f4c1ea9c74b0"
+    }
+  },
+  "cove": {
+    "reference": "S. Dhuliawala, M. Komeili, J. Xu, R. Raileanu, X. Li, A. Celikyilmaz, and J. Weston, “Chain-of-Verification Reduces Hallucination in Large Language Models,” Findings of the Association for Computational Linguistics: ACL 2024, pp. 3563–3578, 2024. doi: 10.18653/v1/2024.findings-acl.212.",
+    "url": "https://aclanthology.org/2024.findings-acl.212/",
+    "accessed": "2026-11-30",
+    "verification": "Publisher metadata and abstract inspected; full PDF retrieved for traceability; no reproduction.",
+    "relevance_and_scope": "Plans verification questions and answers them independently; differs from one review pass.",
+    "source_sha256": {
+      "2024.findings-acl.212.html": "a0956ea1782c05df60b40ac462191479e3f298e3a4c3acb969c781d42a414f8b",
+      "2024.findings-acl.212.pdf": "712e86c624918325cc7b34bfbae710094999b731e326bbce7a1146a71454e524"
+    }
+  },
+  "adaptive": {
+    "reference": "S. Jeong, J. Baek, S. Cho, S. J. Hwang, and J. C. Park, “Adaptive-RAG: Learning to Adapt Retrieval-Augmented Large Language Models through Question Complexity,” Proceedings of the 2024 Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (Volume 1: Long Papers), pp. 7036–7050, 2024. doi: 10.18653/v1/2024.naacl-long.389.",
+    "url": "https://aclanthology.org/2024.naacl-long.389/",
+    "accessed": "2026-11-30",
+    "verification": "Publisher metadata and abstract inspected; full PDF retrieved for traceability; no reproduction.",
+    "relevance_and_scope": "Selects retrieval strategies using question complexity.",
+    "source_sha256": {
+      "2024.naacl-long.389.html": "6af66e77b52b7e348a50bae83f6d9a563bc216bc2f0b8a461991843ef1a2c773",
+      "2024.naacl-long.389.pdf": "1e5abee712c5d8552416b2fd456bcf2c37a0ba518372e64302db2b7b7bdf643f"
+    }
+  },
+  "minicheck": {
+    "reference": "L. Tang, P. Laban, and G. Durrett, “MiniCheck: Efficient Fact-Checking of LLMs on Grounding Documents,” Proceedings of the 2024 Conference on Empirical Methods in Natural Language Processing, pp. 8818–8847, 2024. doi: 10.18653/v1/2024.emnlp-main.499.",
+    "url": "https://aclanthology.org/2024.emnlp-main.499/",
+    "accessed": "2026-11-30",
+    "verification": "Publisher metadata and abstract inspected; full PDF retrieved for traceability; no reproduction.",
+    "relevance_and_scope": "Small grounding models trained with synthetic factual errors; no local reproduction.",
+    "source_sha256": {
+      "2024.emnlp-main.499.html": "e55d34da89d00fa61f864b3c33173e748eb3d33fe6c87afe86d5e29a43b3d091",
+      "2024.emnlp-main.499.pdf": "f63a76e127c1bceaae4bf0f8985bc15c44596b34d746424b37f91e34f0dacc14"
+    }
+  },
+  "hulu": {
+    "reference": "N. Ligeti-Nagy, G. Ferenczi, E. Héja, L. J. Laki, N. Vadász, Z. G. Yang, and T. Váradi, “HuLU: Hungarian Language Understanding Benchmark Kit,” Proceedings of the 2024 Joint International Conference on Computational Linguistics, Language Resources and Evaluation (LREC-COLING 2024), pp. 8360–8371, 2024. Available: https://aclanthology.org/2024.lrec-main.733/",
+    "url": "https://aclanthology.org/2024.lrec-main.733/",
+    "accessed": "2026-11-30",
+    "verification": "Publisher metadata and abstract inspected; full PDF retrieved for traceability; no reproduction.",
+    "relevance_and_scope": "Hungarian NLU benchmark; not a Hungarian RAG or hallucination evaluation.",
+    "source_sha256": {
+      "2024.lrec-main.733.html": "56db6c91ae9678a8f8331edbc570399b9bf930a0256bed6d82bd954f59561102",
+      "2024.lrec-main.733.pdf": "9cf3f66aaddc4a240307de18245aa5b8f617f8e93c19b392ecaf1ac0ae90ca63"
+    }
+  },
+  "dror": {
+    "reference": "R. Dror, G. Baumer, S. Shlomov, and R. Reichart, “The Hitchhiker’s Guide to Testing Statistical Significance in Natural Language Processing,” Proceedings of the 56th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers), pp. 1383–1392, 2018. doi: 10.18653/v1/P18-1128.",
+    "url": "https://aclanthology.org/P18-1128/",
+    "accessed": "2026-11-30",
+    "verification": "Publisher metadata and abstract inspected; full PDF retrieved for traceability; no reproduction.",
+    "relevance_and_scope": "Test selection must reflect task, metrics and experimental dependence.",
+    "source_sha256": {
+      "P18-1128.html": "362950e87178adcb6dc6a5551325fec2595cd58e36aa000cc7f8ed7d0d194c13",
+      "P18-1128.pdf": "e3b6e07cf7e404443e4b516db9b2a72c5d24a38285a9a6691ed2e3b01b02235b"
+    }
+  },
+  "ji": {
+    "reference": "Z. Ji, N. Lee, R. Frieske, T. Yu, D. Su, Y. Xu, E. Ishii, Y. J. Bang, A. Madotto, and P. Fung, “Survey of Hallucination in Natural Language Generation,” ACM Computing Surveys, vol. 55, no. 12, pp. 1–38, 2023. doi: 10.1145/3571730.",
+    "url": "https://doi.org/10.1145/3571730",
+    "accessed": "2026-11-30",
+    "verification": "Publisher-deposited Crossref metadata/abstract and author arXiv record inspected. Published author list used; later arXiv revisions may differ.",
+    "relevance_and_scope": "Survey supplies definitions and measurement/mitigation taxonomy; not experimental evidence for this method.",
+    "source_sha256": {
+      "crossref.json": "975ad81ee4f3b9c50aeb279966cb141d0913429ee3aa0f8003ac55a8723e9fd5",
+      "ji_paper.response": "f91b12f55b80c5d479f3f54669d0ed0a0968f7ef506021d155e864d7ade32a5c"
+    }
+  },
+  "huang": {
+    "reference": "L. Huang, W. Yu, W. Ma, W. Zhong, Z. Feng, H. Wang, Q. Chen, W. Peng, X. Feng, B. Qin, and T. Liu, “A Survey on Hallucination in Large Language Models: Principles, Taxonomy, Challenges, and Open Questions,” ACM Transactions on Information Systems, vol. 43, no. 2, pp. 1–55, 2025. doi: 10.1145/3703155.",
+    "url": "https://doi.org/10.1145/3703155",
+    "accessed": "2026-11-30",
+    "verification": "Publisher-deposited Crossref metadata/abstract and author arXiv record inspected. Published author list used; later arXiv revisions may differ.",
+    "relevance_and_scope": "Survey supplies definitions and measurement/mitigation taxonomy; not experimental evidence for this method.",
+    "source_sha256": {
+      "crossref.json": "975ad81ee4f3b9c50aeb279966cb141d0913429ee3aa0f8003ac55a8723e9fd5",
+      "huang_paper.response": "0bf44ad436cc1bbd55f5ed0bf15881a1f20fc2fc8b7e202cefc89063d8be6508"
+    }
+  },
+  "mcnemar": {
+    "reference": "Q. McNemar, “Note on the Sampling Error of the Difference Between Correlated Proportions or Percentages,” Psychometrika, vol. 12, no. 2, pp. 153–157, 1947. doi: 10.1007/bf02295996.",
+    "url": "https://doi.org/10.1007/bf02295996",
+    "accessed": "2026-11-30",
+    "verification": "Publisher-deposited metadata and abstract inspected.",
+    "relevance_and_scope": "Paired binary outcomes; exact implementation used locally is documented separately.",
+    "source_sha256": {
+      "mcnemar.response": "d40e41c886432d0b22c672819ddecee1519d75035a3f9a881f6b895a66e077e7"
+    }
+  },
+  "dietterich": {
+    "reference": "T. G. Dietterich, “Approximate Statistical Tests for Comparing Supervised Classification Learning Algorithms,” Neural Computation, vol. 10, no. 7, pp. 1895–1923, 1998. doi: 10.1162/089976698300017197.",
+    "url": "https://doi.org/10.1162/089976698300017197",
+    "accessed": "2026-11-30",
+    "verification": "Publisher-deposited metadata and abstract inspected.",
+    "relevance_and_scope": "Distinguishes fixed-test classifier comparison from retraining variability.",
+    "source_sha256": {
+      "dietterich.response": "802a7ed96de5cc51f9b19b1144f83bea6f4b9c23bee0708d74ec5d0a10ae231f"
+    }
+  },
+  "scallop": {
+    "reference": "Z. Li, J. Huang, and M. Naik, “Scallop: A Language for Neurosymbolic Programming,” Proceedings of the ACM on Programming Languages, vol. 7, no. PLDI, pp. 1463–1487, 2023. doi: 10.1145/3591280.",
+    "url": "https://doi.org/10.1145/3591280",
+    "accessed": "2026-11-30",
+    "verification": "Publisher-deposited metadata and abstract inspected.",
+    "relevance_and_scope": "Datalog and differentiable provenance reasoning; not implemented here.",
+    "source_sha256": {
+      "scallop.response": "b1fce87f14840a26d4191f688be137490c9f05bc5a4b85c6690ab2e02b020430"
+    }
+  },
+  "z3": {
+    "reference": "L. de Moura and N. Bjørner, “Z3: An Efficient SMT Solver,” Tools and Algorithms for the Construction and Analysis of Systems (TACAS), pp. 337–340, 2008. doi: 10.1007/978-3-540-78800-3_24.",
+    "url": "https://doi.org/10.1007/978-3-540-78800-3_24",
+    "accessed": "2026-11-30",
+    "verification": "Publisher chapter metadata and abstract plus Crossref checked.",
+    "relevance_and_scope": "SMT solver; explicit Python guards in this project are not Z3 proofs.",
+    "source_sha256": {
+      "z3.response": "db5d29754b4b83fa89d099e31a0a99c6bd66f35f4d05c168d0d9451cc91adc6d",
+      "z3_publisher.response": "96fdb5e97c56f8baa115e96c75c68b97d635974e911551e8f2f5605c0df72b9d"
+    }
+  },
+  "pal": {
+    "reference": "L. Gao, A. Madaan, S. Zhou, U. Alon, P. Liu, Y. Yang, J. Callan, and G. Neubig, “PAL: Program-aided Language Models,” Proceedings of ICML, PMLR, vol. 202, pp. 10764–10799, 2023. Available: https://proceedings.mlr.press/v202/gao23f.html",
+    "url": "https://proceedings.mlr.press/v202/gao23f.html",
+    "accessed": "2026-11-30",
+    "verification": "Publisher metadata and abstract inspected; no reproduction or cross-paper score comparison.",
+    "relevance_and_scope": "Generated code executed externally; faithful execution still depends on program translation.",
+    "source_sha256": {
+      "pal.response": "bb2fbc19080a08b18030e199eaadb73afc0b531db7e3381e060dfdf15bc021a7"
+    }
+  },
+  "shi": {
+    "reference": "F. Shi, X. Chen, K. Misra, N. Scales, D. Dohan, E. H. Chi, N. Schärli, and D. Zhou, “Large Language Models Can Be Easily Distracted by Irrelevant Context,” Proceedings of ICML, PMLR, vol. 202, pp. 31210–31227, 2023. Available: https://proceedings.mlr.press/v202/shi23a.html",
+    "url": "https://proceedings.mlr.press/v202/shi23a.html",
+    "accessed": "2026-11-30",
+    "verification": "Publisher metadata and abstract inspected; no reproduction or cross-paper score comparison.",
+    "relevance_and_scope": "GSM-IC arithmetic distractibility; not directly comparable to supplied RGB passages.",
+    "source_sha256": {
+      "shi.response": "64b5960f3ecb563448bb6f02e4ad88fd2943ba0d4efae9c144e1ef4da08d743f"
+    }
+  },
+  "deepproblog": {
+    "reference": "R. Manhaeve, S. Dumancic, A. Kimmig, T. Demeester, and L. De Raedt, “DeepProbLog: Neural Probabilistic Logic Programming,” Advances in Neural Information Processing Systems, vol. 31, 2018. Available: https://papers.nips.cc/paper_files/paper/2018/hash/dc5d637ed5e62c36ecb73b654b05ba2a-Abstract.html",
+    "url": "https://papers.nips.cc/paper_files/paper/2018/hash/dc5d637ed5e62c36ecb73b654b05ba2a-Abstract.html",
+    "accessed": "2026-11-30",
+    "verification": "Publisher metadata and abstract inspected; no reproduction or cross-paper score comparison.",
+    "relevance_and_scope": "Neural predicates in probabilistic logic; not local hard-rule semantics.",
+    "source_sha256": {
+      "deepproblog.response": "d27672708afe3be1f94ee722c0a0aa5d7dfddf9bc1af59dcbaece65756ee8037"
+    }
+  },
+  "yoran": {
+    "reference": "O. Yoran, T. Wolfson, O. Ram, and J. Berant, “Making Retrieval-Augmented Language Models Robust to Irrelevant Context,” ICLR, 2024. Available: https://arxiv.org/abs/2310.01558",
+    "url": "https://arxiv.org/abs/2310.01558",
+    "accessed": "2026-11-30",
+    "verification": "Author abstract and official ICLR program/poster checked; OpenReview HTML/API blocked by browser verification.",
+    "relevance_and_scope": "NLI filtering can discard useful passages; closest prior failure mechanism.",
+    "source_sha256": {
+      "yoran_arxiv.response": "a13f0749bcb15c862a709ca974f1c0e1bb7d11be7330e6795d73696bcfce1890",
+      "yoran_poster.response": "4212efe63083c5c6f88fb90f53030d3b6eb1d265e56d72d70060660626dcc30d"
+    }
+  },
+  "recomp": {
+    "reference": "F. Xu, W. Shi, and E. Choi, “RECOMP: Improving Retrieval-Augmented LMs with Context Compression and Selective Augmentation,” ICLR, 2024. Available: https://arxiv.org/abs/2310.04408",
+    "url": "https://arxiv.org/abs/2310.04408",
+    "accessed": "2026-11-30",
+    "verification": "Author abstract and official ICLR program/poster checked; OpenReview HTML/API blocked by browser verification.",
+    "relevance_and_scope": "Trained extractive/abstractive compression with optional empty summaries; different from an accidental empty-context failure.",
+    "source_sha256": {
+      "recomp_arxiv.response": "e26555d62084275efa38a80888748726c6eebb141cb73d62188d6b7f60d960ff",
+      "recomp_poster.response": "371f1e0506e82319ed364c6c4fff9ef42cda94d275f3fb49a39d98d5df8fd15c"
+    }
+  },
+  "pot": {
+    "reference": "W. Chen, X. Ma, X. Wang, and W. W. Cohen, “Program of Thoughts Prompting: Disentangling Computation from Reasoning for Numerical Reasoning Tasks,” Transactions on Machine Learning Research, 2023. Available: https://arxiv.org/abs/2211.12588",
+    "url": "https://arxiv.org/abs/2211.12588",
+    "accessed": "2026-11-30",
+    "verification": "Author abstract and repository bibliography identify TMLR 2023; OpenReview record inaccessible.",
+    "relevance_and_scope": "Numerical reasoning delegates execution to an interpreter, not factual-source verification.",
+    "source_sha256": {
+      "pot_arxiv.response": "e55c3603e8570e4596ccb57b4825de39cddf652e886655595d4043a84aeb6118",
+      "pot_repo.response": "714f4a03b018a132d34d95b870e33aa136d04c70207f320c7f8f633d48bcadde"
+    }
+  },
+  "puli": {
+    "reference": "Z. G. Yang, L. J. Laki, T. Váradi, and G. Prószéky, “Mono- and Multilingual GPT-3 Models for Hungarian,” Text, Speech, and Dialogue, pp. 94–104, 2023. doi: 10.1007/978-3-031-40498-6_9.",
+    "url": "https://doi.org/10.1007/978-3-031-40498-6_9",
+    "accessed": "2026-11-30",
+    "verification": "Publisher chapter abstract and metadata checked against Crossref.",
+    "relevance_and_scope": "Hungarian mono/trilingual model work gives domestic context; no Hungarian model evaluation is claimed.",
+    "source_sha256": {
+      "puli.response": "5ca8704b7cb498f52645ee40216773aa7f61e2b4836c6d65de64c7e15e8e4b9f",
+      "puli_publisher.response": "02c6f72f69814b479734687f432278ee0317985be4e09fa15fbcd08860f58742"
+    }
+  }
+}
