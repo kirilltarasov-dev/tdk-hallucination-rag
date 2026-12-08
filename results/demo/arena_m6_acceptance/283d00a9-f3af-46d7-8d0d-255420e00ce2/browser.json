@@ -1,0 +1,27 @@
+{
+  "status": "passed",
+  "kind": "software_acceptance",
+  "date": "2026-12-08T12:33:03.623Z",
+  "new_model_calls": 0,
+  "scope": "Recorded EXP-057 UI, not efficacy or audience validation",
+  "checks": [
+    "five groups",
+    "unchanged population totals",
+    "correct answer loss",
+    "wrong agreed release",
+    "verbatim raw export",
+    "individual selection",
+    "fictional mode regression",
+    "mobile page width",
+    "no browser exceptions",
+    "raw logs and demo ledger byte unchanged"
+  ],
+  "source_sha256": {
+    "demo/app.py": "057dc886b660165545989861a5f6389bd9a7ff65f951e34556836bf193f96da0",
+    "demo/scientific_panel.py": "26ce9382b3d6562d644deac073d6c0bdfeb31d8c3bd76a51c5744e657b75f1ac",
+    "src/arena/scientific_replay.py": "37d75fb68eb3c284a4d73d6e38c925751b6598a9bd858327ac2a49653a0c4267",
+    "tests/test_arena_scientific.py": "d9660188ce22d1bf6a2c725f624bb5230b9f76cfe80d43bbf1dbd1ed8abff5e0",
+    "tests/arena_m6_browser_check.mjs": "a472ad54cebba85af4037c0af41efcf8ae70335f492df5752b3ce540a170c81e",
+    "demo/M6_SPEC.md": "62033c26cecebd02c9208442ebb7cb306cbe620fd5651d7aedd1ae6b45f2162a"
+  }
+}

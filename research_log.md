@@ -1948,3 +1948,27 @@ Revision notes: `docs/tdk_v13_revision_notes.md`; verification receipt:
 `docs/tdk_v13_verification.json`. Next practical work is scientific-component
 reporting/integration in the demonstrator with clear evidence and abstention
 traces, without presenting archived test cases as fresh validation.
+
+
+## 2026-12-08 — Arena M6: scientific archive integration
+
+Software work only; no EXP identifier, inference, retuning or experimental
+result changes. A separate Scientific evidence mode now displays all 204
+EXP-057 HealthVer pairs, complete supplied passages, saved Mistral/DeBERTa
+labels and deterministic agreement-gate explanations. Five outcome filters
+include the 36 lost correct answers and the one wrong agreed release; full
+population metrics retain the failed 80% screen. Original calls and provenance
+can be downloaded without model calls or ledger writes.
+
+Five pinned files, ordered identities, literal citations, NLI scores and gate
+rows are checked. All 47 Arena unit tests and the 25-test portable CI selection
+passed locally (eight overlap). M6 browser acceptance and M1/M2 regressions
+passed without inference. Final desktop/mobile screenshots were inspected;
+mobile checking was strengthened after a preliminary screenshot captured the
+sidebar transition. Raw EXP-057 and local demo run/ledger bytes were unchanged.
+See `docs/arena_m6_results.md` for evidence and exact scope.
+
+M6 completes archived scientific presentation, not live scientific retrieval
+or verifier effectiveness. P0 remains 19 Done / 8 Partial / 1 Open. EXP-057
+remains NOT_PASS and the latest completed research experiment. Manuscript v13,
+earlier documents and frozen raw results are preserved.

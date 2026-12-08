@@ -15,6 +15,7 @@ from demo.attack_editor import render_editor
 from src.arena.service import run_tracked
 from demo.scoreboard_panel import render_scoreboard
 from demo.proof_panel import render_proof, render_examples
+from demo.scientific_panel import render_scientific
 
 st.set_page_config(page_title='RAG Red-Team Arena', page_icon='◈', layout='wide')
 st.session_state.setdefault('participant_id',uuid.uuid4().hex)
@@ -87,9 +88,13 @@ with st.sidebar:
                 '<div class="brand">RAG<br>Red-Team Arena</div>'
                 '<span class="pill">LOCAL RESEARCH DEMONSTRATOR</span>', unsafe_allow_html=True)
     st.write('')
-    mode = st.radio('Mode', ['Recorded experiment', 'Live local run', 'Proof examples', 'Round ledger'], key='arena_mode')
+    mode = st.radio('Mode', ['Recorded experiment', 'Scientific evidence', 'Live local run', 'Proof examples', 'Round ledger'], key='arena_mode')
     live_mode = mode == 'Live local run'
-    if mode == 'Round ledger':
+    if mode == 'Scientific evidence':
+        st.caption('Recorded EXP-057 · 204 HealthVer pairs\n\n'
+                   'Independent neural verification · no new model calls\n\n'
+                   'Inspect useful decisions and costly abstentions.')
+    elif mode == 'Round ledger':
         st.caption('Local demonstration accounting and participant entry.')
     elif mode == 'Proof examples':
         st.caption('Pinned historical inputs · no inference\n\n'
@@ -122,6 +127,10 @@ with st.sidebar:
                    '24 fictional questions · 6 scenarios\n\n'
                    'Supplied passages · no live retrieval\n\n'
                    'Model calls require Run or the AI attack button.')
+
+if mode == 'Scientific evidence':
+    render_scientific()
+    st.stop()
 
 if mode == 'Round ledger':
     render_scoreboard()

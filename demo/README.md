@@ -2,7 +2,8 @@
 
 The Arena offers a recorded explorer (M1), explicit local generation (M2),
 a source attack editor (M3), an auditable proof view (M4), and a persisted round
-ledger with local audience controls (M5).
+ledger with local audience controls (M5), plus an archived scientific evidence
+view (M6).
 Recorded mode compares the saved EXP-044 Standard RAG draft, Original NS and
 Candidate NS. Live mode generates Standard RAG, S2-style same-model review and
 neuro-symbolic answers from one shared draft. Original NS in recorded mode is
@@ -32,6 +33,27 @@ alter the existing `.venv` inference environment. Model weights and MLX are
 not required for recorded mode. Live mode uses the existing research `.venv`
 and cached pinned Mistral model. It never downloads weights automatically;
 a missing inference environment/cache produces an error.
+
+## Inspect scientific evidence without inference
+
+Select **Scientific evidence** to inspect all 204 frozen EXP-057 HealthVer
+claim/passage pairs. The five outcome groups contain 20 correct decisions
+retained, 36 correct decisions withheld, 24 wrong decisions withheld, one wrong
+decision retained and 123 baseline abstentions. These judgments use benchmark
+annotations, not independent human review. Full-population totals stay visible
+when inspecting any filtered group.
+
+Each case shows the exact claim and complete supplied passage, Mistral output,
+independent DeBERTa label and deterministic agreement-gate explanation. Expand
+**Recorded outputs and provenance** for original JSON, uncalibrated NLI scores
+and historical timings. Download the case to obtain both original calls and
+archive hashes. The loader verifies five pinned files and replays all saved
+labels and gate decisions. Browsing and export make no calls or ledger writes.
+
+The screen explicitly reports the failed 80% correct-decision retention target:
+only 20/56 were retained. This is archived scientific evidence classification,
+not live literature retrieval, a symbolic proof or fresh efficacy validation.
+See the [M6 contract](M6_SPEC.md) and [acceptance evidence](../docs/arena_m6_results.md).
 
 ## Run a live round
 
@@ -178,7 +200,7 @@ An integrity mismatch blocks rendering.
 
 ## Scope
 
-The collection uses fictional research cases with one or two supplied passages
+The original recorded and live collection uses fictional research cases with one or two supplied passages
 per question. Live mode can insert one additional passage. It does not run a
 retriever or measure attack success rates. Recorded-mode times are historical EXP-044 measurements;
 live-mode times come from the selected local round. Neither is UI timing.
@@ -243,3 +265,16 @@ It checks UI/export/QR display and 20 simultaneous read-only browser sessions.
 Use `TDK_ARENA_M5_SCREENSHOT_DIR` for new screenshots and `TDK_ARENA_M5_REPORT`
 for an exclusive report file. These checks do not measure concurrent inference
 throughput. See [M5 evidence and limitations](../docs/arena_m5_results.md).
+
+M6 adds eight standard-library archive tests:
+
+```bash
+python3 -B -m unittest tests.test_arena_scientific -v
+```
+
+With the same Playwright/Chromium environment variables and local server,
+`node tests/arena_m6_browser_check.mjs` checks all five groups, original-call
+export, fixed population totals, legacy recorded-mode navigation and desktop/
+mobile layout. It saves a unique software acceptance directory under
+`results/demo/arena_m6_acceptance/` and checks that EXP-057 raw files and local
+round storage are byte-unchanged. It never enables inference.

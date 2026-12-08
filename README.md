@@ -120,7 +120,7 @@ screen INCONCLUSIVE. All four false-only sources still yield wrong released
 answers. [EXP-045](docs/exp045_results.md) provides an explicitly unvalidated,
 retrospective AI semantic review; independent human validation remains open.
 
-The latest inference experiment, [EXP-046](docs/exp046_results.md), completed
+The earlier five-passage inference experiment, [EXP-046](docs/exp046_results.md), completed
 240 five-passage questions and 720 calls on 2026-11-26. Its frozen screen is
 **NOT_PASS**: Candidate NS retained only 1/77 correct S1 drafts (1.3%), returning
 236 abstentions and releasing four drafts (one exact-score correct, three
@@ -138,7 +138,11 @@ false-source failure. M2 now adds explicit local S1/S2-style/NS generation from
 a shared draft, with exclusive raw-call logs and an actual browser-driven
 three-call integration check. Page navigation never starts inference. M3–M5
 also provide source editing, proof traces and a local ledger; venue access and
-actual audience validation remain open. Launch from the separate UI environment:
+actual audience validation remain open. M6 adds a separate **Scientific evidence**
+mode for all 204 archived EXP-057 HealthVer pairs, with outcome filters, verbatim
+passages, independent NLI decisions and raw-call export. It exposes both blocked
+errors and lost correct answers without running models. See [M6 checks and
+limits](docs/arena_m6_results.md). Launch from the separate UI environment:
 
 ```bash
 .venv-arena/bin/python -m streamlit run demo/app.py --server.address 127.0.0.1 --server.port 8501
@@ -325,4 +329,4 @@ the script refuses to overwrite them. See `research_log.md` and
 - S2 and the routing study do not implement genuine symbolic verification.
 - The historical verifier parser can preserve a draft when `FINAL_ANSWER` is
   absent. EXP-027 measures this sensitivity without rewriting old results.
-- The current repository has no verified public Git remote or release DOI.
+- The public GitHub repository is available; an archival release DOI remains pending.

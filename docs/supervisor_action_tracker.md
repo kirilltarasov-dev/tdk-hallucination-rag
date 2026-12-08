@@ -1,6 +1,6 @@
 # Supervisor Action Tracker
 
-**Updated:** 2026-12-01. This tracks the P0 items in Róbert Lakatos's
+**Updated:** 2026-12-08. This tracks the P0 items in Róbert Lakatos's
 improvement plan against the actual repository and current supervisor draft.
 "Done" means the specified artifact or analysis exists and was locally
 checked; it does not mean the TDK paper is ready to submit. P1 and P2 remain
@@ -11,7 +11,7 @@ implemented and measured for the compact evidence task. A separate pinned
 DeBERTa verifier is implemented and evaluated in EXP-055/056 and the frozen
 external EXP-057 HealthVer study. Thus the distinct-verifier row below is now
 Partial, not Open: the component exists, while historical S3 and
-Arena integration remain incomplete. Manuscript reporting is now updated in
+live Arena integration remain incomplete. Manuscript reporting is now updated in
 v13. EXP-057 retained 20/56 correct
 decisive Mistral verdicts and blocked 24/25 wrong ones; its predefined screen
 is NOT_PASS. This does not close broad effectiveness, independent human
@@ -120,7 +120,7 @@ telemetry, or comparative model uncertainty.
 | Label 80%-noise RGB as development | Done | v6 and README label all intervention results at 80% noise as development evidence. |
 | Freeze method with tagged commit before new test | Done for completed frozen studies | EXP-029 retains its original freeze. EXP-046 used commit `8bb0d0f` and tag `exp046-freeze-2026-11-18`, verified before its approved 2026-11-26 inference. Future tests need separate freezes; this is not a public release. |
 | Dataset versions, sizes, licences, hashes in paper table | Done for documented source files | v12 Appendix B adds SciFact and HealthVer counts, licences and original-source hashes. The retained RGB table records file counts, SHA-256 digests, roles, upstream commit and CC BY-NC-SA 4.0, following `docs/dataset_manifest.md`. Historical model revision uncertainty remains explicit. |
-| State S3 assessor model and use distinct verifier model | Partial | EXP-055/056 implement and measure a pinned DeBERTa-v3-base MNLI/FEVER/ANLI verifier distinct from Mistral; EXP-057 completes external HealthVer component evaluation. Its retention screen fails. v12 reports the component methods, negative transfer and limitations. Historical S3 still uses the generator, and Arena integration remains incomplete; no general verifier effectiveness is established. |
+| State S3 assessor model and use distinct verifier model | Partial | EXP-055/056 implement and measure a pinned DeBERTa-v3-base MNLI/FEVER/ANLI verifier distinct from Mistral; EXP-057 completes external HealthVer component evaluation. Its retention screen fails. v13 reports the component methods, negative transfer and limitations. M6 presents all saved EXP-057 pairs in the Arena with raw-call export. Historical S3 still uses the generator, and live scientific integration remains incomplete; no general verifier effectiveness is established. |
 | JSON-schema-constrained outputs and parse-failure reporting | Partial | EXP-051–057 implement and measure finite-choice constrained decoding for compact label/source/index outputs; EXP-057 has 204/204 valid outputs. This does not constrain every historical assessor, router or open-ended extractor schema. |
 | RGB-compatible score plus EM and token F1 | Done for documented single-answer subset | v10 Section 5.13 and Table 11 report replay-verified EXP-030 EM/F1 on 288 single-answer-group questions per condition, normalization and alias handling. All four EM counts are 0/288. The 12 multi-group questions are explicitly excluded from these supplemental metrics and retained in RGB's 300-question denominator; no full-300 EM/F1 or hallucination-rate claim is made. |
 | Hardware, p50/p95 latency, calls, tokens, peak memory | Partial | v8 Table 8 and surrounding text report EXP-044 hardware, mean/p50/p95 latency, calls, aggregate tokens and peak process MLX allocation. Historical runs lack full measurements and per-system memory is not isolated. |
@@ -139,15 +139,17 @@ telemetry, or comparative model uncertainty.
 
 ## Immediate critical path
 
-As of 2026-11-30, the one-shot external verification step is completed in
-EXP-057 with NOT_PASS. v12 now reports the error/coverage tradeoff, the
-train-only context result and the independent-verifier implementation. The
-current candidate validation cycle is complete; remaining document work
-includes broader literature synthesis and editorial condensation. Scientific
-component integration into the demonstrator remains incomplete. Do not rerun
-adjusted candidates on consumed SciFact dev or HealthVer test as if they
-were fresh evaluation. The following historical steps retain their stated
-limits; scientific effectiveness remains open.
+As of 2026-12-08, the one-shot external verification step is completed in
+EXP-057 with NOT_PASS. v13 reports the component studies and completes the
+scoped literature synthesis and condensation. M6 integrates the archived
+scientific results into the demonstrator with full-population counts, outcome
+filters, exact sources and decision traces; no new model calls or experimental
+findings result. See `docs/arena_m6_results.md`. Live scientific verification,
+retrieval, venue/audience validation and independent human validation remain
+incomplete. P0 remains 19 Done / 8 Partial / 1 Open. Do not rerun adjusted
+candidates on consumed SciFact dev or HealthVer test as fresh evaluation.
+The following historical steps retain their stated limits; scientific
+effectiveness remains open.
 
 1. Freeze the evaluation protocol and repository state before any new model
    result; do not tune on new questions.
